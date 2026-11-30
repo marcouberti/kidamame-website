@@ -34,9 +34,8 @@
       <!-- Canonical URL -->
       <link rel="canonical" href="https://www.kidamame.com/discovery/">
 
-      <!-- iOS Smart App Banner (uncomment when live on the App Store):
+      <!-- iOS Smart App Banner (native Safari banner linking to the App Store) -->
       <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=https://www.kidamame.com/discovery/" />
-      -->
 
       <!-- Structured Data -->
       <script type="application/ld+json">
@@ -1025,6 +1024,46 @@
           height: 54px;
           width: auto;
           display: block;
+        }
+
+        .store-badges--center {
+          justify-content: center;
+          margin-top: 0;
+        }
+
+        /* Store badges inside the hero action row (replacing the newsletter button) */
+        .hero-actions--stores {
+          align-items: center;
+          max-width: 600px;
+        }
+
+        .hero-actions .store-badges {
+          margin-top: 0;
+        }
+
+        .hero-actions .store-badges a {
+          flex: none;
+          min-width: 0;
+        }
+
+        .hero-actions--stores > .btn-ghost {
+          flex: 1 1 auto;
+          min-width: 0;
+          min-height: 54px;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.45rem;
+        }
+
+        /* Keep both badges on one row on small phones (min recommended height is 40px) */
+        @media (max-width: 480px) {
+          .store-badges--center {
+            gap: 0.75rem;
+          }
+
+          .store-badges--center img {
+            height: 44px;
+          }
         }
 
         /*
@@ -2458,6 +2497,28 @@
                   fetchpriority="high" />
               </div>
 
+              <div class="reveal"
+                style="text-align: center; margin-top: 2rem; margin-bottom: 2.5rem; background: var(--blue-light); padding: 2rem; border-radius: 20px;">
+                <h2
+                  style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--blue); margin-bottom: 0.8rem;">
+                  Start Exploring Today
+                </h2>
+                <p
+                  style="font-size: 0.95rem; color: var(--ink-soft); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6;">
+                  Download for free and explore the first biome together. Unlock all 6 biomes with a single one-time
+                  purchase. No ads, no subscriptions.
+                </p>
+                <div class="store-badges store-badges--center">
+                  <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
+                    <img src="/images/apple_store_badge.webp" alt="Download on the App Store" width="162" height="54" />
+                  </a>
+                  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
+                    rel="noopener noreferrer">
+                    <img src="/images/google_play_badge.webp" alt="Get it on Google Play" width="162" height="54" />
+                  </a>
+                </div>
+              </div>
+
               <!-- AT-A-GLANCE SPECS FOR PARENTS & AI SEARCH (GEO) -->
               <ul class="specs-glance-grid reveal" role="list" aria-label="Kidamame Discovery Key Facts for Parents">
                 <li class="spec-pill-card">
@@ -2802,8 +2863,10 @@
                     <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
                       We might add one or two scenes, but it's not guaranteed. Because our app is completely offline and
                       all content is included in your download, we have strict storage limits to keep the app size
-                      manageable. It's possible we will release new biomes as separate "chapters" in new apps. Sign up
-                      for our newsletter below to stay updated on future releases!
+                      manageable. It's possible we will release new biomes as separate "chapters" in new apps.
+                      Subscribe to our <a href="https://kidamame.substack.com/subscribe" target="_blank"
+                        rel="noopener noreferrer" style="color: var(--blue); font-weight: 700;">newsletter</a> to stay
+                      updated on future releases!
                     </p>
                   </details>
 
@@ -2866,6 +2929,10 @@
                     "applicationCategory": "EducationalApplication",
                     "applicationSubCategory": "Nature & Science Exploration for Kids",
                     "url": "https://www.kidamame.com/discovery/",
+                    "sameAs": [
+                      "https://apps.apple.com/app/id6770446769",
+                      "https://play.google.com/store/apps/details?id=com.kidamame.discovery.app"
+                    ],
                     "image": "https://www.kidamame.com/images/kidamame_discovery_hero.webp",
                     "screenshot": [
                       "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_7.jpeg",
@@ -2958,7 +3025,7 @@
                       "name": "Do you plan to add more biomes or scenes?",
                       "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "We might add one or two scenes, but it's not guaranteed. Because our app is completely offline and all content is included in your download, we have strict storage limits to keep the app size manageable. It's possible we will release new biomes as separate \"chapters\" in new apps. Sign up for our newsletter below to stay updated on future releases!"
+                        "text": "We might add one or two scenes, but it's not guaranteed. Because our app is completely offline and all content is included in your download, we have strict storage limits to keep the app size manageable. It's possible we will release new biomes as separate \"chapters\" in new apps. Subscribe to our newsletter to stay updated on future releases!"
                       }
                     },{
                       "@type": "Question",
@@ -2980,34 +3047,28 @@
               }
               </script>
 
-              <!--
-              <div class="store-badges reveal">
-                <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/google_play_badge.webp" alt="Get it on Google Play" />
-                </a>
-                <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/apple_store_badge.webp" alt="Download on the App Store" />
-                </a>
-              </div>
-              -->
-
               <div class="reveal"
                 style="text-align: center; margin-top: 3.5rem; background: var(--blue-light); padding: 2.5rem 2rem; border-radius: 20px;">
                 <h2
                   style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--blue); margin-bottom: 0.8rem;">
-                  Stay in the loop!
+                  Start Exploring Today
                 </h2>
                 <p
                   style="font-size: 0.95rem; color: var(--ink-soft); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6;">
-                  Want to be the first to know when <strong>Kidamame Discovery</strong> launches on the Google Play
-                  Store and the Apple App Store? Sign
-                  up
-                  to our newsletter for updates, behind-the-scenes content, and early access opportunities!
+                  Download for free and explore the first biome together. Unlock all 6 biomes with a single one-time
+                  purchase. No ads, no subscriptions.
                 </p>
-                <a href="https://kidamame.substack.com/subscribe" target="_blank" rel="noopener noreferrer"
-                  class="btn-primary">
-                  ✨ Join our newsletter
-                </a>
+                <div class="store-badges store-badges--center">
+                  <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
+                    <img src="/images/apple_store_badge.webp" alt="Download on the App Store" width="162" height="54"
+                      loading="lazy" />
+                  </a>
+                  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
+                    rel="noopener noreferrer">
+                    <img src="/images/google_play_badge.webp" alt="Get it on Google Play" width="162" height="54"
+                      loading="lazy" />
+                  </a>
+                </div>
               </div>
             </div>
           </div>

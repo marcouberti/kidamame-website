@@ -34,9 +34,8 @@
       <!-- Canonical URL -->
       <link rel="canonical" href="https://www.kidamame.com/guides/khan-academy-kids-alternatives/">
 
-      <!-- iOS Smart App Banner (uncomment when live on the App Store):
+      <!-- iOS Smart App Banner (native Safari banner linking to the App Store) -->
       <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=https://www.kidamame.com/guides/khan-academy-kids-alternatives/" />
-      -->
 
       <!-- Structured Data -->
       <script type="application/ld+json">
@@ -1025,6 +1024,46 @@
           height: 54px;
           width: auto;
           display: block;
+        }
+
+        .store-badges--center {
+          justify-content: center;
+          margin-top: 0;
+        }
+
+        /* Store badges inside the hero action row (replacing the newsletter button) */
+        .hero-actions--stores {
+          align-items: center;
+          max-width: 600px;
+        }
+
+        .hero-actions .store-badges {
+          margin-top: 0;
+        }
+
+        .hero-actions .store-badges a {
+          flex: none;
+          min-width: 0;
+        }
+
+        .hero-actions--stores > .btn-ghost {
+          flex: 1 1 auto;
+          min-width: 0;
+          min-height: 54px;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.45rem;
+        }
+
+        /* Keep both badges on one row on small phones (min recommended height is 40px) */
+        @media (max-width: 480px) {
+          .store-badges--center {
+            gap: 0.75rem;
+          }
+
+          .store-badges--center img {
+            height: 44px;
+          }
         }
 
         /*
@@ -2588,9 +2627,27 @@
   <img src="/images/guides/guides_11.jpeg" alt="Kidamame Discovery Arctic biome gameplay." loading="lazy" />
   <img src="/images/guides/guides_5.jpeg" alt="Kidamame Discovery Sonoran Desert fact card." loading="lazy" />
 </div>
-<a href="/discovery/" class="btn-primary" style="margin-top: 0.5rem;">
-  <i class="fa-solid fa-compass"></i> Explore Kidamame Discovery
-</a>
+<div class="guide-kidamame-download-card"
+  style="text-align: center; margin-top: 1.5rem; background: var(--blue-light); padding: 2rem; border-radius: 20px;">
+  <h4
+    style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--blue); margin: 0 0 0.8rem;">
+    Start Exploring Today
+  </h4>
+  <p
+    style="font-size: 0.95rem; color: var(--ink-soft); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6;">
+    Download for free and explore the first biome together. Unlock all 6 biomes with a single one-time
+    purchase. No ads, no subscriptions.
+  </p>
+  <div class="store-badges store-badges--center">
+    <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
+      <img src="/images/apple_store_badge.webp" alt="Download on the App Store" width="162" height="54" loading="lazy" />
+    </a>
+    <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
+      rel="noopener noreferrer">
+      <img src="/images/google_play_badge.webp" alt="Get it on Google Play" width="162" height="54" loading="lazy" />
+    </a>
+  </div>
+</div>
 
 
 

@@ -47,8 +47,20 @@
     ],
     "theme_color": "#ffffff",
     "background_color": "#ffffff",
-    "display": "browser",
+    "display": "standalone",
     "start_url": "/",
     "orientation": "portrait-primary",
-    "lang": "en-US"
+    "lang": "en-US",
+    "prefer_related_applications": true,
+    "related_applications": [
+        {
+            "platform": "play",
+            "id": "com.kidamame.discovery.app",
+            "url": "https://play.google.com/store/apps/details?id=com.kidamame.discovery.app"
+        },
+        {
+            "platform": "itunes",
+            "url": "https://apps.apple.com/app/id6770446769"
+        }
+    ]
 }
