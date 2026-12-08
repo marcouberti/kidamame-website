@@ -1,9 +1,27 @@
+<%
+  const langCode = locals.lang || 'en';
+  const lc = locals.langConfig || { discoveryPath: '/discovery/', guidesPath: '/guides/' };
+  const ui = locals.ui || require('../data/ui-strings')[langCode];
+  const allLangs = locals.allLangs || Object.values(require('../data/i18n').LANG_CONFIG);
+  const switchUrls = locals.switchUrls || { en: '/' };
+  const hasTranslations = Array.isArray(locals.alternates) && locals.alternates.length > 0;
+  const langRouteMap = {};
+  allLangs.forEach(function(item) {
+    if (item.code !== 'en') {
+      langRouteMap[item.code] = {
+        '/': item.homePath,
+        '/discovery/': item.discoveryPath,
+        '/guides/': item.guidesPath
+      };
+    }
+  });
+%>
 <!-- FOOTER -->
 <footer id="footer">
   <div class="footer-grid">
 
     <div class="footer-col">
-      <h5>Follow Us</h5>
+      <h5><%= ui.footer.followUs %></h5>
       <a href="https://www.instagram.com/kidamame.official" target="_blank" rel="noopener noreferrer"><i
           class="fa-brands fa-instagram"></i> Instagram</a>
       <a href="https://pinterest.com/kidamame/" target="_blank" rel="noopener noreferrer"><i
@@ -22,45 +40,44 @@
           class="fa-regular fa-envelope"></i> Newsletter</a>
     </div>
     <div class="footer-col">
-      <h5>Our Apps</h5>
-      <a href="/discovery/"><i class="fa-solid fa-mobile-screen"></i>Kidamame Discovery</a>
-      <h5 style="margin-top: 1.6rem;">Resources</h5>
-      <a href="/guides/"><i class="fa-solid fa-book-open"></i>Parenting Guides</a>
+      <h5><%= ui.footer.ourApps %></h5>
+      <a href="<%= lc.discoveryPath %>"><i class="fa-solid fa-mobile-screen"></i>Kidamame Discovery</a>
+      <h5 style="margin-top: 1.6rem;"><%= ui.footer.resources %></h5>
+      <a href="<%= lc.guidesPath %>"><i class="fa-solid fa-book-open"></i><%= ui.footer.parentingGuides %></a>
     </div>
     <div class="footer-col">
-      <h5>Contacts & Media</h5>
+      <h5><%= ui.footer.contactsMedia %></h5>
       <a href="mailto:info@kidamame.com"><i class="fa-regular fa-envelope"></i>info@kidamame.com</a>
       <a href="/press-kit/"><i class="fa-regular fa-folder-open"></i>Press Kit</a>
     </div>
     <div class="footer-col">
-      <h5>Legal</h5>
+      <h5><%= ui.footer.legal %></h5>
       <a href="/privacy/" style="text-decoration: underline; text-underline-offset: 4px;">Privacy
         Policy</a>
-      <!-- Cookie links hidden while Cookiebot is disabled (uncomment to re-enable):
-      <a href="/cookie/" style="text-decoration: underline; text-underline-offset: 4px;">Cookie
-        Policy</a>
-      -->
       <a href="/terms/" style="text-decoration: underline; text-underline-offset: 4px;">Terms of
         Service</a>
-      <!--
-      <a href="javascript:Cookiebot.show()" style="text-decoration: underline; text-underline-offset: 4px;">Customize
-        Cookies</a>
-      -->
+      <% if (hasTranslations) { %>
+      <h5 style="margin-top: 1.6rem;"><%= ui.footer.language %></h5>
+      <div class="footer-lang-grid">
+        <% allLangs.forEach(function(item) { if (switchUrls[item.code]) { %>
+          <a href="<%= switchUrls[item.code] %>" hreflang="<%= item.code %>"><i class="fa-solid fa-globe"></i><%= item.nativeName %></a>
+        <% } }); %>
+      </div>
+      <% } %>
     </div>
   </div>
   <div class="footer-bottom">
     <p class="copyright">
-      &copy; <span id="dynamic-year">2026</span> KIDAMAME<sup>&reg;</sup> a trademark of Marco Uberti. All rights
-      reserved.<br />Registered office:
-      Via Casarola 13, 24032 Torre de' Busi (BG), Italy. VAT number
-      04896640168 | REA number BG 498984.
+      &copy; <span id="dynamic-year">2026</span> KIDAMAME<sup>&reg;</sup> <%= ui.footer.trademark %><br /><%= ui.footer.registeredOffice %>
+      Via Casarola 13, 24032 Torre de' Busi (BG), Italy. <%= ui.footer.vatLabel %>
+      04896640168 | REA BG 498984.
     </p>
   </div>
 </footer>
 
 <!-- LIGHTBOX MODAL -->
-<div id="simple-lightbox" class="lightbox-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
-  <button type="button" class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Chiudi visualizzazione ingrandita">
+<div id="simple-lightbox" class="lightbox-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="<%= ui.footer.imagePreviewAria %>">
+  <button type="button" class="lightbox-close-btn" id="lightbox-close-btn" aria-label="<%= ui.footer.closeLightboxAria %>">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <line x1="18" y1="6" x2="6" y2="18"></line>
       <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -160,4 +177,71 @@
   } else {
     initLightbox();
   }
+
+  // Close header language dropdown on outside click or Escape
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.lang-menu[open]').forEach(function (menu) {
+      if (!menu.contains(e.target)) menu.removeAttribute('open');
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.lang-menu[open]').forEach(function (menu) {
+        menu.removeAttribute('open');
+      });
+    }
+  });
+
+  // Preserve browsing language across all supported languages when visiting untranslated pages
+  (function () {
+    const currentLang = <%- JSON.stringify(langCode) %>;
+    const pageHasTranslations = <%- JSON.stringify(hasTranslations) %>;
+    const LANG_ROUTES = <%- JSON.stringify(langRouteMap) %>;
+
+    if (pageHasTranslations) {
+      try {
+        sessionStorage.setItem('kidamame_lang', currentLang);
+      } catch (_) {}
+      return;
+    }
+
+    let preferredLang = null;
+    try {
+      preferredLang = sessionStorage.getItem('kidamame_lang');
+    } catch (_) {}
+
+    if (!preferredLang && document.referrer) {
+      try {
+        const refUrl = new URL(document.referrer);
+        if (refUrl.origin === window.location.origin) {
+          const matchedCode = Object.keys(LANG_ROUTES).find(function (code) {
+            return refUrl.pathname.startsWith('/' + code + '/');
+          });
+          if (matchedCode) {
+            preferredLang = matchedCode;
+            sessionStorage.setItem('kidamame_lang', matchedCode);
+          }
+        }
+      } catch (_) {}
+    }
+
+    const routes = preferredLang ? LANG_ROUTES[preferredLang] : null;
+    if (!routes) return;
+
+    function rewriteLangLinks() {
+      const links = document.querySelectorAll('a[href]');
+      links.forEach(function (link) {
+        const rawHref = link.getAttribute('href');
+        if (rawHref && Object.prototype.hasOwnProperty.call(routes, rawHref)) {
+          link.setAttribute('href', routes[rawHref]);
+        }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', rewriteLangLinks);
+    } else {
+      rewriteLangLinks();
+    }
+  })();
 </script>

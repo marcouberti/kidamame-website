@@ -12,6 +12,10 @@
       <meta name="p:domain_verify" content="af5562d3d262d4099286f9876db719f9" />
       <!-- Open Graph / Facebook -->
       <meta property="og:type" content="<%= locals.ogType || 'website' %>" />
+      <meta property="og:locale" content="<%= (locals.langConfig && locals.langConfig.ogLocale) || 'en_US' %>" />
+      <% (locals.alternates || []).forEach(function(alt) { if (alt.ogLocale && alt.hreflang !== locals.lang) { %>
+      <meta property="og:locale:alternate" content="<%= alt.ogLocale %>" />
+      <% } }); %>
       <meta property="og:url" content="<%= locals.url || 'https://www.kidamame.com/' %>" />
       <meta property="og:title" content="<%= locals.title || 'Kidamame | Calm, Safe & Offline Apps for Kids' %>" />
       <meta property="og:description"
@@ -31,8 +35,11 @@
       <meta name="twitter:image" content="<%= locals.ogImage || 'https://www.kidamame.com/images/hero_image.webp' %>" />
       <meta name="twitter:image:alt" content="Kidamame Discovery - A calm, interactive world designed for families" />
 
-      <!-- Canonical URL -->
+      <!-- Canonical URL & Hreflang -->
       <link rel="canonical" href="<%= locals.url || 'https://www.kidamame.com/' %>">
+      <% (locals.alternates || []).forEach(function(alt) { %>
+      <link rel="alternate" hreflang="<%= alt.hreflang %>" href="<%= alt.href %>" />
+      <% }); %>
 
       <!-- iOS Smart App Banner (native Safari banner linking to the App Store) -->
       <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=<%= locals.url || 'https://www.kidamame.com/' %>" />
@@ -45,9 +52,9 @@
       {
         "@type": "Organization",
         "name": "KIDAMAME",
-        "legalName": "KIDAMAME® — Marco Uberti",
-        "description": "Independent family studio creating calm, ad-free, Montessori-inspired educational apps for kids ages 4–10. No subscriptions, no ads, no tracking, 100% offline.",
-        "url": "https://www.kidamame.com/",
+        "legalName": "KIDAMAME® - Marco Uberti",
+        "description": <%- JSON.stringify((locals.ui && locals.ui.head && locals.ui.head.orgDescription) || 'Independent family studio creating calm, ad-free, Montessori-inspired educational apps for kids ages 4-10. No subscriptions, no ads, no tracking, 100% offline.') %>,
+        "url": "<%= 'https://www.kidamame.com' + ((locals.langConfig && locals.langConfig.homePath) || '/') %>",
         "logo": "https://www.kidamame.com/images/weblogo.webp",
         "founder": {
           "@type": "Person",
@@ -73,10 +80,10 @@
           "itemOffered": {
             "@type": "MobileApplication",
             "name": "Kidamame Discovery",
-            "url": "https://www.kidamame.com/discovery/",
+            "url": "<%= 'https://www.kidamame.com' + ((locals.langConfig && locals.langConfig.discoveryPath) || '/discovery/') %>",
             "applicationCategory": "EducationalApplication",
             "operatingSystem": "iOS, iPadOS, Android",
-            "description": "Calm, Montessori-inspired nature and science exploration app for kids ages 4–10. 100% offline, no ads, no tracking, and no subscriptions."
+            "description": <%- JSON.stringify((locals.ui && locals.ui.head && locals.ui.head.mobileAppDescription) || 'Calm, Montessori-inspired nature and science exploration app for kids ages 4-10. 100% offline, no ads, no tracking, and no subscriptions.') %>
           }
         }
       },
@@ -313,6 +320,115 @@
         .nav-cta:hover {
           transform: translateY(-1px);
           box-shadow: 0 5px 16px rgba(0, 0, 0, 0.18);
+        }
+
+        .nav-right {
+          display: flex;
+          align-items: center;
+          gap: 0.75rem;
+          flex-shrink: 0;
+        }
+
+        .lang-menu {
+          position: relative;
+          display: inline-block;
+        }
+
+        .lang-menu summary {
+          list-style: none;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.38rem;
+          padding: 0.36rem 0.72rem;
+          border-radius: var(--r-pill);
+          background: rgba(255, 255, 255, 0.18);
+          border: 1px solid rgba(255, 255, 255, 0.28);
+          color: rgba(255, 255, 255, 0.95);
+          font-family: var(--font-body);
+          font-size: 0.78rem;
+          font-weight: 800;
+          letter-spacing: 0.05em;
+          cursor: pointer;
+          user-select: none;
+          transition: background 0.15s, color 0.15s;
+        }
+
+        .lang-menu summary::-webkit-details-marker {
+          display: none;
+        }
+
+        .lang-menu summary .fa-chevron-down {
+          font-size: 0.65rem;
+          transition: transform 0.18s;
+        }
+
+        .lang-menu[open] summary .fa-chevron-down {
+          transform: rotate(180deg);
+        }
+
+        nav.scrolled .lang-menu summary {
+          background: var(--blue-light);
+          border-color: rgba(58, 158, 228, 0.22);
+          color: var(--ink);
+        }
+
+        .lang-menu-panel {
+          position: absolute;
+          top: calc(100% + 0.5rem);
+          right: 0;
+          min-width: 158px;
+          background: var(--white);
+          border: 1px solid rgba(26, 40, 64, 0.08);
+          border-radius: 14px;
+          box-shadow: 0 14px 34px rgba(18, 34, 62, 0.16);
+          padding: 0.4rem;
+          display: flex;
+          flex-direction: column;
+          gap: 0.15rem;
+          z-index: 200;
+        }
+
+        .lang-menu-panel a {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 0.75rem;
+          padding: 0.48rem 0.7rem;
+          border-radius: 9px;
+          color: var(--ink-soft);
+          text-decoration: none;
+          font-size: 0.85rem;
+          font-weight: 600;
+          transition: background 0.15s, color 0.15s;
+        }
+
+        .lang-menu-panel a:hover {
+          background: var(--blue-light);
+          color: var(--blue-deep);
+        }
+
+        .lang-menu-panel a.active {
+          background: var(--blue-light);
+          color: var(--blue-deep);
+          font-weight: 800;
+        }
+
+        .lang-menu-code {
+          font-size: 0.7rem;
+          font-weight: 800;
+          letter-spacing: 0.06em;
+          opacity: 0.65;
+        }
+
+        .footer-lang-grid {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 0.35rem 0.9rem;
+        }
+
+        .footer-lang-grid a {
+          margin-bottom: 0;
+          font-size: 0.95rem;
         }
 
         /* ── HERO ── */

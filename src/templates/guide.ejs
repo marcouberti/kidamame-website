@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<%- include('../partials/new-head', {
+  title: guide.title,
+  description: guide.description,
+  keywords: guide.keywords,
+  url: canonicalUrl,
+  ogType: 'article'
+}) %>
+
+  <body>
+    <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
+
+      <main style="background: var(--white);">
+        <section class="product" style="padding-top: 8rem;">
+          <div class="container guide-article-container">
+            <p class="section-label reveal">
+              <i class="<%= guide.icon %>"></i> &nbsp;<a href="<%= langConfig.homePath %>"><%= ui.nav.home %></a> &gt;
+              <a href="<%= langConfig.guidesPath %>"><%= ui.guideBottom.guidesLabel %></a> &gt; <%= guide.breadcrumb %>
+            </p>
+            <h1 class="section-title reveal d1"><%- guide.h1Html %></h1>
+
+            <div class="product-simple-content">
+              <p class="reveal d2"><%- guide.lead %></p>
+
+              <div class="simple-gallery reveal">
+                <img src="<%= guide.heroImage %>" class="landscape" alt="<%= guide.heroAlt %>" loading="lazy" />
+              </div>
+
+              <h2><%- guide.introTitle %></h2>
+              <% (guide.introParagraphs || []).forEach(function(p) { %>
+                <p><%- p %></p>
+              <% }); %>
+
+              <h2><%- guide.tableTitle %></h2>
+              <%
+                const th = guide.tableHeaders;
+                const cssLabel = (val) => String(val).replace(/&amp;/g, '&').replace(/'/g, '');
+              %>
+              <div tabindex="0" role="region" aria-labelledby="<%= guide.id %>-table-caption" class="guide-table-wrap">
+                <table class="guide-table"
+                  style="--label-2: '<%= cssLabel(th[1]) %>'; --label-3: '<%= cssLabel(th[2]) %>'; --label-4: '<%= cssLabel(th[3]) %>'; --label-5: '<%= cssLabel(th[4]) %>';">
+                  <caption id="<%= guide.id %>-table-caption"><%= guide.tableCaption %></caption>
+                  <thead>
+                    <tr>
+                      <th scope="col"><%- th[0] %></th>
+                      <th scope="col"><%- th[1] %></th>
+                      <th scope="col"><%- th[2] %></th>
+                      <th scope="col"><%- th[3] %></th>
+                      <th scope="col"><%- th[4] %></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <% guide.apps.forEach(function(app) { %>
+                      <tr class="<%= app.isKidamame ? 'highlight-row' : '' %>">
+                        <th scope="row">
+                          <% if (app.isKidamame) { %>
+                            <a href="<%= app.url %>"><%= app.number %>. <%- app.shortName %></a>
+                          <% } else { %>
+                            <a href="<%= app.url %>" target="_blank" rel="noopener noreferrer"><%= app.number %>. <%- app.shortName %></a>
+                          <% } %>
+                        </th>
+                        <td><%- app.tagline %></td>
+                        <td><%= app.ages %></td>
+                        <td><%- app.offline %></td>
+                        <td><%- app.pricing %></td>
+                      </tr>
+                    <% }); %>
+                  </tbody>
+                </table>
+              </div>
+
+              <h2><%- guide.listTitle %></h2>
+
+              <% guide.apps.forEach(function(app) { %>
+                <div class="app-review-card<%= app.isKidamame ? ' kidamame-pick' : '' %>">
+                  <div class="app-review-header">
+                    <div>
+                      <span class="app-pick-pill<%= app.isKidamame ? '' : ' neutral' %>"><%- app.pill %></span>
+                      <h3 style="margin-top: 0.6rem !important;"><%= app.number %>. <%- app.name %></h3>
+                    </div>
+                  </div>
+                  <div class="app-specs-bar">
+                    <% (app.specs || []).forEach(function(spec) { %>
+                      <span><i class="<%= spec.icon %>"></i> <%- spec.text %></span>
+                    <% }); %>
+                  </div>
+                  <% (app.paragraphs || []).forEach(function(p) { %>
+                    <p><%- p %></p>
+                  <% }); %>
+                  <% if (app.bullets && app.bullets.length) { %>
+                    <ul>
+                      <% app.bullets.forEach(function(b) { %>
+                        <li><%- b %></li>
+                      <% }); %>
+                    </ul>
+                  <% } %>
+                  <% if (app.highlight) { %>
+                    <p><%- app.highlight %></p>
+                  <% } %>
+                  <% if (app.isKidamame) { %>
+                    <%- include('../partials/guide-kidamame-gallery') %>
+                  <% } %>
+                </div>
+                <% if (app.isKidamame) { %>
+                  <%- include('../partials/guide-kidamame-download') %>
+                <% } %>
+              <% }); %>
+
+              <% if (guide.closingSection) { %>
+                <h2><%- guide.closingSection.title %></h2>
+                <% if (guide.closingSection.type === 'ol') { %>
+                  <ol>
+                    <% guide.closingSection.items.forEach(function(item) { %>
+                      <li><%- item %></li>
+                    <% }); %>
+                  </ol>
+                <% } else { %>
+                  <ul>
+                    <% guide.closingSection.items.forEach(function(item) { %>
+                      <li><%- item %></li>
+                    <% }); %>
+                  </ul>
+                <% } %>
+              <% } %>
+
+              <%- include('../partials/guide-bottom', {
+                currentSlug: guide.slug,
+                relatedSlugs: guide.relatedSlugs
+              }) %>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <%- include('../partials/new-footer') %>
+  </body>
+
+</html>

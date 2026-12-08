@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<%- include('../partials/new-head', {
+  title: hub.headTitle,
+  description: hub.description,
+  keywords: hub.keywords,
+  url: canonicalUrl
+}) %>
+
+  <body>
+    <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
+
+      <main style="background: var(--white);">
+        <section class="product" style="padding-top: 8rem;">
+          <div class="container">
+            <p class="section-label reveal">
+              <i class="fa-solid fa-book-open"></i> &nbsp;<a href="<%= langConfig.homePath %>"><%= hub.homeLabel %></a> &gt; <%= hub.breadcrumbLabel %>
+            </p>
+            <h1 class="section-title reveal d1"><%- hub.h1Html %></h1>
+
+            <div class="product-simple-content">
+              <p class="reveal d2"><%- hub.leadHtml %></p>
+
+              <div class="simple-gallery reveal">
+                <img src="<%= hub.heroImage %>" class="landscape" alt="<%= hub.heroAlt %>" loading="lazy" />
+              </div>
+
+              <% hub.groups.forEach(function(grp, gIdx) { %>
+                <div class="reveal" style="margin-top: <%= gIdx === 0 ? '3rem' : '4rem' %>;">
+                  <h2 style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 0.6rem; color: var(--ink);">
+                    <%- grp.heading %>
+                  </h2>
+                  <div class="guides-grid" style="margin-top: 1.5rem;">
+                    <% (locals.guides || []).filter(function(g) { return g.group === grp.key; }).forEach(function(item) { %>
+                      <a href="<%= langConfig.guidesPath %><%= item.slug %>/" class="guide-card">
+                        <div class="guide-card-top" style="margin-bottom: 0.9rem;">
+                          <div class="guide-card-icon"><i class="<%= item.icon %>"></i></div>
+                        </div>
+                        <h3><%= item.shortTitle %></h3>
+                        <p><%= item.description %></p>
+                        <span class="guide-card-link"><%= hub.readGuideLabel %> <i class="fa-solid fa-arrow-right"></i></span>
+                      </a>
+                    <% }); %>
+                  </div>
+                </div>
+              <% }); %>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <%- include('../partials/new-footer') %>
+  </body>
+
+</html>

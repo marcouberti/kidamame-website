@@ -1,4 +1,11 @@
 <%
+  const ui = locals.ui || require('../data/ui-strings')[locals.lang || 'en'];
+  const lc = locals.langConfig || { homePath: '/', guidesPath: '/guides/' };
+  const guidesBasePath = lc.guidesPath.replace(/\/$/, '');
+  const siteBaseUrl = 'https://www.kidamame.com';
+  const homeUrl = siteBaseUrl + lc.homePath;
+  const guidesIndexUrl = siteBaseUrl + lc.guidesPath;
+  const guidesLabel = ui.guideBottom.guidesLabel;
   const currentGuide = (locals.guides || []).find(g => g.slug === locals.currentSlug) || {};
   const relatedList = (locals.relatedSlugs || [])
     .map(slug => (locals.guides || []).find(g => g.slug === slug))
@@ -9,18 +16,18 @@
 <!-- RELATED GUIDES -->
 <div class="reveal" style="margin-top: 4rem;">
   <div style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
-    <h3 style="font-family: var(--font-display); font-size: 1.8rem; color: var(--ink); margin: 0;">More Parenting Guides</h3>
-    <a href="/guides/" style="font-size: 0.95rem; font-weight: 800; color: var(--blue);">View all guides &rarr;</a>
+    <h3 style="font-family: var(--font-display); font-size: 1.8rem; color: var(--ink); margin: 0;"><%= ui.guideBottom.moreGuidesHeading %></h3>
+    <a href="<%= lc.guidesPath %>" style="font-size: 0.95rem; font-weight: 800; color: var(--blue);"><%= ui.guideBottom.viewAllGuides %> &rarr;</a>
   </div>
   <div class="guides-grid" style="margin-top: 1.2rem;">
     <% relatedList.forEach(function(item) { %>
-      <a href="/guides/<%= item.slug %>/" class="guide-card">
+      <a href="<%= lc.guidesPath %><%= item.slug %>/" class="guide-card">
         <div class="guide-card-top" style="margin-bottom: 0.8rem;">
           <div class="guide-card-icon"><i class="<%= item.icon %>"></i></div>
         </div>
         <h3><%= item.shortTitle %></h3>
         <p><%= item.description %></p>
-        <span class="guide-card-link">Read guide <i class="fa-solid fa-arrow-right"></i></span>
+        <span class="guide-card-link"><%= ui.guideBottom.readGuide %> <i class="fa-solid fa-arrow-right"></i></span>
       </a>
     <% }); %>
   </div>
@@ -39,19 +46,19 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.kidamame.com/"
+          "item": <%- JSON.stringify(homeUrl) %>
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Guides",
-          "item": "https://www.kidamame.com/guides/"
+          "name": <%- JSON.stringify(guidesLabel) %>,
+          "item": <%- JSON.stringify(guidesIndexUrl) %>
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": <%- JSON.stringify(currentGuide.shortTitle) %>,
-          "item": "https://www.kidamame.com/guides/<%= currentGuide.slug %>/"
+          "item": <%- JSON.stringify(guidesIndexUrl + currentGuide.slug + '/') %>
         }
       ]
     },
@@ -59,10 +66,11 @@
       "@type": "Article",
       "headline": <%- JSON.stringify(currentGuide.title) %>,
       "description": <%- JSON.stringify(currentGuide.description) %>,
+      "inLanguage": <%- JSON.stringify(locals.lang || 'en') %>,
       "author": {
         "@type": "Organization",
         "name": "Kidamame",
-        "url": "https://www.kidamame.com/"
+        "url": <%- JSON.stringify(homeUrl) %>
       },
       "publisher": {
         "@type": "Organization",
@@ -72,11 +80,10 @@
           "url": "https://www.kidamame.com/images/weblogo.webp"
         }
       },
-      "mainEntityOfPage": "https://www.kidamame.com/guides/<%= currentGuide.slug %>/",
+      "mainEntityOfPage": <%- JSON.stringify(guidesIndexUrl + currentGuide.slug + '/') %>,
       "image": "https://www.kidamame.com/images/hero_image.webp"
     }
   ]
 }
 </script>
 <% } %>
-</div>

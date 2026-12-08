@@ -12,6 +12,8 @@
       <meta name="p:domain_verify" content="af5562d3d262d4099286f9876db719f9" />
       <!-- Open Graph / Facebook -->
       <meta property="og:type" content="website" />
+      <meta property="og:locale" content="en_US" />
+      
       <meta property="og:url" content="https://www.kidamame.com/press-kit/" />
       <meta property="og:title" content="Press Kit — Kidamame &amp; Kidamame Discovery" />
       <meta property="og:description"
@@ -31,8 +33,9 @@
       <meta name="twitter:image" content="https://www.kidamame.com/images/hero_image.webp" />
       <meta name="twitter:image:alt" content="Kidamame Discovery - A calm, interactive world designed for families" />
 
-      <!-- Canonical URL -->
+      <!-- Canonical URL & Hreflang -->
       <link rel="canonical" href="https://www.kidamame.com/press-kit/">
+      
 
       <!-- iOS Smart App Banner (native Safari banner linking to the App Store) -->
       <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=https://www.kidamame.com/press-kit/" />
@@ -45,8 +48,8 @@
       {
         "@type": "Organization",
         "name": "KIDAMAME",
-        "legalName": "KIDAMAME® — Marco Uberti",
-        "description": "Independent family studio creating calm, ad-free, Montessori-inspired educational apps for kids ages 4–10. No subscriptions, no ads, no tracking, 100% offline.",
+        "legalName": "KIDAMAME® - Marco Uberti",
+        "description": "Independent family studio creating calm, ad-free, Montessori-inspired educational apps for kids ages 4-10. No subscriptions, no ads, no tracking, 100% offline.",
         "url": "https://www.kidamame.com/",
         "logo": "https://www.kidamame.com/images/weblogo.webp",
         "founder": {
@@ -76,7 +79,7 @@
             "url": "https://www.kidamame.com/discovery/",
             "applicationCategory": "EducationalApplication",
             "operatingSystem": "iOS, iPadOS, Android",
-            "description": "Calm, Montessori-inspired nature and science exploration app for kids ages 4–10. 100% offline, no ads, no tracking, and no subscriptions."
+            "description": "Calm, Montessori-inspired nature and science exploration app for kids ages 4-10. 100% offline, no ads, no tracking, and no subscriptions."
           }
         }
       },
@@ -313,6 +316,115 @@
         .nav-cta:hover {
           transform: translateY(-1px);
           box-shadow: 0 5px 16px rgba(0, 0, 0, 0.18);
+        }
+
+        .nav-right {
+          display: flex;
+          align-items: center;
+          gap: 0.75rem;
+          flex-shrink: 0;
+        }
+
+        .lang-menu {
+          position: relative;
+          display: inline-block;
+        }
+
+        .lang-menu summary {
+          list-style: none;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.38rem;
+          padding: 0.36rem 0.72rem;
+          border-radius: var(--r-pill);
+          background: rgba(255, 255, 255, 0.18);
+          border: 1px solid rgba(255, 255, 255, 0.28);
+          color: rgba(255, 255, 255, 0.95);
+          font-family: var(--font-body);
+          font-size: 0.78rem;
+          font-weight: 800;
+          letter-spacing: 0.05em;
+          cursor: pointer;
+          user-select: none;
+          transition: background 0.15s, color 0.15s;
+        }
+
+        .lang-menu summary::-webkit-details-marker {
+          display: none;
+        }
+
+        .lang-menu summary .fa-chevron-down {
+          font-size: 0.65rem;
+          transition: transform 0.18s;
+        }
+
+        .lang-menu[open] summary .fa-chevron-down {
+          transform: rotate(180deg);
+        }
+
+        nav.scrolled .lang-menu summary {
+          background: var(--blue-light);
+          border-color: rgba(58, 158, 228, 0.22);
+          color: var(--ink);
+        }
+
+        .lang-menu-panel {
+          position: absolute;
+          top: calc(100% + 0.5rem);
+          right: 0;
+          min-width: 158px;
+          background: var(--white);
+          border: 1px solid rgba(26, 40, 64, 0.08);
+          border-radius: 14px;
+          box-shadow: 0 14px 34px rgba(18, 34, 62, 0.16);
+          padding: 0.4rem;
+          display: flex;
+          flex-direction: column;
+          gap: 0.15rem;
+          z-index: 200;
+        }
+
+        .lang-menu-panel a {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 0.75rem;
+          padding: 0.48rem 0.7rem;
+          border-radius: 9px;
+          color: var(--ink-soft);
+          text-decoration: none;
+          font-size: 0.85rem;
+          font-weight: 600;
+          transition: background 0.15s, color 0.15s;
+        }
+
+        .lang-menu-panel a:hover {
+          background: var(--blue-light);
+          color: var(--blue-deep);
+        }
+
+        .lang-menu-panel a.active {
+          background: var(--blue-light);
+          color: var(--blue-deep);
+          font-weight: 800;
+        }
+
+        .lang-menu-code {
+          font-size: 0.7rem;
+          font-weight: 800;
+          letter-spacing: 0.06em;
+          opacity: 0.65;
+        }
+
+        .footer-lang-grid {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 0.35rem 0.9rem;
+        }
+
+        .footer-lang-grid a {
+          margin-bottom: 0;
+          font-size: 0.95rem;
         }
 
         /* ── HERO ── */
@@ -2423,10 +2535,11 @@
 </head>
 
     <body>
-        <nav id="nav" class="always-scrolled scrolled">
+        
+<nav id="nav" class="always-scrolled scrolled">
   <a href="/" class="nav-logo">
     <img src="/images/k.png" alt="Kidamame logo" />
-    <span class="nav-logo-text">Kidamame<sup>®</sup></span>
+    <span class="nav-logo-text">Kidamame<sup>&reg;</sup></span>
   </a>
   
     <ul class="nav-links">
@@ -2436,41 +2549,14 @@
         <li><a href="#footer">Contacts</a></li>
         
     </ul>
-    <!-- VECCHIO BOTTONE NEWSLETTER -->
-    <a href="https://kidamame.substack.com" target="_blank" rel="noopener noreferrer" class="nav-cta"><i
-        class="fa-regular fa-envelope"></i> <span class="nav-cta-text">Newsletter</span></a>
-
-    <!-- NUOVO BOTTONE DOWNLOAD (commentato in attesa del lancio):
-    <a href="/#apps" id="nav-download-btn" class="nav-cta" onclick="handleDownloadNavClick(event)">
-      <i class="fa-solid fa-download"></i> <span class="nav-cta-text">Download</span>
-    </a>
-
-    <script>
-      function handleDownloadNavClick(event) {
-        // 1. Check for Android
-        const isAndroid = /android/i.test(navigator.userAgent);
-
-        // 2. Check for iOS (iPhone, iPod) 
-        // + iPad (Legacy and Modern with Desktop Mode)
-        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
-          (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-
-        if (isAndroid) {
-          event.preventDefault();
-          // Google Play Store URL
-          window.location.href = "https://play.google.com/store/apps/details?id=com.kidamame.discovery.app";
-        }
-        else if (isIOS) {
-          event.preventDefault();
-          // Apple App Store URL
-          window.location.href = "https://apps.apple.com/app/id6770446769";
-        }
-        // Desktop users will simply follow the href="/#ourapps"
-      }
-    </script>
-    -->
+    <div class="nav-right">
+      
+      <a href="https://kidamame.substack.com" target="_blank" rel="noopener noreferrer" class="nav-cta"><i
+          class="fa-regular fa-envelope"></i> <span class="nav-cta-text">Newsletter</span></a>
+    </div>
     
 </nav>
+
 
             <main>
                 <!-- LEGAL CONTENT / PRESS KIT -->
@@ -2631,7 +2717,8 @@
                 </section>
             </main>
 
-            <!-- FOOTER -->
+            
+<!-- FOOTER -->
 <footer id="footer">
   <div class="footer-grid">
 
@@ -2661,7 +2748,7 @@
       <a href="/guides/"><i class="fa-solid fa-book-open"></i>Parenting Guides</a>
     </div>
     <div class="footer-col">
-      <h5>Contacts & Media</h5>
+      <h5>Contacts &amp; Media</h5>
       <a href="mailto:info@kidamame.com"><i class="fa-regular fa-envelope"></i>info@kidamame.com</a>
       <a href="/press-kit/"><i class="fa-regular fa-folder-open"></i>Press Kit</a>
     </div>
@@ -2669,31 +2756,23 @@
       <h5>Legal</h5>
       <a href="/privacy/" style="text-decoration: underline; text-underline-offset: 4px;">Privacy
         Policy</a>
-      <!-- Cookie links hidden while Cookiebot is disabled (uncomment to re-enable):
-      <a href="/cookie/" style="text-decoration: underline; text-underline-offset: 4px;">Cookie
-        Policy</a>
-      -->
       <a href="/terms/" style="text-decoration: underline; text-underline-offset: 4px;">Terms of
         Service</a>
-      <!--
-      <a href="javascript:Cookiebot.show()" style="text-decoration: underline; text-underline-offset: 4px;">Customize
-        Cookies</a>
-      -->
+      
     </div>
   </div>
   <div class="footer-bottom">
     <p class="copyright">
-      &copy; <span id="dynamic-year">2026</span> KIDAMAME<sup>&reg;</sup> a trademark of Marco Uberti. All rights
-      reserved.<br />Registered office:
+      &copy; <span id="dynamic-year">2026</span> KIDAMAME<sup>&reg;</sup> a trademark of Marco Uberti. All rights reserved.<br />Registered office:
       Via Casarola 13, 24032 Torre de' Busi (BG), Italy. VAT number
-      04896640168 | REA number BG 498984.
+      04896640168 | REA BG 498984.
     </p>
   </div>
 </footer>
 
 <!-- LIGHTBOX MODAL -->
 <div id="simple-lightbox" class="lightbox-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
-  <button type="button" class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Chiudi visualizzazione ingrandita">
+  <button type="button" class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Close enlarged view">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <line x1="18" y1="6" x2="6" y2="18"></line>
       <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -2793,7 +2872,75 @@
   } else {
     initLightbox();
   }
+
+  // Close header language dropdown on outside click or Escape
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.lang-menu[open]').forEach(function (menu) {
+      if (!menu.contains(e.target)) menu.removeAttribute('open');
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.lang-menu[open]').forEach(function (menu) {
+        menu.removeAttribute('open');
+      });
+    }
+  });
+
+  // Preserve browsing language across all supported languages when visiting untranslated pages
+  (function () {
+    const currentLang = "en";
+    const pageHasTranslations = false;
+    const LANG_ROUTES = {"it":{"/":"/it/","/discovery/":"/it/discovery/","/guides/":"/it/guide/"},"fr":{"/":"/fr/","/discovery/":"/fr/discovery/","/guides/":"/fr/guides/"},"de":{"/":"/de/","/discovery/":"/de/discovery/","/guides/":"/de/ratgeber/"},"es":{"/":"/es/","/discovery/":"/es/discovery/","/guides/":"/es/guias/"},"pt":{"/":"/pt/","/discovery/":"/pt/discovery/","/guides/":"/pt/guias/"}};
+
+    if (pageHasTranslations) {
+      try {
+        sessionStorage.setItem('kidamame_lang', currentLang);
+      } catch (_) {}
+      return;
+    }
+
+    let preferredLang = null;
+    try {
+      preferredLang = sessionStorage.getItem('kidamame_lang');
+    } catch (_) {}
+
+    if (!preferredLang && document.referrer) {
+      try {
+        const refUrl = new URL(document.referrer);
+        if (refUrl.origin === window.location.origin) {
+          const matchedCode = Object.keys(LANG_ROUTES).find(function (code) {
+            return refUrl.pathname.startsWith('/' + code + '/');
+          });
+          if (matchedCode) {
+            preferredLang = matchedCode;
+            sessionStorage.setItem('kidamame_lang', matchedCode);
+          }
+        }
+      } catch (_) {}
+    }
+
+    const routes = preferredLang ? LANG_ROUTES[preferredLang] : null;
+    if (!routes) return;
+
+    function rewriteLangLinks() {
+      const links = document.querySelectorAll('a[href]');
+      links.forEach(function (link) {
+        const rawHref = link.getAttribute('href');
+        if (rawHref && Object.prototype.hasOwnProperty.call(routes, rawHref)) {
+          link.setAttribute('href', routes[rawHref]);
+        }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', rewriteLangLinks);
+    } else {
+      rewriteLangLinks();
+    }
+  })();
 </script>
+
     </body>
 
 </html>

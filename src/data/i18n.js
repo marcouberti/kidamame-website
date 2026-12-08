@@ -1,0 +1,162 @@
+const { getGuideTranslationGroups } = require('./guides');
+const SITE_URL = 'https://www.kidamame.com';
+
+const LANG_CONFIG = {
+  en: {
+    code: 'en',
+    ogLocale: 'en_US',
+    prefix: '',
+    homePath: '/',
+    discoveryPath: '/discovery/',
+    guidesPath: '/guides/',
+    label: 'EN',
+    nativeName: 'English'
+  },
+  it: {
+    code: 'it',
+    ogLocale: 'it_IT',
+    prefix: '/it',
+    homePath: '/it/',
+    discoveryPath: '/it/discovery/',
+    guidesPath: '/it/guide/',
+    label: 'IT',
+    nativeName: 'Italiano'
+  },
+  fr: {
+    code: 'fr',
+    ogLocale: 'fr_FR',
+    prefix: '/fr',
+    homePath: '/fr/',
+    discoveryPath: '/fr/discovery/',
+    guidesPath: '/fr/guides/',
+    label: 'FR',
+    nativeName: 'Français'
+  },
+  de: {
+    code: 'de',
+    ogLocale: 'de_DE',
+    prefix: '/de',
+    homePath: '/de/',
+    discoveryPath: '/de/discovery/',
+    guidesPath: '/de/ratgeber/',
+    label: 'DE',
+    nativeName: 'Deutsch'
+  },
+  es: {
+    code: 'es',
+    ogLocale: 'es_ES',
+    prefix: '/es',
+    homePath: '/es/',
+    discoveryPath: '/es/discovery/',
+    guidesPath: '/es/guias/',
+    label: 'ES',
+    nativeName: 'Español'
+  },
+  pt: {
+    code: 'pt',
+    ogLocale: 'pt_PT',
+    prefix: '/pt',
+    homePath: '/pt/',
+    discoveryPath: '/pt/discovery/',
+    guidesPath: '/pt/guias/',
+    label: 'PT',
+    nativeName: 'Português'
+  }
+};
+
+const TRANSLATION_GROUPS = [
+  {
+    id: 'home',
+    priority: '1.0',
+    changefreq: 'weekly',
+    urls: {
+      en: '/',
+      it: '/it/',
+      fr: '/fr/',
+      de: '/de/',
+      es: '/es/',
+      pt: '/pt/'
+    }
+  },
+  {
+    id: 'discovery',
+    priority: '0.9',
+    changefreq: 'monthly',
+    urls: {
+      en: '/discovery/',
+      it: '/it/discovery/',
+      fr: '/fr/discovery/',
+      de: '/de/discovery/',
+      es: '/es/discovery/',
+      pt: '/pt/discovery/'
+    }
+  },
+  {
+    id: 'guides-index',
+    priority: '0.7',
+    changefreq: 'weekly',
+    urls: {
+      en: '/guides/',
+      it: '/it/guide/',
+      fr: '/fr/guides/',
+      de: '/de/ratgeber/',
+      es: '/es/guias/',
+      pt: '/pt/guias/'
+    }
+  },
+  ...getGuideTranslationGroups()
+];
+
+function detectLangFromPath(relPath) {
+  for (const cfg of Object.values(LANG_CONFIG)) {
+    if (cfg.prefix && relPath.startsWith(cfg.prefix + '/')) {
+      return cfg.code;
+    }
+  }
+  return 'en';
+}
+
+function getPageI18n(relPath) {
+  const lang = detectLangFromPath(relPath);
+  const group = TRANSLATION_GROUPS.find((g) => Object.values(g.urls).includes(relPath));
+
+  if (group) {
+    const alternates = Object.entries(group.urls).map(([code, p]) => ({
+      hreflang: code,
+      href: SITE_URL + p,
+      ogLocale: LANG_CONFIG[code].ogLocale
+    }));
+    alternates.push({
+      hreflang: 'x-default',
+      href: SITE_URL + group.urls.en
+    });
+
+    const switchUrls = { ...group.urls };
+    return {
+      lang,
+      langConfig: LANG_CONFIG[lang],
+      alternates,
+      switchUrls
+    };
+  }
+
+  const switchUrls = {};
+  for (const [code, cfg] of Object.entries(LANG_CONFIG)) {
+    switchUrls[code] = code === 'en' ? relPath : cfg.homePath;
+  }
+
+  return {
+    lang,
+    langConfig: LANG_CONFIG[lang],
+    alternates: [],
+    switchUrls
+  };
+}
+
+module.exports = {
+  SITE_URL,
+  LANG_CONFIG,
+  TRANSLATION_GROUPS,
+  detectLangFromPath,
+  getPageI18n
+};

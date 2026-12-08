@@ -5,17 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes, viewport-fit=cover" />
   
       <meta name="description"
-        content="Explore 6 interactive biomes, 120+ animals &amp; plants, and 400 nature facts. Calm, Montessori-inspired app for kids 4–10. 100% offline, no ads, no subscriptions." />
+        content="Explore 6 interactive biomes, 120+ animals &amp; plants, and 400 nature facts. Calm, Montessori-inspired app for kids 4-10. 100% offline, no ads, no subscriptions." />
       <meta name="keywords"
         content="Kidamame Discovery, Montessori nature app for kids, offline kids app for flights, low stimulation apps for kids 4-10, no subscription kids apps, animal and biome app for kids, calm educational apps" />
       <!-- Pinterest verify domain -->
       <meta name="p:domain_verify" content="af5562d3d262d4099286f9876db719f9" />
       <!-- Open Graph / Facebook -->
       <meta property="og:type" content="website" />
+      <meta property="og:locale" content="en_US" />
+      
+      <meta property="og:locale:alternate" content="it_IT" />
+      
+      <meta property="og:locale:alternate" content="fr_FR" />
+      
+      <meta property="og:locale:alternate" content="de_DE" />
+      
+      <meta property="og:locale:alternate" content="es_ES" />
+      
+      <meta property="og:locale:alternate" content="pt_PT" />
+      
       <meta property="og:url" content="https://www.kidamame.com/discovery/" />
       <meta property="og:title" content="Kidamame Discovery | Calm, Offline Montessori Nature App for Kids" />
       <meta property="og:description"
-        content="Explore 6 interactive biomes, 120+ animals &amp; plants, and 400 nature facts. Calm, Montessori-inspired app for kids 4–10. 100% offline, no ads, no subscriptions." />
+        content="Explore 6 interactive biomes, 120+ animals &amp; plants, and 400 nature facts. Calm, Montessori-inspired app for kids 4-10. 100% offline, no ads, no subscriptions." />
       <meta property="og:image" content="https://www.kidamame.com/images/hero_image.webp" />
       <meta property="og:image:width" content="2048" />
       <meta property="og:image:height" content="1684" />
@@ -27,12 +39,27 @@
       <meta name="twitter:url" content="https://www.kidamame.com/discovery/" />
       <meta name="twitter:title" content="Kidamame Discovery | Calm, Offline Montessori Nature App for Kids" />
       <meta name="twitter:description"
-        content="Explore 6 interactive biomes, 120+ animals &amp; plants, and 400 nature facts. Calm, Montessori-inspired app for kids 4–10. 100% offline, no ads, no subscriptions." />
+        content="Explore 6 interactive biomes, 120+ animals &amp; plants, and 400 nature facts. Calm, Montessori-inspired app for kids 4-10. 100% offline, no ads, no subscriptions." />
       <meta name="twitter:image" content="https://www.kidamame.com/images/hero_image.webp" />
       <meta name="twitter:image:alt" content="Kidamame Discovery - A calm, interactive world designed for families" />
 
-      <!-- Canonical URL -->
+      <!-- Canonical URL & Hreflang -->
       <link rel="canonical" href="https://www.kidamame.com/discovery/">
+      
+      <link rel="alternate" hreflang="en" href="https://www.kidamame.com/discovery/" />
+      
+      <link rel="alternate" hreflang="it" href="https://www.kidamame.com/it/discovery/" />
+      
+      <link rel="alternate" hreflang="fr" href="https://www.kidamame.com/fr/discovery/" />
+      
+      <link rel="alternate" hreflang="de" href="https://www.kidamame.com/de/discovery/" />
+      
+      <link rel="alternate" hreflang="es" href="https://www.kidamame.com/es/discovery/" />
+      
+      <link rel="alternate" hreflang="pt" href="https://www.kidamame.com/pt/discovery/" />
+      
+      <link rel="alternate" hreflang="x-default" href="https://www.kidamame.com/discovery/" />
+      
 
       <!-- iOS Smart App Banner (native Safari banner linking to the App Store) -->
       <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=https://www.kidamame.com/discovery/" />
@@ -45,8 +72,8 @@
       {
         "@type": "Organization",
         "name": "KIDAMAME",
-        "legalName": "KIDAMAME® — Marco Uberti",
-        "description": "Independent family studio creating calm, ad-free, Montessori-inspired educational apps for kids ages 4–10. No subscriptions, no ads, no tracking, 100% offline.",
+        "legalName": "KIDAMAME® - Marco Uberti",
+        "description": "Independent family studio creating calm, ad-free, Montessori-inspired educational apps for kids ages 4-10. No subscriptions, no ads, no tracking, 100% offline.",
         "url": "https://www.kidamame.com/",
         "logo": "https://www.kidamame.com/images/weblogo.webp",
         "founder": {
@@ -76,7 +103,7 @@
             "url": "https://www.kidamame.com/discovery/",
             "applicationCategory": "EducationalApplication",
             "operatingSystem": "iOS, iPadOS, Android",
-            "description": "Calm, Montessori-inspired nature and science exploration app for kids ages 4–10. 100% offline, no ads, no tracking, and no subscriptions."
+            "description": "Calm, Montessori-inspired nature and science exploration app for kids ages 4-10. 100% offline, no ads, no tracking, and no subscriptions."
           }
         }
       },
@@ -313,6 +340,115 @@
         .nav-cta:hover {
           transform: translateY(-1px);
           box-shadow: 0 5px 16px rgba(0, 0, 0, 0.18);
+        }
+
+        .nav-right {
+          display: flex;
+          align-items: center;
+          gap: 0.75rem;
+          flex-shrink: 0;
+        }
+
+        .lang-menu {
+          position: relative;
+          display: inline-block;
+        }
+
+        .lang-menu summary {
+          list-style: none;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.38rem;
+          padding: 0.36rem 0.72rem;
+          border-radius: var(--r-pill);
+          background: rgba(255, 255, 255, 0.18);
+          border: 1px solid rgba(255, 255, 255, 0.28);
+          color: rgba(255, 255, 255, 0.95);
+          font-family: var(--font-body);
+          font-size: 0.78rem;
+          font-weight: 800;
+          letter-spacing: 0.05em;
+          cursor: pointer;
+          user-select: none;
+          transition: background 0.15s, color 0.15s;
+        }
+
+        .lang-menu summary::-webkit-details-marker {
+          display: none;
+        }
+
+        .lang-menu summary .fa-chevron-down {
+          font-size: 0.65rem;
+          transition: transform 0.18s;
+        }
+
+        .lang-menu[open] summary .fa-chevron-down {
+          transform: rotate(180deg);
+        }
+
+        nav.scrolled .lang-menu summary {
+          background: var(--blue-light);
+          border-color: rgba(58, 158, 228, 0.22);
+          color: var(--ink);
+        }
+
+        .lang-menu-panel {
+          position: absolute;
+          top: calc(100% + 0.5rem);
+          right: 0;
+          min-width: 158px;
+          background: var(--white);
+          border: 1px solid rgba(26, 40, 64, 0.08);
+          border-radius: 14px;
+          box-shadow: 0 14px 34px rgba(18, 34, 62, 0.16);
+          padding: 0.4rem;
+          display: flex;
+          flex-direction: column;
+          gap: 0.15rem;
+          z-index: 200;
+        }
+
+        .lang-menu-panel a {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 0.75rem;
+          padding: 0.48rem 0.7rem;
+          border-radius: 9px;
+          color: var(--ink-soft);
+          text-decoration: none;
+          font-size: 0.85rem;
+          font-weight: 600;
+          transition: background 0.15s, color 0.15s;
+        }
+
+        .lang-menu-panel a:hover {
+          background: var(--blue-light);
+          color: var(--blue-deep);
+        }
+
+        .lang-menu-panel a.active {
+          background: var(--blue-light);
+          color: var(--blue-deep);
+          font-weight: 800;
+        }
+
+        .lang-menu-code {
+          font-size: 0.7rem;
+          font-weight: 800;
+          letter-spacing: 0.06em;
+          opacity: 0.65;
+        }
+
+        .footer-lang-grid {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 0.35rem 0.9rem;
+        }
+
+        .footer-lang-grid a {
+          margin-bottom: 0;
+          font-size: 0.95rem;
         }
 
         /* ── HERO ── */
@@ -2423,10 +2559,11 @@
 </head>
 
   <body>
-    <nav id="nav" class="always-scrolled scrolled">
+    
+<nav id="nav" class="always-scrolled scrolled">
   <a href="/" class="nav-logo">
     <img src="/images/k.png" alt="Kidamame logo" />
-    <span class="nav-logo-text">Kidamame<sup>®</sup></span>
+    <span class="nav-logo-text">Kidamame<sup>&reg;</sup></span>
   </a>
   
     <ul class="nav-links">
@@ -2436,64 +2573,70 @@
         <li><a href="#footer">Contacts</a></li>
         
     </ul>
-    <!-- VECCHIO BOTTONE NEWSLETTER -->
-    <a href="https://kidamame.substack.com" target="_blank" rel="noopener noreferrer" class="nav-cta"><i
-        class="fa-regular fa-envelope"></i> <span class="nav-cta-text">Newsletter</span></a>
-
-    <!-- NUOVO BOTTONE DOWNLOAD (commentato in attesa del lancio):
-    <a href="/#apps" id="nav-download-btn" class="nav-cta" onclick="handleDownloadNavClick(event)">
-      <i class="fa-solid fa-download"></i> <span class="nav-cta-text">Download</span>
-    </a>
-
-    <script>
-      function handleDownloadNavClick(event) {
-        // 1. Check for Android
-        const isAndroid = /android/i.test(navigator.userAgent);
-
-        // 2. Check for iOS (iPhone, iPod) 
-        // + iPad (Legacy and Modern with Desktop Mode)
-        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
-          (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-
-        if (isAndroid) {
-          event.preventDefault();
-          // Google Play Store URL
-          window.location.href = "https://play.google.com/store/apps/details?id=com.kidamame.discovery.app";
-        }
-        else if (isIOS) {
-          event.preventDefault();
-          // Apple App Store URL
-          window.location.href = "https://apps.apple.com/app/id6770446769";
-        }
-        // Desktop users will simply follow the href="/#ourapps"
-      }
-    </script>
-    -->
+    <div class="nav-right">
+      
+      <details class="lang-menu">
+        <summary aria-label="Language selector">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
+          <span>EN</span>
+          <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        </summary>
+        <div class="lang-menu-panel" role="menu">
+          
+            <a href="/discovery/" hreflang="en" role="menuitem" class="active" aria-current="page">
+              <span>English</span>
+              <span class="lang-menu-code">EN</span>
+            </a>
+          
+            <a href="/it/discovery/" hreflang="it" role="menuitem" class="">
+              <span>Italiano</span>
+              <span class="lang-menu-code">IT</span>
+            </a>
+          
+            <a href="/fr/discovery/" hreflang="fr" role="menuitem" class="">
+              <span>Français</span>
+              <span class="lang-menu-code">FR</span>
+            </a>
+          
+            <a href="/de/discovery/" hreflang="de" role="menuitem" class="">
+              <span>Deutsch</span>
+              <span class="lang-menu-code">DE</span>
+            </a>
+          
+            <a href="/es/discovery/" hreflang="es" role="menuitem" class="">
+              <span>Español</span>
+              <span class="lang-menu-code">ES</span>
+            </a>
+          
+            <a href="/pt/discovery/" hreflang="pt" role="menuitem" class="">
+              <span>Português</span>
+              <span class="lang-menu-code">PT</span>
+            </a>
+          
+        </div>
+      </details>
+      
+      <a href="https://kidamame.substack.com" target="_blank" rel="noopener noreferrer" class="nav-cta"><i
+          class="fa-regular fa-envelope"></i> <span class="nav-cta-text">Newsletter</span></a>
+    </div>
     
 </nav>
+
 
       <main style="background: var(--white);">
         <!-- PRODUCT -->
         <section class="product" id="apps" style="padding-top: 8rem;">
           <div class="container">
-            <p class="section-label reveal"><i class="fa-solid fa-mobile-screen"></i> &nbsp;<a href="/">Home</a> &gt;
-              Apps</p>
+            <p class="section-label reveal">
+              <i class="fa-solid fa-mobile-screen"></i> &nbsp;<a href="/">Home</a> &gt; Apps
+            </p>
             <h1 class="section-title reveal d1">Kidamame <em>Discovery</em></h1>
 
             <div class="product-simple-content">
-              <p class="reveal d2">
-                Welcome to a calm, interactive world designed for <strong>children ages 4–10</strong> and their
-                families.
-                <strong>Kidamame Discovery</strong> replaces
-                fast-paced goals and instructions with <strong>child-led exploration</strong>, inviting kids to touch,
-                play, and learn at their own pace. Operating <strong>100% offline</strong> with no internet connection
-                required,
-                it is the perfect peaceful companion for flights, road trips, and family travel.
-              </p>
+              <p class="reveal d2">Welcome to a calm, interactive world designed for <strong>children ages 4-10</strong> and their families. <strong>Kidamame Discovery</strong> replaces fast-paced goals and instructions with <strong>child-led exploration</strong>, inviting kids to touch, play, and learn at their own pace. Operating <strong>100% offline</strong> with no internet connection required, it is the perfect peaceful companion for flights, road trips, and family travel.</p>
 
               <div class="simple-gallery reveal d3">
-                <img src="/images/kidamame_discovery_hero.webp" class="landscape"
-                  alt="Kidamame Discovery interactive biome selection map showing the Alps, African Savannah, Australian Outback, Arctic, Sonoran Desert, and Amazon Rainforest."
+                <img src="/images/kidamame_discovery_hero.webp" class="landscape" alt="Kidamame Discovery interactive biome selection map showing the Alps, African Savannah, Australian Outback, Arctic, Sonoran Desert, and Amazon Rainforest."
                   fetchpriority="high" />
               </div>
 
@@ -2505,8 +2648,7 @@
                 </h2>
                 <p
                   style="font-size: 0.95rem; color: var(--ink-soft); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6;">
-                  Download for free and explore the first biome together. Unlock all 6 biomes with a single one-time
-                  purchase. No ads, no subscriptions.
+                  Download for free and explore the first biome together. Unlock all 6 biomes with a single one-time purchase. No ads, no subscriptions.
                 </p>
                 <div class="store-badges store-badges--center">
                   <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
@@ -2521,183 +2663,162 @@
 
               <!-- AT-A-GLANCE SPECS FOR PARENTS & AI SEARCH (GEO) -->
               <ul class="specs-glance-grid reveal" role="list" aria-label="Kidamame Discovery Key Facts for Parents">
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-child-reaching"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>Ages 4–10 &amp; Family</strong>
-                    <span>Co-viewing with younger kids or independent reading</span>
-                  </div>
-                </li>
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-earth-americas"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>6 Interactive Biomes</strong>
-                    <span>Alps, Savannah, Outback, Arctic, Sonoran Desert &amp; Amazon</span>
-                  </div>
-                </li>
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>120+ Elements &amp; 400 Facts</strong>
-                    <span>Animals, plants &amp; natural phenomena to discover</span>
-                  </div>
-                </li>
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-volume-high"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>Authentic Nature Audio</strong>
-                    <span>Real animal calls and relaxing ambient soundscapes</span>
-                  </div>
-                </li>
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-plane-departure"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>100% Offline Ready</strong>
-                    <span>Works in airplane mode with zero Wi-Fi or buffering</span>
-                  </div>
-                </li>
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-unlock-keyhole"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>Free Trial, No Subscription</strong>
-                    <span>Try for free; one-time unlock behind a Parental Gate</span>
-                  </div>
-                </li>
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-users"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>Family Sharing</strong>
-                    <span>Automatic on iOS; on Android or across Apple &amp; Android, just write to us for a free unlock</span>
-                  </div>
-                </li>
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>Strict Kids' Privacy</strong>
-                    <span>Zero ads, zero data tracking, and no login required</span>
-                  </div>
-                </li>
-                <li class="spec-pill-card">
-                  <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-language"></i></div>
-                  <div class="spec-pill-text">
-                    <strong>6 Languages Included</strong>
-                    <span>English, Italian, French, German, Spanish &amp; Portuguese</span>
-                  </div>
-                </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-child-reaching"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>Ages 4-10 &amp; Family</strong>
+                      <span>Co-viewing with younger kids or independent reading</span>
+                    </div>
+                  </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-earth-americas"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>6 Interactive Biomes</strong>
+                      <span>Alps, Savannah, Outback, Arctic, Sonoran Desert &amp; Amazon</span>
+                    </div>
+                  </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>120+ Elements &amp; 400 Facts</strong>
+                      <span>Animals, plants &amp; natural phenomena to discover</span>
+                    </div>
+                  </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-volume-high"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>Authentic Nature Audio</strong>
+                      <span>Real animal calls and relaxing ambient soundscapes</span>
+                    </div>
+                  </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-plane-departure"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>100% Offline Ready</strong>
+                      <span>Works in airplane mode with zero Wi-Fi or buffering</span>
+                    </div>
+                  </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-unlock-keyhole"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>Free Trial, No Subscription</strong>
+                      <span>Try for free; one-time unlock behind a Parental Gate</span>
+                    </div>
+                  </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-users"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>Family Sharing</strong>
+                      <span>Automatic on iOS; on Android or across Apple &amp; Android, just write to us for a free unlock</span>
+                    </div>
+                  </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>Strict Kids' Privacy</strong>
+                      <span>Zero ads, zero data tracking, and no login required</span>
+                    </div>
+                  </li>
+                
+                  <li class="spec-pill-card">
+                    <div class="spec-pill-icon" aria-hidden="true"><i class="fa-solid fa-language"></i></div>
+                    <div class="spec-pill-text">
+                      <strong>6 Languages Included</strong>
+                      <span>English, Italian, French, German, Spanish &amp; Portuguese</span>
+                    </div>
+                  </li>
+                
               </ul>
 
-              <div class="reveal" style="margin-top: 2.5rem;">
-                <h2
-                  style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
-                  Pure Exploration &amp; Wonder</h2>
-                <p>
-                  Built entirely around curiosity and <strong>Montessori principles</strong>, there are absolutely
-                  <strong>no things to win and no puzzles to
-                    solve</strong>. Kids simply pan across the landscape, explore the environment, and listen to the
-                  authentic <strong>sounds of animals and nature</strong>. Tapping the magnifying glass reveals
-                  beautifully illustrated cards filled with fascinating facts about each element.
-                </p>
-              </div>
+              
+                <div class="reveal" style="margin-top: 2.5rem;">
+                  <h2
+                    style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
+                    Pure Exploration &amp; Wonder
+                  </h2>
+                  <p>Built entirely around curiosity and <strong>Montessori principles</strong>, there are absolutely <strong>no things to win and no puzzles to solve</strong>. Kids simply pan across the landscape, explore the environment, and listen to the authentic <strong>sounds of animals and nature</strong>. Tapping the magnifying glass reveals beautifully illustrated cards filled with fascinating facts about each element.</p>
+                </div>
 
-              <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_24.jpeg"
-                  alt="The Alps biome in Kidamame Discovery with a brown bear, wolf, marmot, golden eagle, and young explorer."
-                  loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_15.jpeg"
-                  alt="Educational fact card about the African savannah in Kidamame Discovery." loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_22.jpeg"
-                  alt="Australian Outback scene with a Kangaroo Crossing Sign educational card, red kangaroo, and scorpion."
-                  loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_10.jpeg"
-                  alt="The Amazon Rainforest biome with a jaguar, poison dart frogs, toucan, squirrel monkey, and young explorer."
-                  loading="lazy" />
-              </div>
+                <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_24.jpeg" alt="The Alps biome in Kidamame Discovery with a brown bear, wolf, marmot, golden eagle, and young explorer." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_15.jpeg" alt="Educational fact card about the African savannah in Kidamame Discovery." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_22.jpeg" alt="Australian Outback scene with a Kangaroo Crossing Sign educational card, red kangaroo, and scorpion." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_10.jpeg" alt="The Amazon Rainforest biome with a jaguar, poison dart frogs, toucan, squirrel monkey, and young explorer." loading="lazy" />
+                  
+                </div>
+              
+                <div class="reveal" style="margin-top: 2.5rem;">
+                  <h2
+                    style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
+                    Interactive Animals, Plants &amp; Natural Phenomena
+                  </h2>
+                  <p>The app features <strong>6 stunning scenes</strong>: the Alps, the African Savannah, the Australian Outback, the Arctic, the Sonoran Desert, and the Amazon Rainforest. Each sensory-rich biome contains <strong>20 or more interactive elements</strong> (animals, plants, and natural phenomena). We focus on the "small wonders," showing how even the tiniest creatures hide big secrets. Tap the ostrich to see its eggs fall, touch the volcano to trigger a spectacular eruption, or watch the glacier front collapse into the sea! With over 120 interactive elements in total, there are <strong>about 400 fascinating facts</strong> waiting to be discovered!</p>
+                </div>
 
-              <div class="reveal" style="margin-top: 2.5rem;">
-                <h2
-                  style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
-                  Interactive Animals, Plants &amp; Natural Phenomena</h2>
-                <p>
-                  The app features <strong>6 stunning scenes</strong>: the Alps, the African Savannah, the
-                  Australian Outback, the Arctic, the Sonoran Desert, and the Amazon Rainforest. Each sensory-rich biome
-                  contains <strong>20 or more interactive elements</strong> (animals, plants, and natural phenomena). We
-                  focus on the "small wonders," showing how even the tiniest creatures hide big secrets. Tap the ostrich
-                  to see its eggs fall, touch the volcano to trigger a spectacular eruption, or watch the glacier front
-                  collapse into the sea! With over 120 interactive elements in total, there are <strong>about 400
-                    fascinating facts</strong> waiting to be discovered!
-                </p>
-              </div>
+                <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_40.jpeg" alt="Interactive Discovery Journal tracking nature elements discovered across the Alps biome." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_34.jpeg" alt="Northern Lights (Aurora Borealis) illustrated science card in the Arctic biome." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_9.jpeg" alt="Amazon Rainforest river scene with a capybara, green anaconda, caiman, squirrel monkey, and blue-and-yellow macaw." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_39.jpeg" alt="Discovery Journal in the Sonoran Desert showing Saguaro Cactus, Tumbleweed, and Weaver&#39;s Needle badges." loading="lazy" />
+                  
+                </div>
+              
+                <div class="reveal" style="margin-top: 2.5rem;">
+                  <h2
+                    style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
+                    Quality Time Together
+                  </h2>
+                  <p>We designed Kidamame Discovery as a <strong>shared experience</strong>. The app shines when a child plays alongside an adult, exploring the biomes together while the parent helps reading the fun facts which, by the way, are genuinely interesting for adults too! In line with the latest <strong>American Academy of Pediatrics (AAP) recommendations</strong> on screen time, Kidamame is built to encourage co-viewing and meaningful family interactions. Our ultimate aspiration is that this shared digital wonder will inspire your family to step outside and discover the magic of the real world.</p>
+                </div>
 
-              <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_40.jpeg"
-                  alt="Interactive Discovery Journal tracking nature elements discovered across the Alps biome."
-                  loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_34.jpeg"
-                  alt="Northern Lights (Aurora Borealis) illustrated science card in the Arctic biome."
-                  loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_9.jpeg"
-                  alt="Amazon Rainforest river scene with a capybara, green anaconda, caiman, squirrel monkey, and blue-and-yellow macaw."
-                  loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_39.jpeg"
-                  alt="Discovery Journal in the Sonoran Desert showing Saguaro Cactus, Tumbleweed, and Weaver's Needle badges."
-                  loading="lazy" />
-              </div>
+                <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_30.jpeg" alt="Illustrated botanical fact card comparing pine needles and spruce needles in the Alps." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_14.jpeg" alt="The African Savannah biome at sunset featuring a lion, meerkat, baboon, zebra, cheetah, and giraffes near Mount Kilimanjaro." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_31.jpeg" alt="The Arctic biome under the Northern Lights with a polar bear and cub, Arctic fox, puffin, and walrus." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_21.jpeg" alt="Australian Outback scene with a Kangaroo Crossing Sign educational card, red kangaroo, and scorpion." loading="lazy" />
+                  
+                </div>
+              
+                <div class="reveal" style="margin-top: 2.5rem;">
+                  <h2
+                    style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
+                    100% Offline &amp; Perfect for Travel
+                  </h2>
+                  <p>Whether you are on a long <strong>airplane flight</strong>, taking a family <strong>road trip</strong>, waiting at a restaurant, or relaxing outdoors with no cellular reception, Kidamame Discovery is always ready to play. With all animations, animal sounds, and nature facts stored directly on your device, there is zero buffering, zero data usage, and no need for Wi-Fi. Just calm, reliable wonder wherever your family travels.</p>
+                </div>
 
-              <div class="reveal" style="margin-top: 2.5rem;">
-                <h2
-                  style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
-                  Quality Time Together</h2>
-                <p>
-                  We designed Kidamame Discovery as a <strong>shared experience</strong>. The app shines when a child
-                  plays alongside an adult, exploring the biomes together while the parent helps reading the fun facts
-                  which, by the way, are
-                  genuinely interesting for adults too! In line with the latest <strong>American Academy of Pediatrics
-                    (AAP) recommendations</strong> on screen time, Kidamame is built to encourage co-viewing and
-                  meaningful family interactions. Our ultimate aspiration is that this shared digital wonder will
-                  inspire your family to step outside and discover the magic of the real world.
-                </p>
-              </div>
-
-              <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_30.jpeg"
-                  alt="Illustrated botanical fact card comparing pine needles and spruce needles in the Alps."
-                  loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_14.jpeg"
-                  alt="The African Savannah biome at sunset featuring a lion, meerkat, baboon, zebra, cheetah, and giraffes near Mount Kilimanjaro."
-                  loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_31.jpeg"
-                  alt="The Arctic biome under the Northern Lights with a polar bear and cub, Arctic fox, puffin, and walrus."
-                  loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_21.jpeg"
-                  alt="Australian Outback scene with a Kangaroo Crossing Sign educational card, red kangaroo, and scorpion."
-                  loading="lazy" />
-              </div>
-
-              <div class="reveal" style="margin-top: 2.5rem;">
-                <h2
-                  style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
-                  100% Offline &amp; Perfect for Travel</h2>
-                <p>
-                  Whether you are on a long <strong>airplane flight</strong>, taking a family <strong>road
-                    trip</strong>,
-                  waiting at a restaurant, or relaxing outdoors with no cellular reception, Kidamame Discovery is always
-                  ready to play. With all animations, animal sounds, and nature facts stored directly on your device,
-                  there is zero buffering, zero data usage, and no need for Wi-Fi. Just calm, reliable wonder wherever
-                  your family travels.
-                </p>
-              </div>
-
-              <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_17.jpeg"
-                  alt="African Savannah ecosystem fact card showing a baobab tree." loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_23.jpeg"
-                  alt="Australian Outback biome with a aquila audax card." loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_38.jpeg"
-                  alt="Bald Eagle illustrated wildlife card in the Sonoran Desert biome." loading="lazy" />
-                <img src="/images/screenshots/phone/kidamame_discovery_screenshot_7.jpeg"
-                  alt="Amazon Rainforest geothermal boiling river fact card alongside a jaguar and blue poison dart frog."
-                  loading="lazy" />
-              </div>
+                <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_17.jpeg" alt="African Savannah ecosystem fact card showing a baobab tree." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_23.jpeg" alt="Australian Outback biome with a wedge-tailed eagle fact card." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_38.jpeg" alt="Bald Eagle illustrated wildlife card in the Sonoran Desert biome." loading="lazy" />
+                  
+                    <img src="/images/screenshots/phone/kidamame_discovery_screenshot_7.jpeg" alt="Amazon Rainforest geothermal boiling river fact card alongside a jaguar and blue poison dart frog." loading="lazy" />
+                  
+                </div>
+              
 
               <div class="promise-block reveal"
                 style="background: var(--amber-soft); padding: 3rem; border-radius: 20px; border: 1px solid rgba(245, 165, 42, 0.2); margin-top: 4rem; margin-bottom: 2.5rem;">
@@ -2711,27 +2832,11 @@
                     No ads. No tracking. No subscriptions.
                   </h2>
                 </div>
-                <p style="margin-bottom: 0;">
-                  We know how hard it is to find digital spaces you can trust. That's why we created <strong>The
-                    Kidamame Promise</strong>: our apps will never feature advertisements, hidden subscription fees, or
-                  confusing in-game currencies. You can <strong>download and try the first biome for free</strong> and,
-                  if your family loves
-                  it, a <strong>single one-time purchase</strong> unlocks all 6 biomes forever, protected behind a
-                  <strong>child-proof Parental Gate</strong> so kids can never make accidental purchases. On iOS, your
-                  purchase is shared automatically across your family's devices via <strong>Apple Family
-                    Sharing</strong>; since Google Play does not support Family Sharing for in-app purchases (and
-                  purchases cannot be shared automatically between Apple and Android), just write to us and Marco will
-                  gladly help you unlock it for free on your other family devices too. Furthermore,
-                  <strong>we do not collect any personal data</strong> from your children (built with strict
-                  <strong>COPPA &amp; GDPR-K privacy-by-design</strong>, zero accounts, and zero third-party trackers)
-                  and the app <strong>plays
-                    fully offline</strong>, giving you complete peace of mind.
-                </p>
+                <p style="margin-bottom: 0;">We know how hard it is to find digital spaces you can trust. That's why we created <strong>The Kidamame Promise</strong>: our apps will never feature advertisements, hidden subscription fees, or confusing in-game currencies. You can <strong>download and try the first biome for free</strong> and, if your family loves it, a <strong>single one-time purchase</strong> unlocks all 6 biomes forever, protected behind a <strong>child-proof Parental Gate</strong> so kids can never make accidental purchases. On iOS, your purchase is shared automatically across your family's devices via <strong>Apple Family Sharing</strong>; since Google Play does not support Family Sharing for in-app purchases (and purchases cannot be shared automatically between Apple and Android), just write to us and Marco will gladly help you unlock it for free on your other family devices too. Furthermore, <strong>we do not collect any personal data</strong> from your children (built with strict <strong>COPPA &amp; GDPR-K privacy-by-design</strong>, zero accounts, and zero third-party trackers) and the app <strong>plays fully offline</strong>, giving you complete peace of mind.</p>
               </div>
 
               <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-                <img src="/images/gallery/thumbs/08.webp" class="landscape"
-                  alt="Panoramic view of the Alps biome in Kidamame Discovery featuring mountain wildlife and pine forests."
+                <img src="/images/gallery/thumbs/08.webp" class="landscape" alt="Panoramic view of the Alps biome in Kidamame Discovery featuring mountain wildlife and pine forests."
                   loading="lazy" />
               </div>
 
@@ -2739,312 +2844,298 @@
               <div class="faq-section reveal" style="margin-top: 4rem; margin-bottom: 4rem;">
                 <h2
                   style="font-family: var(--font-display); font-size: 1.8rem; color: var(--ink); margin-bottom: 2rem; text-align: center;">
-                  Frequently Asked Questions</h2>
+                  Frequently Asked Questions
+                </h2>
 
                 <div class="faq-list" style="display: flex; flex-direction: column; gap: 1rem;">
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      Does Kidamame Discovery have ads?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      No. Kidamame Discovery is 100% ad-free. We believe children should be able to explore and learn in
-                      a calm environment without interruptions, as advertisements ruin the quality and the flow of the
-                      play experience.
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      Do I need a subscription, and what is included in the free trial?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      No subscriptions, ever. We offer a simple, transparent pricing model: you can download the app and
-                      explore the first biome for free to see if it's right for your family. If you love it, a single
-                      one-time purchase unlocks all 6 biomes and ~400 nature facts forever, with no recurring monthly
-                      fees. On iOS, your purchase is shared automatically via Apple Family Sharing; on Android (where
-                      Google Play does not support Family Sharing for in-app purchases) or across Apple and Android
-                      devices, just write to us and Marco will help you unlock it for free on your other devices as well.
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      How are in-app purchases and children's privacy protected?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      The one-time full-version unlock is protected behind a child-proof Parental Gate, ensuring young
-                      children cannot accidentally trigger a purchase or leave the app. Kidamame Discovery requires no
-                      user account, collects zero personal data, and contains no third-party analytics or behavioral
-                      trackers.
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      Can I share my purchase across my family's devices (iOS and Android)?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      On <strong>iOS and iPadOS</strong>, your purchase is shared automatically across your family's
-                      devices via <strong>Apple Family Sharing</strong>. On <strong>Android</strong>, however, Google
-                      Play does not allow in-app purchases to be shared through Google Play Family Library. The same
-                      applies to sharing between <strong>Apple and Android</strong> devices, as Apple and Google manage
-                      store purchases separately (and for your privacy, we never ask you to create a Kidamame user
-                      account or store personal data on external servers). In either case—whether you want to share your
-                      purchase across multiple Android devices or between Apple and Android—just write to us at <a
-                        href="mailto:support@kidamame.com"
-                        style="color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">support@kidamame.com</a>
-                      and Marco will gladly help you unlock it for free on your other devices!
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      Is the app completely offline?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      Yes! An internet connection is only needed at the time of purchase if you decide to unlock the
-                      full app. After that, Kidamame Discovery does not require an internet connection to play. It's
-                      truly offline, meaning no tracking, no personal data collection, and it's perfect for road trips
-                      or
-                      flights.
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      How many hours of exploration are there?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      When you explore together and take the time to discover every element and read all the facts, each
-                      biome takes about 30 minutes, adding up to around 3 hours of playtime across all 6 biomes. And
-                      because it's open-ended, kids love returning to their favorite scenes to listen to the relaxing
-                      sounds and spot new details at their own pace.
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      Are there puzzles to solve or levels to unlock?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      No. Kidamame is pure exploration and discovery in a Montessori style. It is designed to inspire
-                      curiosity about our world and nature without any stressful goals, timers, or scoreboards.
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      Do you plan to add more biomes or scenes?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      We might add one or two scenes, but it's not guaranteed. Because our app is completely offline and
-                      all content is included in your download, we have strict storage limits to keep the app size
-                      manageable. It's possible we will release new biomes as separate "chapters" in new apps.
-                      Subscribe to our <a href="https://kidamame.substack.com/subscribe" target="_blank"
-                        rel="noopener noreferrer" style="color: var(--blue); font-weight: 700;">newsletter</a> to stay
-                      updated on future releases!
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      What is the recommended age for the app?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      Kidamame Discovery is designed for kids ages 4
-                      and up, but it grows with them! Younger kids can explore with a parent who can read the facts to
-                      them, while older children can delve into the details on their own. Actually, thanks to the
-                      fascinating nature facts and the calm, relaxing atmosphere, the app is genuinely engaging for
-                      adults too!
-                    </p>
-                  </details>
-
-                  <details name="discovery-faq"
-                    style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                    <summary
-                      style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                      Which languages are supported?
-                      <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                    </summary>
-                    <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                      Kidamame Discovery is available in English, Italian, French, German, Spanish, and Portuguese.
-                    </p>
-                  </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        Does Kidamame Discovery have ads?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        No. Kidamame Discovery is 100% ad-free. We believe children should be able to explore and learn in a calm environment without interruptions, as advertisements ruin the quality and the flow of the play experience.
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        Do I need a subscription, and what is included in the free trial?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        No subscriptions, ever. We offer a simple, transparent pricing model: you can download the app and explore the first biome for free to see if it's right for your family. If you love it, a single one-time purchase unlocks all 6 biomes and ~400 nature facts forever, with no recurring monthly fees. On iOS, your purchase is shared automatically via Apple Family Sharing; on Android (where Google Play does not support Family Sharing for in-app purchases) or across Apple and Android devices, just write to us and Marco will help you unlock it for free on your other devices as well.
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        How are in-app purchases and children&#39;s privacy protected?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        The one-time full-version unlock is protected behind a child-proof Parental Gate, ensuring young children cannot accidentally trigger a purchase or leave the app. Kidamame Discovery requires no user account, collects zero personal data, and contains no third-party analytics or behavioral trackers.
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        Can I share my purchase across my family&#39;s devices (iOS and Android)?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        On <strong>iOS and iPadOS</strong>, your purchase is shared automatically across your family's devices via <strong>Apple Family Sharing</strong>. On <strong>Android</strong>, however, Google Play does not allow in-app purchases to be shared through Google Play Family Library. The same applies to sharing between <strong>Apple and Android</strong> devices, as Apple and Google manage store purchases separately (and for your privacy, we never ask you to create a Kidamame user account or store personal data on external servers). In either case, whether you want to share your purchase across multiple Android devices or between Apple and Android, just write to us at <a href="mailto:support@kidamame.com" style="color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">support@kidamame.com</a> and Marco will gladly help you unlock it for free on your other devices!
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        Is the app completely offline?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        Yes! An internet connection is only needed at the time of purchase if you decide to unlock the full app. After that, Kidamame Discovery does not require an internet connection to play. It's truly offline, meaning no tracking, no personal data collection, and it's perfect for road trips or flights.
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        How many hours of exploration are there?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        When you explore together and take the time to discover every element and read all the facts, each biome takes about 30 minutes, adding up to around 3 hours of playtime across all 6 biomes. And because it's open-ended, kids love returning to their favorite scenes to listen to the relaxing sounds and spot new details at their own pace.
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        Are there puzzles to solve or levels to unlock?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        No. Kidamame is pure exploration and discovery in a Montessori style. It is designed to inspire curiosity about our world and nature without any stressful goals, timers, or scoreboards.
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        Do you plan to add more biomes or scenes?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        We might add one or two scenes, but it's not guaranteed. Because our app is completely offline and all content is included in your download, we have strict storage limits to keep the app size manageable. It's possible we will release new biomes as separate "chapters" in new apps. Subscribe to our <a href="https://kidamame.substack.com/subscribe" target="_blank" rel="noopener noreferrer" style="color: var(--blue); font-weight: 700;">newsletter</a> to stay updated on future releases!
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        What is the recommended age for the app?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        Kidamame Discovery is designed for kids ages 4 and up, but it grows with them! Younger kids can explore with a parent who can read the facts to them, while older children can delve into the details on their own. Actually, thanks to the fascinating nature facts and the calm, relaxing atmosphere, the app is genuinely engaging for adults too!
+                      </p>
+                    </details>
+                  
+                    <details name="discovery-faq"
+                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
+                      <summary
+                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        Which languages are supported?
+                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
+                      </summary>
+                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
+                        Kidamame Discovery is available in English, Italian, French, German, Spanish, and Portuguese.
+                      </p>
+                    </details>
+                  
                 </div>
               </div>
 
               <!-- STRUCTURED DATA: MOBILE APPLICATION, BREADCRUMBS & FAQ -->
+              
               <script type="application/ld+json">
-              {
-                "@context": "https://schema.org",
-                "@graph": [
-                  {
-                    "@type": "BreadcrumbList",
-                    "itemListElement": [
-                      {
-                        "@type": "ListItem",
-                        "position": 1,
-                        "name": "Home",
-                        "item": "https://www.kidamame.com/"
-                      },
-                      {
-                        "@type": "ListItem",
-                        "position": 2,
-                        "name": "Kidamame Discovery",
-                        "item": "https://www.kidamame.com/discovery/"
-                      }
-                    ]
-                  },
-                  {
-                    "@type": "MobileApplication",
-                    "name": "Kidamame Discovery",
-                    "operatingSystem": "iOS, iPadOS, Android",
-                    "applicationCategory": "EducationalApplication",
-                    "applicationSubCategory": "Nature & Science Exploration for Kids",
-                    "url": "https://www.kidamame.com/discovery/",
-                    "sameAs": [
-                      "https://apps.apple.com/app/id6770446769",
-                      "https://play.google.com/store/apps/details?id=com.kidamame.discovery.app"
-                    ],
-                    "image": "https://www.kidamame.com/images/kidamame_discovery_hero.webp",
-                    "screenshot": [
-                      "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_7.jpeg",
-                      "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_12.jpeg",
-                      "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_21.jpeg",
-                      "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_27.jpeg"
-                    ],
-                    "description": "A calm, Montessori-inspired interactive nature and wildlife app for children ages 4–10. Features 6 world biomes, 120+ interactive animals, plants, and natural phenomena, and 400 educational facts. Works 100% offline with no ads, no tracking, and no subscriptions.",
-                    "inLanguage": ["en", "it", "fr", "de", "es", "pt"],
-                    "featureList": [
-                      "100% Offline Play (Airplane Mode Ready)",
-                      "Zero Ads and Zero Data Tracking",
-                      "No Subscriptions (Free Trial + One-Time Unlock)",
-                      "Apple Family Sharing Supported on iOS (plus free multi-device unlock on Android on request)",
-                      "Child-Proof Parental Gate",
-                      "6 Interactive Biomes (Alps, African Savannah, Australian Outback, Arctic, Sonoran Desert, Amazon Rainforest)",
-                      "120+ Interactive Elements & ~400 Educational Fact Cards",
-                      "Authentic Animal & Nature Sounds"
-                    ],
-                    "audience": {
-                      "@type": "PeopleAudience",
-                      "suggestedMinAge": 4,
-                      "suggestedMaxAge": 10
-                    },
-                    "author": {
-                      "@type": "Organization",
-                      "name": "Kidamame",
-                      "url": "https://www.kidamame.com/"
-                    },
-                    "offers": {
-                      "@type": "Offer",
-                      "price": "0",
-                      "priceCurrency": "USD",
-                      "description": "Free to download and try the first biome, with a single one-time in-app purchase to unlock all 6 biomes forever (no subscription)."
-                    }
-                  },
-                  {
-                    "@type": "FAQPage",
-                    "mainEntity": [{
-                      "@type": "Question",
-                      "name": "Does Kidamame Discovery have ads?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Kidamame Discovery is 100% ad-free. We believe children should be able to explore and learn in a calm environment without interruptions, as advertisements ruin the quality and the flow of the play experience."
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "Do I need a subscription, and what is included in the free trial?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No subscriptions, ever. We offer a simple, transparent pricing model: you can download the app and explore the first biome for free to see if it's right for your family. If you love it, a single one-time purchase unlocks all 6 biomes and ~400 nature facts forever, with no recurring monthly fees. On iOS, your purchase is shared automatically via Apple Family Sharing; on Android (where Google Play does not support Family Sharing for in-app purchases) or across Apple and Android devices, just write to us and Marco will help you unlock it for free on your other devices as well."
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "How are in-app purchases and children's privacy protected?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The one-time full-version unlock is protected behind a child-proof Parental Gate, ensuring young children cannot accidentally trigger a purchase or leave the app. Kidamame Discovery requires no user account, collects zero personal data, and contains no third-party analytics or behavioral trackers."
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "Can I share my purchase across my family's devices (iOS and Android)?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "On iOS and iPadOS, your purchase is shared automatically across your family's devices via Apple Family Sharing. On Android, however, Google Play does not allow in-app purchases to be shared through Google Play Family Library. The same applies to sharing between Apple and Android devices, as Apple and Google manage store purchases separately (and for your privacy, we never ask you to create a Kidamame user account or store personal data on external servers). In either case—whether you want to share your purchase across multiple Android devices or between Apple and Android—just write to us at support@kidamame.com and Marco will gladly help you unlock it for free on your other devices!"
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "Is the app completely offline?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes! An internet connection is only needed at the time of purchase if you decide to unlock the full app. After that, Kidamame Discovery does not require an internet connection to play. It's truly offline, meaning no tracking, no personal data collection, and it's perfect for road trips or flights."
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "How many hours of exploration are there?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "When you explore together and take the time to discover every element and read all the facts, each biome takes about 30 minutes, adding up to around 3 hours of playtime across all 6 biomes. And because it's open-ended, kids love returning to their favorite scenes to listen to the relaxing sounds and spot new details at their own pace."
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "Are there puzzles to solve or levels to unlock?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Kidamame is pure exploration and discovery in a Montessori style. It is designed to inspire curiosity about our world and nature without any stressful goals, timers, or scoreboards."
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "Do you plan to add more biomes or scenes?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "We might add one or two scenes, but it's not guaranteed. Because our app is completely offline and all content is included in your download, we have strict storage limits to keep the app size manageable. It's possible we will release new biomes as separate \"chapters\" in new apps. Subscribe to our newsletter to stay updated on future releases!"
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "What is the recommended age for the app?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Kidamame Discovery is designed for kids ages 4 and up, but it grows with them! Younger kids can explore with a parent who can read the facts to them, while older children can delve into the details on their own. Actually, thanks to the fascinating nature facts and the calm, relaxing atmosphere, the app is genuinely engaging for adults too!"
-                      }
-                    },{
-                      "@type": "Question",
-                      "name": "Which languages are supported?",
-                      "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Kidamame Discovery is available in English, Italian, French, German, Spanish, and Portuguese."
-                      }
-                    }]
-                  }
-                ]
-              }
+                {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.kidamame.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Kidamame Discovery",
+          "item": "https://www.kidamame.com/discovery/"
+        }
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Kidamame Discovery",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "applicationCategory": "EducationalApplication",
+      "applicationSubCategory": "Nature & Science Exploration for Kids",
+      "url": "https://www.kidamame.com/discovery/",
+      "sameAs": [
+        "https://apps.apple.com/app/id6770446769",
+        "https://play.google.com/store/apps/details?id=com.kidamame.discovery.app"
+      ],
+      "image": "https://www.kidamame.com/images/kidamame_discovery_hero.webp",
+      "screenshot": [
+        "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_7.jpeg",
+        "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_12.jpeg",
+        "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_21.jpeg",
+        "https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_27.jpeg"
+      ],
+      "description": "A calm, Montessori-inspired interactive nature and wildlife app for children ages 4-10. Features 6 world biomes, 120+ interactive animals, plants, and natural phenomena, and 400 educational facts. Works 100% offline with no ads, no tracking, and no subscriptions.",
+      "inLanguage": [
+        "en",
+        "it",
+        "fr",
+        "de",
+        "es",
+        "pt"
+      ],
+      "featureList": [
+        "100% Offline Play (Airplane Mode Ready)",
+        "Zero Ads and Zero Data Tracking",
+        "No Subscriptions (Free Trial + One-Time Unlock)",
+        "Apple Family Sharing Supported on iOS (plus free multi-device unlock on Android on request)",
+        "Child-Proof Parental Gate",
+        "6 Interactive Biomes (Alps, African Savannah, Australian Outback, Arctic, Sonoran Desert, Amazon Rainforest)",
+        "120+ Interactive Elements & ~400 Educational Fact Cards",
+        "Authentic Animal & Nature Sounds"
+      ],
+      "audience": {
+        "@type": "PeopleAudience",
+        "suggestedMinAge": 4,
+        "suggestedMaxAge": 10
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Kidamame",
+        "url": "https://www.kidamame.com/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free to download and try the first biome, with a single one-time in-app purchase to unlock all 6 biomes forever (no subscription)."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Kidamame Discovery have ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Kidamame Discovery is 100% ad-free. We believe children should be able to explore and learn in a calm environment without interruptions, as advertisements ruin the quality and the flow of the play experience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a subscription, and what is included in the free trial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No subscriptions, ever. We offer a simple, transparent pricing model: you can download the app and explore the first biome for free to see if it's right for your family. If you love it, a single one-time purchase unlocks all 6 biomes and ~400 nature facts forever, with no recurring monthly fees. On iOS, your purchase is shared automatically via Apple Family Sharing; on Android (where Google Play does not support Family Sharing for in-app purchases) or across Apple and Android devices, just write to us and Marco will help you unlock it for free on your other devices as well."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are in-app purchases and children's privacy protected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The one-time full-version unlock is protected behind a child-proof Parental Gate, ensuring young children cannot accidentally trigger a purchase or leave the app. Kidamame Discovery requires no user account, collects zero personal data, and contains no third-party analytics or behavioral trackers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I share my purchase across my family's devices (iOS and Android)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On iOS and iPadOS, your purchase is shared automatically across your family's devices via Apple Family Sharing. On Android, however, Google Play does not allow in-app purchases to be shared through Google Play Family Library. The same applies to sharing between Apple and Android devices, as Apple and Google manage store purchases separately (and for your privacy, we never ask you to create a Kidamame user account or store personal data on external servers). In either case, whether you want to share your purchase across multiple Android devices or between Apple and Android, just write to us at support@kidamame.com and Marco will gladly help you unlock it for free on your other devices!"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the app completely offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! An internet connection is only needed at the time of purchase if you decide to unlock the full app. After that, Kidamame Discovery does not require an internet connection to play. It's truly offline, meaning no tracking, no personal data collection, and it's perfect for road trips or flights."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many hours of exploration are there?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When you explore together and take the time to discover every element and read all the facts, each biome takes about 30 minutes, adding up to around 3 hours of playtime across all 6 biomes. And because it's open-ended, kids love returning to their favorite scenes to listen to the relaxing sounds and spot new details at their own pace."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there puzzles to solve or levels to unlock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Kidamame is pure exploration and discovery in a Montessori style. It is designed to inspire curiosity about our world and nature without any stressful goals, timers, or scoreboards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you plan to add more biomes or scenes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We might add one or two scenes, but it's not guaranteed. Because our app is completely offline and all content is included in your download, we have strict storage limits to keep the app size manageable. It's possible we will release new biomes as separate \"chapters\" in new apps. Subscribe to our newsletter to stay updated on future releases!"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the recommended age for the app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kidamame Discovery is designed for kids ages 4 and up, but it grows with them! Younger kids can explore with a parent who can read the facts to them, while older children can delve into the details on their own. Actually, thanks to the fascinating nature facts and the calm, relaxing atmosphere, the app is genuinely engaging for adults too!"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kidamame Discovery is available in English, Italian, French, German, Spanish, and Portuguese."
+          }
+        }
+      ]
+    }
+  ]
+}
               </script>
 
               <div class="reveal"
@@ -3055,18 +3146,17 @@
                 </h2>
                 <p
                   style="font-size: 0.95rem; color: var(--ink-soft); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6;">
-                  Download for free and explore the first biome together. Unlock all 6 biomes with a single one-time
-                  purchase. No ads, no subscriptions.
+                  Download for free and explore the first biome together. Unlock all 6 biomes with a single one-time purchase. No ads, no subscriptions.
                 </p>
                 <div class="store-badges store-badges--center">
                   <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
-                    <img src="/images/apple_store_badge.webp" alt="Download on the App Store" width="162" height="54"
-                      loading="lazy" />
+                    <img src="/images/apple_store_badge.webp" alt="Download on the App Store" width="162"
+                      height="54" loading="lazy" />
                   </a>
                   <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
                     rel="noopener noreferrer">
-                    <img src="/images/google_play_badge.webp" alt="Get it on Google Play" width="162" height="54"
-                      loading="lazy" />
+                    <img src="/images/google_play_badge.webp" alt="Get it on Google Play" width="162"
+                      height="54" loading="lazy" />
                   </a>
                 </div>
               </div>
@@ -3075,7 +3165,8 @@
         </section>
       </main>
 
-      <!-- FOOTER -->
+      
+<!-- FOOTER -->
 <footer id="footer">
   <div class="footer-grid">
 
@@ -3105,7 +3196,7 @@
       <a href="/guides/"><i class="fa-solid fa-book-open"></i>Parenting Guides</a>
     </div>
     <div class="footer-col">
-      <h5>Contacts & Media</h5>
+      <h5>Contacts &amp; Media</h5>
       <a href="mailto:info@kidamame.com"><i class="fa-regular fa-envelope"></i>info@kidamame.com</a>
       <a href="/press-kit/"><i class="fa-regular fa-folder-open"></i>Press Kit</a>
     </div>
@@ -3113,31 +3204,40 @@
       <h5>Legal</h5>
       <a href="/privacy/" style="text-decoration: underline; text-underline-offset: 4px;">Privacy
         Policy</a>
-      <!-- Cookie links hidden while Cookiebot is disabled (uncomment to re-enable):
-      <a href="/cookie/" style="text-decoration: underline; text-underline-offset: 4px;">Cookie
-        Policy</a>
-      -->
       <a href="/terms/" style="text-decoration: underline; text-underline-offset: 4px;">Terms of
         Service</a>
-      <!--
-      <a href="javascript:Cookiebot.show()" style="text-decoration: underline; text-underline-offset: 4px;">Customize
-        Cookies</a>
-      -->
+      
+      <h5 style="margin-top: 1.6rem;">Language</h5>
+      <div class="footer-lang-grid">
+        
+          <a href="/discovery/" hreflang="en"><i class="fa-solid fa-globe"></i>English</a>
+        
+          <a href="/it/discovery/" hreflang="it"><i class="fa-solid fa-globe"></i>Italiano</a>
+        
+          <a href="/fr/discovery/" hreflang="fr"><i class="fa-solid fa-globe"></i>Français</a>
+        
+          <a href="/de/discovery/" hreflang="de"><i class="fa-solid fa-globe"></i>Deutsch</a>
+        
+          <a href="/es/discovery/" hreflang="es"><i class="fa-solid fa-globe"></i>Español</a>
+        
+          <a href="/pt/discovery/" hreflang="pt"><i class="fa-solid fa-globe"></i>Português</a>
+        
+      </div>
+      
     </div>
   </div>
   <div class="footer-bottom">
     <p class="copyright">
-      &copy; <span id="dynamic-year">2026</span> KIDAMAME<sup>&reg;</sup> a trademark of Marco Uberti. All rights
-      reserved.<br />Registered office:
+      &copy; <span id="dynamic-year">2026</span> KIDAMAME<sup>&reg;</sup> a trademark of Marco Uberti. All rights reserved.<br />Registered office:
       Via Casarola 13, 24032 Torre de' Busi (BG), Italy. VAT number
-      04896640168 | REA number BG 498984.
+      04896640168 | REA BG 498984.
     </p>
   </div>
 </footer>
 
 <!-- LIGHTBOX MODAL -->
 <div id="simple-lightbox" class="lightbox-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
-  <button type="button" class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Chiudi visualizzazione ingrandita">
+  <button type="button" class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Close enlarged view">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <line x1="18" y1="6" x2="6" y2="18"></line>
       <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -3237,7 +3337,75 @@
   } else {
     initLightbox();
   }
+
+  // Close header language dropdown on outside click or Escape
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.lang-menu[open]').forEach(function (menu) {
+      if (!menu.contains(e.target)) menu.removeAttribute('open');
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.lang-menu[open]').forEach(function (menu) {
+        menu.removeAttribute('open');
+      });
+    }
+  });
+
+  // Preserve browsing language across all supported languages when visiting untranslated pages
+  (function () {
+    const currentLang = "en";
+    const pageHasTranslations = true;
+    const LANG_ROUTES = {"it":{"/":"/it/","/discovery/":"/it/discovery/","/guides/":"/it/guide/"},"fr":{"/":"/fr/","/discovery/":"/fr/discovery/","/guides/":"/fr/guides/"},"de":{"/":"/de/","/discovery/":"/de/discovery/","/guides/":"/de/ratgeber/"},"es":{"/":"/es/","/discovery/":"/es/discovery/","/guides/":"/es/guias/"},"pt":{"/":"/pt/","/discovery/":"/pt/discovery/","/guides/":"/pt/guias/"}};
+
+    if (pageHasTranslations) {
+      try {
+        sessionStorage.setItem('kidamame_lang', currentLang);
+      } catch (_) {}
+      return;
+    }
+
+    let preferredLang = null;
+    try {
+      preferredLang = sessionStorage.getItem('kidamame_lang');
+    } catch (_) {}
+
+    if (!preferredLang && document.referrer) {
+      try {
+        const refUrl = new URL(document.referrer);
+        if (refUrl.origin === window.location.origin) {
+          const matchedCode = Object.keys(LANG_ROUTES).find(function (code) {
+            return refUrl.pathname.startsWith('/' + code + '/');
+          });
+          if (matchedCode) {
+            preferredLang = matchedCode;
+            sessionStorage.setItem('kidamame_lang', matchedCode);
+          }
+        }
+      } catch (_) {}
+    }
+
+    const routes = preferredLang ? LANG_ROUTES[preferredLang] : null;
+    if (!routes) return;
+
+    function rewriteLangLinks() {
+      const links = document.querySelectorAll('a[href]');
+      links.forEach(function (link) {
+        const rawHref = link.getAttribute('href');
+        if (rawHref && Object.prototype.hasOwnProperty.call(routes, rawHref)) {
+          link.setAttribute('href', routes[rawHref]);
+        }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', rewriteLangLinks);
+    } else {
+      rewriteLangLinks();
+    }
+  })();
 </script>
+
   </body>
 
 </html>

@@ -1,53 +1,49 @@
+<%
+  const langCode = locals.lang || 'en';
+  const lc = locals.langConfig || { homePath: '/', discoveryPath: '/discovery/', label: 'EN' };
+  const ui = locals.ui || require('../data/ui-strings')[langCode];
+  const allLangs = locals.allLangs || Object.values(require('../data/i18n').LANG_CONFIG);
+  const switchUrls = locals.switchUrls || { en: '/' };
+  const hasTranslations = Array.isArray(locals.alternates) && locals.alternates.length > 0;
+%>
 <nav id="nav" class="<% if (locals.alwaysScrolled) { %>always-scrolled scrolled<% } %>">
-  <a href="/" class="nav-logo">
+  <a href="<%= lc.homePath %>" class="nav-logo">
     <img src="/images/k.png" alt="Kidamame logo" />
-    <span class="nav-logo-text">Kidamame<sup>®</sup></span>
+    <span class="nav-logo-text">Kidamame<sup>&reg;</sup></span>
   </a>
   <% if (!locals.hideNavItems) { %>
     <ul class="nav-links">
       <% if (locals.isInnerPage) { %>
-        <li><a href="/">Home</a></li>
-        <li><a href="/discovery/">Apps</a></li>
-        <li><a href="#footer">Contacts</a></li>
+        <li><a href="<%= lc.homePath %>"><%= ui.nav.home %></a></li>
+        <li><a href="<%= lc.discoveryPath %>"><%= ui.nav.apps %></a></li>
+        <li><a href="#footer"><%= ui.nav.contacts %></a></li>
         <% } else { %>
-          <li><a href="#mission">Our Mission</a></li>
-          <li><a href="/discovery/">Apps</a></li>
-          <li><a href="#values">Values</a></li>
-          <li><a href="#footer">Contacts</a></li>
+          <li><a href="#mission"><%= ui.nav.mission %></a></li>
+          <li><a href="<%= lc.discoveryPath %>"><%= ui.nav.apps %></a></li>
+          <li><a href="#values"><%= ui.nav.values %></a></li>
+          <li><a href="#footer"><%= ui.nav.contacts %></a></li>
           <% } %>
     </ul>
-    <!-- VECCHIO BOTTONE NEWSLETTER -->
-    <a href="https://kidamame.substack.com" target="_blank" rel="noopener noreferrer" class="nav-cta"><i
-        class="fa-regular fa-envelope"></i> <span class="nav-cta-text">Newsletter</span></a>
-
-    <!-- NUOVO BOTTONE DOWNLOAD (commentato in attesa del lancio):
-    <a href="/#apps" id="nav-download-btn" class="nav-cta" onclick="handleDownloadNavClick(event)">
-      <i class="fa-solid fa-download"></i> <span class="nav-cta-text">Download</span>
-    </a>
-
-    <script>
-      function handleDownloadNavClick(event) {
-        // 1. Check for Android
-        const isAndroid = /android/i.test(navigator.userAgent);
-
-        // 2. Check for iOS (iPhone, iPod) 
-        // + iPad (Legacy and Modern with Desktop Mode)
-        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
-          (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-
-        if (isAndroid) {
-          event.preventDefault();
-          // Google Play Store URL
-          window.location.href = "https://play.google.com/store/apps/details?id=com.kidamame.discovery.app";
-        }
-        else if (isIOS) {
-          event.preventDefault();
-          // Apple App Store URL
-          window.location.href = "https://apps.apple.com/app/id6770446769";
-        }
-        // Desktop users will simply follow the href="/#ourapps"
-      }
-    </script>
-    -->
+    <div class="nav-right">
+      <% if (hasTranslations) { %>
+      <details class="lang-menu">
+        <summary aria-label="<%= ui.nav.langSelectorAria %>">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
+          <span><%= lc.label %></span>
+          <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        </summary>
+        <div class="lang-menu-panel" role="menu">
+          <% allLangs.forEach(function(item) { if (switchUrls[item.code]) { %>
+            <a href="<%= switchUrls[item.code] %>" hreflang="<%= item.code %>" role="menuitem" class="<%= item.code === langCode ? 'active' : '' %>"<% if (item.code === langCode) { %> aria-current="page"<% } %>>
+              <span><%= item.nativeName %></span>
+              <span class="lang-menu-code"><%= item.label %></span>
+            </a>
+          <% } }); %>
+        </div>
+      </details>
+      <% } %>
+      <a href="https://kidamame.substack.com" target="_blank" rel="noopener noreferrer" class="nav-cta"><i
+          class="fa-regular fa-envelope"></i> <span class="nav-cta-text">Newsletter</span></a>
+    </div>
     <% } %>
 </nav>
