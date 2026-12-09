@@ -55,45 +55,45 @@ module.exports = [
     },
     it: {
       slug: 'migliori-app-bambini-offline-viaggio',
-      badge: 'Viaggi in Famiglia',
+      badge: 'Viaggi in famiglia',
       readTime: '6 min di lettura',
-      breadcrumb: 'App Offline per Viaggi',
-      shortTitle: 'Migliori App Offline per Bambini in Viaggio (Aereo e Auto)',
-      title: '7 Migliori App 100% Offline per Bambini in Aereo, Treno e Auto',
+      breadcrumb: 'App offline per i viaggi',
+      shortTitle: 'Migliori app offline per bambini in viaggio (aereo e auto)',
+      title: '7 migliori app 100% offline per bambini in aereo, treno e auto',
       description: 'In partenza per un volo o un lungo viaggio in auto? Scopri le 7 migliori app educative 100% offline che funzionano in modalità aereo senza Wi-Fi né pubblicità.',
       keywords: 'app offline bambini, app bambini aereo senza wifi, giochi educativi modalità aereo, app viaggi in auto bambini',
-      h1Html: '7 Migliori App <em>100% Offline per Bambini</em> in Aereo, Treno e Auto',
-      lead: 'Tutti i genitori conoscono la scena: apri un gioco a 10.000 metri di quota e compare la rotellina di caricamento "Connettiti a Internet". Ecco 7 app educative calme che funzionano davvero in modalità aereo.',
+      h1Html: '7 migliori app <em>100% offline per bambini</em> in aereo, treno e auto',
+      lead: 'Tutti i genitori conoscono la scena: apri un gioco a 10.000 metri di quota e compare la rotellina "Connettiti a Internet". Ecco 7 app educative tranquille che funzionano davvero in modalità aereo.',
       heroAlt: 'Vista panoramica del bioma delle Alpi in Kidamame Discovery con animali di montagna e natura alpina.',
-      introTitle: 'Perché Molte App per Bambini Si Bloccano in Volo',
+      introTitle: 'Perché molte app per bambini si bloccano in volo',
       introParagraphs: [
-        'Per alleggerire il primo download, molti abbonamenti funzionano come piattaforme streaming: scaricano i contenuti solo quando il bambino tocca un\'attività, oppure chiedono il Wi-Fi per verificare il rinnovo mensile.',
-        'Per viaggi sereni in aereo, treno o strade di montagna senza campo, scegli app con <strong>tutti i dati salvati in locale</strong> e audio calmo adatto anche senza cuffie.'
+        'Per alleggerire il primo download, molte app in abbonamento funzionano come piattaforme streaming: scaricano i contenuti solo quando il bambino tocca un\'attività, oppure chiedono il Wi-Fi per verificare il rinnovo mensile.',
+        'Per viaggi sereni in aereo, in treno o su strade di montagna senza campo, scegli app che abbiano <strong>tutti i contenuti già salvati sul dispositivo</strong> e un audio dolce, facile da gestire anche senza cuffie.'
       ],
-      tableTitle: 'Confronto Rapido: Migliori App Offline da Viaggio',
+      tableTitle: 'Confronto rapido: le migliori app offline da viaggio',
       tableCaption: 'Confronto delle 7 migliori app offline per bambini in viaggio',
-      tableHeaders: ['Nome App', 'Punto di Forza in Viaggio', 'Età', 'Modalità Offline', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Offline per Voli e Viaggi in Auto',
+      tableHeaders: ['Nome app', 'Punto di forza in viaggio', 'Età', 'Modalità offline', 'Prezzo'],
+      listTitle: 'Le 7 migliori app offline per voli e viaggi in auto',
       kidamame: {
-        pill: '<i class="fa-solid fa-plane-departure"></i> #1 Scelta Viaggio: 100% Offline e Senza Wi-Fi',
-        tagline: '6 biomi naturali, 120+ elementi e ~400 curiosità in italiano',
-        offline: '100% automatico (tutto su dispositivo)',
+        pill: '<i class="fa-solid fa-plane-departure"></i> Prima scelta per i viaggi: 100% offline, zero Wi-Fi',
+        tagline: '6 biomi naturali, oltre 120 elementi e circa 400 curiosità in italiano',
+        offline: 'Tutto pronto all\'avvio',
         paragraphs: [
-          'Abbiamo progettato <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> pensando ai viaggi in famiglia: dopo il download, ogni animazione, verso animale e curiosità è salvata sul tablet e funziona in modalità aereo per sempre.'
+          'Abbiamo progettato <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> pensando proprio ai viaggi in famiglia: dopo il download, ogni animazione, verso animale e scheda è già salvata sul tablet e funziona in modalità aereo per sempre.'
         ],
         bullets: [
-          '<strong>6 Biomi nel Bagaglio a Mano:</strong> Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora e Foresta Amazzonica.',
-          '<strong>Calma Anche Senza Cuffie:</strong> Oltre 120 elementi interattivi e ~400 schede educative in italiano, facili da esplorare anche a volume bassissimo.',
-          '<strong>Zero Capricci All\'Atterraggio:</strong> Nessun timer o livello interrotto quando l\'aereo scende.'
+          '<strong>6 biomi nel bagaglio a mano:</strong> Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora e Foresta Amazzonica.',
+          '<strong>Calma anche senza cuffie:</strong> oltre 120 elementi interattivi e circa 400 schede educative in italiano, piacevoli anche a volume bassissimo.',
+          '<strong>Zero capricci all\'atterraggio:</strong> nessun timer o livello interrotto quando l\'aereo atterra e bisogna chiudere tutto.'
         ]
       },
       closingSection: {
-        title: 'Checklist Pre-Partenza in 3 Mosse',
+        title: '3 controlli rapidi prima di partire',
         type: 'ol',
         items: [
-          '<strong>Prova in Modalità Aereo la Sera Prima:</strong> Attiva la modalità aereo sul divano e apri ogni app per 10 secondi prima di andare al gate.',
-          '<strong>Preferisci Acquisti Una Tantum:</strong> Le app pay-once come <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> non scadono mai a metà vacanza per un mancato controllo licenza.',
-          '<strong>Giocate con le Lingue all\'Estero:</strong> Se viaggiate in Francia, Spagna, Germania o Inghilterra potete cambiare lingua dentro Kidamame Discovery con un tocco.'
+          '<strong>Provale in modalità aereo la sera prima:</strong> attiva la modalità aereo sul divano e apri ogni app per 10 secondi prima di andare in aeroporto.',
+          '<strong>Preferisci l\'acquisto unico:</strong> le app che compri una volta sola, come <strong><a href="/it/discovery/">Kidamame Discovery</a></strong>, non si bloccano mai a metà vacanza per un controllo della licenza.',
+          '<strong>Giocate con le lingue all\'estero:</strong> se andate in Francia, Spagna, Germania o Inghilterra potete cambiare lingua dentro Kidamame Discovery con un tocco.'
         ]
       }
     }
@@ -150,43 +150,43 @@ module.exports = [
     },
     it: {
       slug: 'app-da-installare-tablet-bambini',
-      badge: 'Setup Tablet',
+      badge: 'Configurazione tablet',
       readTime: '7 min di lettura',
-      breadcrumb: 'Starter Pack Tablet Bambini',
+      breadcrumb: 'Prime app per il tablet',
       shortTitle: 'App da installare sul tablet dei bambini (iPad e Android)',
-      title: '7 Migliori App da Installare sul Tablet dei Bambini (iPad e Android)',
+      title: '7 migliori app da installare sul tablet dei bambini (iPad e Android)',
       description: 'Stai preparando un iPad o un tablet Android per tuo figlio? Ecco le 7 migliori app educative calme, sicure e senza pubblicità da installare subito.',
       keywords: 'app da installare tablet bambini, prime app ipad bambini, app sicure tablet android bambini, app educative senza pubblicità',
-      h1Html: '7 Migliori App da <em>Installare sul Tablet dei Bambini</em> (iPad e Android)',
-      lead: 'Configurare un iPad o un tablet Android da zero è il momento migliore per impostare abitudini serene. Installando subito un piccolo set di app sicure e senza pubblicità eviti app rumorose e acquisti accidentali.',
+      h1Html: '7 migliori app da <em>installare sul tablet dei bambini</em> (iPad e Android)',
+      lead: 'Preparare un iPad o un tablet Android nuovo è il momento migliore per costruire buone abitudini. Installando fin da subito poche app sicure e senza pubblicità eviti giochi frenetici e acquisti indesiderati.',
       heroAlt: 'Bambini che esplorano paesaggi naturali e animali su tablet con Kidamame Discovery.',
-      introTitle: 'Cosa Mettere nello Starter Pack Ideale',
+      introTitle: 'Cosa mettere fin da subito sul tablet',
       introParagraphs: [
-        'Invece di riempire lo schermo di 40 giochini frenetici, conviene installare poche app selezionate che coprano aree diverse: <strong>natura reale</strong>, <strong>scienze pratiche</strong>, <strong>logica calma</strong>, <strong>linguaggio</strong> e <strong>creatività attiva</strong>.',
-        'Tutte e 7 le proposte qui sotto sono disponibili sia su iOS/iPadOS sia su Android, prive di pubblicità invasive e progettate con ritmo pacato.'
+        'Invece di riempire lo schermo di 40 giochini rumorosi, conviene partire con poche app scelte bene che coprano aree diverse: <strong>natura reale</strong>, <strong>scienze pratiche</strong>, <strong>logica tranquilla</strong>, <strong>linguaggio</strong> e <strong>creatività attiva</strong>.',
+        'Tutte e 7 le app qui sotto esistono sia su iOS/iPadOS sia su Android, sono prive di pubblicità e hanno un ritmo sereno.'
       ],
-      tableTitle: 'Confronto Rapido: Prime App per Tablet Bambini',
+      tableTitle: 'Confronto rapido: le prime app per il tablet',
       tableCaption: 'Confronto delle 7 migliori app iniziali per iPad e tablet Android',
-      tableHeaders: ['Nome App', 'Ruolo nello Starter Pack', 'Età', 'Uso Offline', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App da Installare Subito',
+      tableHeaders: ['Nome app', 'Cosa offre', 'Età', 'Uso offline', 'Prezzo'],
+      listTitle: 'Le 7 migliori app da installare subito',
       kidamame: {
-        pill: '<i class="fa-solid fa-tablet-screen-button"></i> #1 Scelta Base: Natura Reale, Zero Ads &amp; Zero Canoni',
+        pill: '<i class="fa-solid fa-tablet-screen-button"></i> Prima scelta di base: natura reale, zero pubblicità',
         paragraphs: [
-          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> apre lo starter pack perfetto su iPad e Android: 6 biomi illustrati a mano, 120+ elementi interattivi e ~400 curiosità in italiano con prova gratuita e sblocco singolo protetto.'
+          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> è il punto di partenza ideale su iPad e Android: 6 biomi illustrati a mano, oltre 120 elementi interattivi e circa 400 curiosità in italiano con prova gratuita e sblocco unico protetto.'
         ],
         bullets: [
-          '<strong>Cresce dai 4 ai 10 anni:</strong> Prima si esplorano suoni e animazioni con i genitori, poi si leggono le schede da soli.',
-          '<strong>Zero Distrazioni:</strong> Nessun banner, nessun punteggio ansiogeno e 100% offline.'
+          '<strong>Cresce dai 4 ai 10 anni:</strong> prima si esplorano suoni e animazioni insieme, poi si leggono le schede da soli.',
+          '<strong>Zero distrazioni:</strong> nessun banner, nessun punteggio ansiogeno e 100% offline.'
         ]
       },
       closingSection: {
-        title: '4 Passi Rapidi Prima di Consegnare il Tablet',
+        title: '4 controlli rapidi prima di consegnare il tablet',
         type: 'ol',
         items: [
-          '<strong>Attiva la Password per gli Acquisti:</strong> Imposta "Chiedi di acquistare" su iPad o la verifica Google Play su Android.',
-          '<strong>Togli i Video Automatici dalla Home:</strong> Evita app con feed infiniti e autoplay nella schermata principale.',
-          '<strong>Apri le App Una Volta Sotto Wi-Fi:</strong> Verifica che i pacchetti offline siano già completi.',
-          '<strong>Mantieni Poche Icone Visibili:</strong> Una schermata pulita riduce il saltellamento nervoso da un\'app all\'altra.'
+          '<strong>Attiva la password per gli acquisti:</strong> imposta "Chiedi di acquistare" su iPad o la verifica di Google Play su Android.',
+          '<strong>Togli i video automatici dalla schermata iniziale:</strong> evita app con feed infiniti e autoplay sempre a portata di dito.',
+          '<strong>Apri le app una volta sotto Wi-Fi:</strong> controlla che tutti i contenuti offline siano già scaricati.',
+          '<strong>Lascia poche icone visibili:</strong> una schermata ordinata evita il continuo passare nervosamente da un\'app all\'altra.'
         ]
       }
     }
@@ -242,42 +242,42 @@ module.exports = [
     },
     it: {
       slug: 'app-calme-bambini-vacanze-ristorante',
-      badge: 'Vacanze e Attese',
+      badge: 'Vacanze e attese',
       readTime: '6 min di lettura',
-      breadcrumb: 'Vacanze e Ristoranti',
-      shortTitle: 'App Calme per Bambini in Vacanza e al Ristorante',
-      title: '7 Migliori App Calme per Bambini in Vacanza, al Ristorante e nei Giorni di Pioggia',
-      description: 'Cerchi giochi tranquilli e offline per le vacanze in famiglia, l\'attesa al ristorante o un pomeriggio di pioggia? Ecco 7 app calme, senza pubblicità e facili da chiudere.',
+      breadcrumb: 'Vacanze e ristoranti',
+      shortTitle: 'App calme per bambini in vacanza e al ristorante',
+      title: '7 migliori app calme per bambini in vacanza, al ristorante e nei giorni di pioggia',
+      description: 'Cerchi giochi tranquilli e offline per le vacanze in famiglia, l\'attesa al ristorante o un pomeriggio di pioggia? Ecco 7 app serene, senza pubblicità e facili da chiudere.',
       keywords: 'app bambini ristorante, giochi calmi bambini vacanza, app giorni di pioggia bambini offline, giochi silenziosi bambini',
-      h1Html: '7 Migliori App Calme per <em>Vacanze, Ristoranti e Giorni di Pioggia</em>',
-      lead: 'Aspettare i piatti al ristorante o passare un pomeriggio di pioggia in casa vacanza richiede app speciali: discrete, usabili a volume azzerato, 100% offline e facili da chiudere appena arriva il cameriere.',
+      h1Html: '7 migliori app calme per <em>vacanze, ristoranti e giorni di pioggia</em>',
+      lead: 'Aspettare i piatti al ristorante o passare un pomeriggio di pioggia in casa vacanza richiede app speciali: discrete, godibili anche senza audio, 100% offline e facili da chiudere appena arriva da mangiare.',
       heroAlt: 'Bambini che scoprono in famiglia la Foresta Amazzonica su Kidamame Discovery.',
-      introTitle: 'Perché in Vacanza e al Ristorante Servono App Diverse',
+      introTitle: 'Perché in vacanza e al ristorante servono app diverse',
       introParagraphs: [
-        'Nei locali pubblici i suoni elettronici ad alto volume danno fastidio ai vicini e i giochi a tempo innervosiscono proprio quando vorresti tranquillità. E se una partita non finisce, posare il tablet diventa una battaglia.',
-        'Le 7 app selezionate qui sotto funzionano senza bisogno di Wi-Fi d\'albergo, si usano benissimo anche in silenzioso e non penalizzano mai chi chiude lo schermo.'
+        'Nei locali pubblici i suoni elettronici ad alto volume disturbano chi è vicino e i giochi a tempo innervosiscono proprio quando vorresti un po\' di quiete. E se una partita non finisce, posare il tablet diventa una lotta.',
+        'Le 7 app qui sotto funzionano senza bisogno di Wi-Fi, si usano benissimo anche in silenzioso e non fanno perdere nulla quando si spegne lo schermo.'
       ],
-      tableTitle: 'Confronto Rapido: App per Ferie e Ristoranti',
+      tableTitle: 'Confronto rapido: app per ferie e ristoranti',
       tableCaption: 'Confronto delle 7 migliori app calme per vacanze, ristoranti e giorni di pioggia',
-      tableHeaders: ['Nome App', 'Momento Ideale', 'Età', 'Discrezione e Offline', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Calme per Vacanze, Ristoranti e Pioggia',
+      tableHeaders: ['Nome app', 'Momento ideale', 'Età', 'Discrezione e offline', 'Prezzo'],
+      listTitle: 'Le 7 migliori app calme per vacanze, ristoranti e pioggia',
       kidamame: {
-        pill: '<i class="fa-solid fa-umbrella-beach"></i> #1 Scelta Vacanze: Silenziosa e Facile da Chiudere',
+        pill: '<i class="fa-solid fa-umbrella-beach"></i> Prima scelta per le vacanze: discreta e facile da chiudere',
         paragraphs: [
-          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> funziona benissimo anche a volume azzerato al ristorante (sfogliando insieme le curiosità illustrate in italiano) e riempie di scoperta naturale un intero pomeriggio di pioggia.'
+          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> si usa benissimo anche a volume azzerato al ristorante (leggendo insieme le curiosità illustrate in italiano) e trasforma un pomeriggio di pioggia in un giro intorno al mondo.'
         ],
         bullets: [
-          '<strong>Zero Scene Quando Arriva il Cibo:</strong> Nessuna partita lasciata a metà o vite perse.',
-          '<strong>100% Offline:</strong> Funziona anche in rifugio o in agriturismo senza rete.'
+          '<strong>Zero capricci quando arrivano i piatti:</strong> nessuna partita lasciata a metà né vite da perdere.',
+          '<strong>100% offline:</strong> funziona anche in rifugio o in agriturismo senza campo.'
         ]
       },
       closingSection: {
-        title: '3 Consigli per Attese e Vacanze Serene',
+        title: '3 trucchi per attese e vacanze serene',
         type: 'ol',
         items: [
-          '<strong>Usa il Dispositivo in Silenzioso nei Locali:</strong> Tutte queste app visive e creative restano godibili senza audio.',
-          '<strong>Partecipa per 2 Minuti Insieme:</strong> Fatti mostrare un dettaglio trovato in <em>Hidden Folks</em> o una scheda di <em>Little Mouse\'s Encyclopedia</em>.',
-          '<strong>Quando Esce il Sole, Tutti Fuori:</strong> Usa <em>Seek by iNaturalist</em> per riconoscere fiori e insetti reali durante la passeggiata.'
+          '<strong>Tieni il volume basso o azzerato nei locali:</strong> tutte queste app visive e creative funzionano benissimo anche senza audio.',
+          '<strong>Partecipa anche solo due minuti:</strong> fatti mostrare un dettaglio scovato in <em>Hidden Folks</em> o una scheda di <em>Little Mouse\'s Encyclopedia</em>.',
+          '<strong>Quando torna il sole, tutti fuori:</strong> usa <em>Seek by iNaturalist</em> per riconoscere fiori e insetti veri durante la passeggiata.'
         ]
       }
     }
@@ -333,42 +333,42 @@ module.exports = [
     },
     it: {
       slug: 'migliori-app-educative-bambini-4-6-anni',
-      badge: 'Età 4-6 Anni',
+      badge: 'Età 4-6 anni',
       readTime: '7 min di lettura',
-      breadcrumb: 'Età 4-6 Anni',
-      shortTitle: 'Migliori App Educative per Bambini di 4, 5 e 6 Anni',
-      title: '7 Migliori App Educative per Bambini di 4, 5 e 6 Anni (Scuola dell\'Infanzia)',
+      breadcrumb: 'Età 4-6 anni',
+      shortTitle: 'Migliori app educative per bambini di 4, 5 e 6 anni',
+      title: '7 migliori app educative per bambini di 4, 5 e 6 anni (scuola dell\'infanzia)',
       description: 'Cerchi app educative pensate per la scuola dell\'infanzia e l\'inizio della primaria? Ecco 7 app calme e senza pubblicità per bambini di 4, 5 e 6 anni.',
       keywords: 'app educative 4 anni, app educative 5 anni, migliori giochi educativi 6 anni, app scuola infanzia senza pubblicità',
-      h1Html: '7 Migliori App Educative per Bambini di <em>4, 5 e 6 Anni</em>',
-      lead: 'Tra i 4 e i 6 anni i giochi ripetitivi da prima infanzia iniziano a stare stretti: nasce il desiderio di storie vere, prime lettere, numeri concreti e curiosità autentica su animali e mondo reale, senza luci frenetiche.',
+      h1Html: '7 migliori app educative per bambini di <em>4, 5 e 6 anni</em>',
+      lead: 'Tra i 4 e i 6 anni i giochini ripetitivi da prima infanzia iniziano a stare stretti: nasce il desiderio di storie vere, prime lettere, logica e curiosità autentica su animali e mondo reale, senza luci frenetiche.',
       heroAlt: 'Bambino della scuola dell\'infanzia esplora biomi illustrati su Kidamame Discovery.',
-      introTitle: 'Cosa Cerca un Bambino di 4, 5 o 6 Anni in un\'App',
+      introTitle: 'Cosa cerca un bambino di 4, 5 o 6 anni in un\'app',
       introParagraphs: [
-        'A quest\'età il gioco deve funzionare bene anche prima della lettura autonoma, puntando su interazioni tattili immediate e schede brevi da leggere volentieri insieme a un adulto.',
-        'Ecco 7 app serene e senza pubblicità che accompagnano il passaggio dalla scuola dell\'infanzia alla prima elementare.'
+        'A quest\'età l\'app deve funzionare bene anche prima che il bambino sappia leggere da solo, con interazioni immediate e brevi testi piacevoli da leggere insieme.',
+        'Ecco 7 app serene e senza pubblicità che accompagnano con naturalezza il passaggio dalla scuola dell\'infanzia alla prima elementare.'
       ],
-      tableTitle: 'Confronto Rapido: App Consigliate 4-6 Anni',
+      tableTitle: 'Confronto rapido: app consigliate 4-6 anni',
       tableCaption: 'Confronto delle 7 migliori app educative per bambini di 4, 5 e 6 anni',
-      tableHeaders: ['Nome App', 'Area di Apprendimento', 'Età', 'Offline e Ads', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Educative per 4, 5 e 6 Anni',
+      tableHeaders: ['Nome app', 'Area di apprendimento', 'Età', 'Offline e pubblicità', 'Prezzo'],
+      listTitle: 'Le 7 migliori app educative per 4, 5 e 6 anni',
       kidamame: {
-        pill: '<i class="fa-solid fa-shapes"></i> #1 Scelta 4-6 Anni: Accompagna fino alla Primaria',
+        pill: '<i class="fa-solid fa-shapes"></i> Prima scelta 4-6 anni: cresce fino alla primaria',
         paragraphs: [
-          'Creata per la fascia 4-10 anni, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> appassiona a 4 e 5 anni con i versi reali degli animali e le animazioni della natura, e accompagna la crescita fino alla lettura condivisa delle ~400 curiosità in italiano.'
+          'Pensata per accompagnare la fascia 4-10 anni, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> diverte già a 4 e 5 anni con i versi veri degli animali e le animazioni naturali, per poi diventare una lettura condivisa con circa 400 curiosità in italiano.'
         ],
         bullets: [
-          '<strong>Subito Accessibile Senza Saper Leggere:</strong> Ogni elemento nei 6 biomi reagisce al tocco.',
-          '<strong>Acquisto Unico Duraturo:</strong> Nessun abbonamento e nessuna pubblicità mentre il bambino cresce.'
+          '<strong>Subito accessibile senza saper leggere:</strong> ogni elemento nei 6 biomi risponde al tocco.',
+          '<strong>Acquisto unico duraturo:</strong> niente abbonamenti né pubblicità mentre il bambino cresce.'
         ]
       },
       closingSection: {
-        title: '3 Criteri Chiave per Questa Fascia d\'Età',
+        title: '3 aspetti da guardare tra i 4 e i 6 anni',
         type: 'ul',
         items: [
-          '<strong>Giocabile Prima della Lettura Fluida:</strong> Icone chiare e audio naturale evitano frustrazioni a 4 e 5 anni.',
-          '<strong>Profondità che Cresce Nel Tempo:</strong> Scegli app ricche di contenuti reali che durino anni.',
-          '<strong>Zero Penalità Rumorose:</strong> La curiosità fiorisce quando esplorare è libero e sereno.'
+          '<strong>Subito usabile anche prima di saper leggere:</strong> icone chiare e suoni naturali evitano frustrazioni a 4 e 5 anni.',
+          '<strong>Contenuti che durano nel tempo:</strong> scegli app abbastanza ricche da restare interessanti per anni.',
+          '<strong>Niente penalità rumorose:</strong> la curiosità viene fuori quando esplorare è libero e senza ansia.'
         ]
       }
     }
@@ -424,42 +424,42 @@ module.exports = [
     },
     it: {
       slug: 'migliori-app-educative-bambini-7-10-anni',
-      badge: 'Età 7-10 Anni',
+      badge: 'Età 7-10 anni',
       readTime: '7 min di lettura',
-      breadcrumb: 'Età 7-10 Anni',
-      shortTitle: 'Migliori App Educative per Bambini di 7-10 Anni (Primaria)',
-      title: '7 Migliori App Educative per Bambini di 7-10 Anni (Scienze, Logica e Natura)',
+      breadcrumb: 'Età 7-10 anni',
+      shortTitle: 'Migliori app educative per bambini di 7-10 anni (primaria)',
+      title: '7 migliori app educative per bambini di 7-10 anni (scienze, logica e natura)',
       description: 'Troppo grandi per i giochi da piccoli, troppo piccoli per i social? Scopri 7 app di scienze, logica e natura senza pubblicità per la scuola primaria.',
       keywords: 'app educative 7 anni, app educative 8 9 anni, giochi intelligenti 10 anni, app scuola primaria senza pubblicità',
-      h1Html: '7 Migliori App Educative per Bambini di <em>7-10 Anni</em> (Scienze, Logica e Natura)',
-      lead: 'Tra i 7 e i 10 anni molti bambini rifiutano i giochini da piccoli ma sono troppo giovani per social o giochi pieni di pubblicità e microtransazioni. Ecco 7 app ad alta qualità pensate per la scuola primaria.',
+      h1Html: '7 migliori app educative per bambini di <em>7-10 anni</em> (scienze, logica e natura)',
+      lead: 'Tra i 7 e i 10 anni i bambini non vogliono più i giochini da piccoli, ma sono ancora troppo giovani per i social o i giochi pieni di pubblicità. Ecco 7 app di qualità pensate per la scuola primaria.',
       heroAlt: 'Bambino della scuola primaria legge curiosità scientifiche sulla natura in Kidamame Discovery.',
-      introTitle: 'Cosa Serve Davvero dai 7 ai 10 Anni',
+      introTitle: 'Cosa cercano davvero tra i 7 e i 10 anni',
       introParagraphs: [
-        'In questa fascia d\'età i ragazzi leggono con piacere, fanno domande profonde su ecosistemi e ingranaggi e amano risolvere enigmi complessi senza fretta.',
-        'Tutte e 7 le app qui sotto trattano bambini e bambine della primaria con rispetto per la loro intelligenza, zero pubblicità e zero feed sociali.'
+        'A questa età leggono ormai con sicurezza, fanno domande profonde su come funzionano ecosistemi e ingranaggi e amano gli enigmi che richiedono un po\' di ragionamento.',
+        'Tutte e 7 le app qui sotto trattano bambini e bambine con intelligenza, zero pubblicità e nessun algoritmo sociale.'
       ],
-      tableTitle: 'Confronto Rapido: App per 7-10 Anni',
+      tableTitle: 'Confronto rapido: app per 7-10 anni',
       tableCaption: 'Confronto delle 7 migliori app educative per bambini di 7-10 anni',
-      tableHeaders: ['Nome App', 'Materia e Profondità', 'Età', 'Offline e Ads', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Educative per 7-10 Anni',
+      tableHeaders: ['Nome app', 'Materia e profondità', 'Età', 'Offline e pubblicità', 'Prezzo'],
+      listTitle: 'Le 7 migliori app educative per 7-10 anni',
       kidamame: {
-        pill: '<i class="fa-solid fa-book-open-reader"></i> #1 Scelta Primaria: ~400 Schede Scientifiche Reali',
+        pill: '<i class="fa-solid fa-book-open-reader"></i> Prima scelta primaria: circa 400 schede scientifiche vere',
         paragraphs: [
-          'Dai 7 ai 10 anni il cuore di <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> diventa la lente d\'ingrandimento: ~400 curiosità vere su biologia, clima, vulcani e adattamenti animali nei 6 biomi, leggibili in italiano o per esercitare un\'altra lingua.'
+          'Dai 7 ai 10 anni il cuore di <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> diventa la lente d\'ingrandimento: circa 400 curiosità vere su biologia, clima, vulcani e adattamenti animali nei 6 biomi, da leggere in italiano o anche in un\'altra lingua.'
         ],
         bullets: [
-          '<strong>Voglia Autentica di Leggere:</strong> Leggono perché vogliono scoprire cosa fa l\'animale che hanno appena toccato.',
-          '<strong>100% Offline:</strong> Perfetta per studio calmo o lunghi viaggi senza connessione.'
+          '<strong>Voglia sincera di leggere:</strong> aprono le schede perché sono curiosi di scoprire cosa fa l\'animale che hanno appena toccato.',
+          '<strong>100% offline:</strong> ottima per pomeriggi tranquilli o lunghi viaggi senza internet.'
         ]
       },
       closingSection: {
-        title: 'Consigli per Accompagnare i 7-10 Anni',
+        title: 'Qualche dritta per accompagnare i 7-10 anni',
         type: 'ul',
         items: [
-          '<strong>Scegli Opere Curate, Non Giochi Infantili:</strong> Avventure artigianali come <em>Lumino City</em> conquistano senza infantilismi.',
-          '<strong>Unisci Scoperta e Creazione:</strong> Affianca app scientifiche a <em>Scratch</em> per passare dal capire al creare.',
-          '<strong>Rimanda i Feed Social il Più Possibile:</strong> App complete pay-once offrono ore sane senza dipendenza.'
+          '<strong>Scegli titoli curati, non giochini infantili:</strong> avventure artigianali come <em>Lumino City</em> affascinano senza trattarli da piccoli.',
+          '<strong>Unisci scoperta e creazione:</strong> affianca le app scientifiche a <em>Scratch</em> per passare dall\'osservare al costruire.',
+          '<strong>Tieni lontani i feed video ancora un po\':</strong> belle app ad acquisto unico offrono ore coinvolgenti senza meccanismi di dipendenza.'
         ]
       }
     }

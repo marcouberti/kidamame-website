@@ -13,7 +13,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Kidamame Discovery',
@@ -25,24 +25,24 @@ const baseCatalog = {
     },
     tagline: {
       en: '6 nature biomes, 120+ interactive elements & ~400 wildlife facts',
-      it: '6 biomi naturali, 120+ elementi interattivi e ~400 curiosità'
+      it: '6 biomi naturali, oltre 120 elementi e circa 400 curiosità'
     },
     pill: {
       en: '<i class="fa-solid fa-leaf"></i> #1 Pick: Calm, 100% Offline &amp; One-Time Purchase',
-      it: '<i class="fa-solid fa-leaf"></i> #1 Scelta: Calma, 100% Offline &amp; Acquisto Unico'
+      it: '<i class="fa-solid fa-leaf"></i> Prima scelta: calma, 100% offline e acquisto unico'
     },
     specs: {
       en: [
         { icon: 'fa-solid fa-child', text: 'Ages 4-10' },
         { icon: 'fa-solid fa-infinity', text: 'One-Time Purchase' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' },
+        { icon: 'fa-solid fa-wifi', text: '100% offline' },
         { icon: 'fa-solid fa-ban', text: 'Zero Ads or Timers' }
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 4-10 anni' },
-        { icon: 'fa-solid fa-infinity', text: 'Acquisto Unico' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' },
-        { icon: 'fa-solid fa-ban', text: 'Zero Ads o Timer' }
+        { icon: 'fa-solid fa-infinity', text: 'Acquisto unico' },
+        { icon: 'fa-solid fa-wifi', text: '100% offline' },
+        { icon: 'fa-solid fa-ban', text: 'Zero pubblicità né timer' }
       ]
     },
     paragraphs: {
@@ -50,7 +50,7 @@ const baseCatalog = {
         'We built <strong><a href="/discovery/">Kidamame Discovery</a></strong> for calm, curiosity-led exploration. Kids pan through 6 hand-illustrated biomes (Alps, African Savannah, Australian Outback, Arctic, Sonoran Desert, and Amazon Rainforest) discovering 120+ animals, plants, and natural wonders with authentic sounds and ~400 "Did You Know?" facts in 6 languages.'
       ],
       it: [
-        'Abbiamo creato <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> per un\'esplorazione calma e guidata dalla curiosità. I bambini attraversano 6 biomi illustrati a mano (Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora e Foresta Amazzonica) scoprendo oltre 120 animali, piante e fenomeni con suoni reali e ~400 curiosità in 6 lingue.'
+        'Abbiamo creato <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> per lasciare spazio alla curiosità senza fretta. I bambini attraversano 6 biomi illustrati a mano (Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora e Foresta Amazzonica) scoprendo oltre 120 animali, piante e fenomeni con suoni reali e circa 400 curiosità in 6 lingue.'
       ]
     }
   },
@@ -61,11 +61,11 @@ const baseCatalog = {
     ages: '4-10',
     pricing: {
       en: '1-time (iOS) / Sub (Android)',
-      it: '1-time (iOS) / Abb. (Android)'
+      it: 'Acquisto unico (iOS) / Abb. (Android)'
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Tinybop Explorer\'s Library',
@@ -81,18 +81,18 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Hands-On Science Sandboxes',
-      it: 'Migliori Laboratori Scientifici Interattivi'
+      it: 'Migliori laboratori scientifici interattivi'
     },
     specs: {
       en: [
         { icon: 'fa-solid fa-child', text: 'Ages 4-10' },
         { icon: 'fa-solid fa-tag', text: '1-Time (iOS) / Sub (Android)' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' }
+        { icon: 'fa-solid fa-wifi', text: '100% offline' }
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 4-10 anni' },
-        { icon: 'fa-solid fa-tag', text: '1-Time (iOS) / Abb. (Android)' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (iOS) / Abb. (Android)' },
+        { icon: 'fa-solid fa-wifi', text: '100% offline' }
       ]
     },
     paragraphs: {
@@ -119,7 +119,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Thinkrolls: Kings &amp; Queens',
@@ -135,7 +135,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Calm Logic &amp; Physics Puzzles',
-      it: 'Migliori Puzzle Calmi di Logica e Fisica'
+      it: 'Migliori puzzle calmi di logica e fisica'
     },
     specs: {
       en: [
@@ -145,8 +145,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 4-9 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico' },
-        { icon: 'fa-solid fa-chess-rook', text: '228 Livelli Offline' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico' },
+        { icon: 'fa-solid fa-chess-rook', text: '228 livelli offline' }
       ]
     },
     paragraphs: {
@@ -173,7 +173,7 @@ const baseCatalog = {
     },
     offline: {
       en: 'Offline after update',
-      it: 'Offline dopo sync'
+      it: 'Offline dopo il primo avvio'
     },
     shortName: {
       en: 'Pok Pok Playroom',
@@ -189,7 +189,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Calm Sensory Playroom (Ages 2-7)',
-      it: 'Miglior Gioco Sensoriale Calmo (2-7 Anni)'
+      it: 'Miglior gioco sensoriale calmo (2-7 anni)'
     },
     specs: {
       en: [
@@ -200,7 +200,7 @@ const baseCatalog = {
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 2-7 anni' },
         { icon: 'fa-solid fa-tag', text: 'Abbonamento' },
-        { icon: 'fa-solid fa-spa', text: 'Bassa Stimolazione' }
+        { icon: 'fa-solid fa-spa', text: 'Bassa stimolazione' }
       ]
     },
     paragraphs: {
@@ -227,7 +227,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Montessori Crosswords (L\'Escapadou)',
@@ -243,7 +243,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Classic Montessori Phonics',
-      it: 'Migliore per Fonetica Montessori in Inglese'
+      it: 'Migliore per la fonetica Montessori in inglese'
     },
     specs: {
       en: [
@@ -253,8 +253,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 3-8 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico' },
-        { icon: 'fa-solid fa-spell-check', text: '320+ Parole Inglesi' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico' },
+        { icon: 'fa-solid fa-spell-check', text: '320+ parole inglesi' }
       ]
     },
     paragraphs: {
@@ -281,7 +281,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Word Wizard &amp; Writing Wizard',
@@ -297,7 +297,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Multilingual Montessori Literacy',
-      it: 'Migliore per Lettere e Parole in Italiano (Montessori)'
+      it: 'Migliore per lettere e parole in italiano (Montessori)'
     },
     specs: {
       en: [
@@ -307,8 +307,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 3-8 anni' },
-        { icon: 'fa-solid fa-language', text: 'Italiano e Altre Lingue' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico, 100% Offline' }
+        { icon: 'fa-solid fa-language', text: 'Italiano e altre lingue' },
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico, 100% offline' }
       ]
     },
     paragraphs: {
@@ -335,7 +335,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Nighty Night! (Fox &amp; Sheep)',
@@ -351,7 +351,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Gentle Bedtime App (Ages 1-5)',
-      it: 'Miglior Albo Serale della Nanna (1-5 Anni)'
+      it: 'Migliore app serale per la nanna (1-5 anni)'
     },
     specs: {
       en: [
@@ -361,8 +361,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 1-5 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico' },
-        { icon: 'fa-solid fa-moon', text: '100% Offline, Anche in Italiano' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico' },
+        { icon: 'fa-solid fa-moon', text: '100% offline, anche in italiano' }
       ]
     },
     paragraphs: {
@@ -389,7 +389,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Little Mouse\'s Encyclopedia',
@@ -405,7 +405,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Hand-Painted Watercolor Nature Encyclopedia',
-      it: 'Miglior Enciclopedia della Natura ad Acquerello'
+      it: 'Migliore enciclopedia della natura ad acquerello'
     },
     specs: {
       en: [
@@ -415,8 +415,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 4-9 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico (~4,99 €), Zero IAP' },
-        { icon: 'fa-solid fa-leaf', text: '100% Offline, Anche in Italiano' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (~4,99 €), zero acquisti extra' },
+        { icon: 'fa-solid fa-leaf', text: '100% offline, anche in italiano' }
       ]
     },
     paragraphs: {
@@ -439,7 +439,7 @@ const baseCatalog = {
     ages: '2-8',
     pricing: {
       en: '100% Free (Non-profit)',
-      it: '100% Gratis (No-profit)'
+      it: '100% gratis (no-profit)'
     },
     offline: {
       en: 'Offline library tab',
@@ -459,7 +459,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best 100% Free Non-Profit Learning App',
-      it: 'Miglior App Gratuita No-Profit Senza Ads'
+      it: 'Migliore app gratuita no-profit senza pubblicità'
     },
     specs: {
       en: [
@@ -469,8 +469,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 2-8 anni' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis, Zero Pubblicità' },
-        { icon: 'fa-solid fa-book-open', text: 'Ottima per Inglese e Logica' }
+        { icon: 'fa-solid fa-tag', text: '100% gratis, zero pubblicità' },
+        { icon: 'fa-solid fa-book-open', text: 'Ottima per inglese e logica' }
       ]
     },
     paragraphs: {
@@ -493,7 +493,7 @@ const baseCatalog = {
     ages: '2-8',
     pricing: {
       en: '100% Free',
-      it: '100% Gratis'
+      it: '100% gratis'
     },
     offline: {
       en: 'Offline after download',
@@ -513,7 +513,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Free Public-Media Game Library',
-      it: 'Miglior Libreria Gratuita di Giochi Educativi'
+      it: 'Migliore raccolta gratuita di giochi educativi'
     },
     specs: {
       en: [
@@ -523,8 +523,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 2-8 anni' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis, Zero Ads' },
-        { icon: 'fa-solid fa-wifi', text: 'Offline Dopo Download' }
+        { icon: 'fa-solid fa-tag', text: '100% gratis, zero pubblicità' },
+        { icon: 'fa-solid fa-wifi', text: 'Offline dopo il download' }
       ]
     },
     paragraphs: {
@@ -547,7 +547,7 @@ const baseCatalog = {
     ages: '2-8',
     pricing: {
       en: '100% Free',
-      it: '100% Gratis'
+      it: '100% gratis'
     },
     offline: {
       en: 'Video streaming (US)',
@@ -567,7 +567,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Free Video Replacement',
-      it: 'Miglior Alternativa Video Gratuita'
+      it: 'Migliore alternativa video gratuita'
     },
     specs: {
       en: [
@@ -577,8 +577,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 2-8 anni' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis, Zero Spot' },
-        { icon: 'fa-solid fa-tv', text: 'Nessun Feed Algoritmico' }
+        { icon: 'fa-solid fa-tag', text: '100% gratis, zero spot' },
+        { icon: 'fa-solid fa-tv', text: 'Nessun feed algoritmico' }
       ]
     },
     paragraphs: {
@@ -601,7 +601,7 @@ const baseCatalog = {
     ages: '2-8',
     pricing: {
       en: '100% Free',
-      it: '100% Gratis'
+      it: '100% gratis'
     },
     offline: {
       en: 'Streaming (Wi-Fi)',
@@ -621,7 +621,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Safe Italian Video Alternative',
-      it: 'Miglior Alternativa Video Sicura in Italiano'
+      it: 'Migliore alternativa video sicura in italiano'
     },
     specs: {
       en: [
@@ -630,8 +630,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 2-8 anni' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis, Zero Pubblicità' },
-        { icon: 'fa-solid fa-shield-halved', text: 'Catalogo Rai Controllato' }
+        { icon: 'fa-solid fa-tag', text: '100% gratis, zero pubblicità' },
+        { icon: 'fa-solid fa-shield-halved', text: 'Catalogo Rai selezionato' }
       ]
     },
     paragraphs: {
@@ -658,7 +658,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Hidden Folks',
@@ -674,18 +674,18 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Hand-Drawn Interactive Seek-and-Find',
-      it: 'Miglior Gioco Illustrato Cerca-e-Trova in Famiglia'
+      it: 'Miglior gioco illustrato cerca-e-trova in famiglia'
     },
     specs: {
       en: [
         { icon: 'fa-solid fa-child', text: 'Ages 4-10+' },
         { icon: 'fa-solid fa-tag', text: 'One-Time (~$3.99-$4.99), Zero IAP' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' }
+        { icon: 'fa-solid fa-wifi', text: '100% offline' }
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 4-10+ anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico (~3,99-4,99 €), Zero IAP' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (~3,99-4,99 €), zero extra' },
+        { icon: 'fa-solid fa-wifi', text: '100% offline' }
       ]
     },
     paragraphs: {
@@ -698,7 +698,7 @@ const baseCatalog = {
     },
     highlight: {
       en: '<strong>Why families love it:</strong> Completely offline on iOS and Android with zero timers, zero ads, and wonderful side-by-side play.',
-      it: '<strong>Perché piace alle famiglie:</strong> Zero cronometri, zero pubblicità su iOS e Android, giocabile anche in completo silenzio.'
+      it: '<strong>Perché piace alle famiglie:</strong> Zero cronometri, zero pubblicità su iOS e Android, godibile anche in completo silenzio.'
     }
   },
 
@@ -708,11 +708,11 @@ const baseCatalog = {
     ages: '5-7',
     pricing: {
       en: '100% Free',
-      it: '100% Gratis'
+      it: '100% gratis'
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'ScratchJr',
@@ -728,18 +728,18 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Free Creative Storytelling &amp; Coding App',
-      it: 'Migliore per Creare Storie Animate Gratis'
+      it: 'Migliore app per creare storie animate gratis'
     },
     specs: {
       en: [
         { icon: 'fa-solid fa-child', text: 'Ages 5-7' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' },
+        { icon: 'fa-solid fa-wifi', text: '100% offline' },
         { icon: 'fa-solid fa-tag', text: '100% Free, Zero Ads' }
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 5-7 anni' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis, Zero Ads' }
+        { icon: 'fa-solid fa-wifi', text: '100% offline' },
+        { icon: 'fa-solid fa-tag', text: '100% gratis, zero pubblicità' }
       ]
     },
     paragraphs: {
@@ -762,11 +762,11 @@ const baseCatalog = {
     ages: '8-16',
     pricing: {
       en: '100% Free (MIT Non-profit)',
-      it: '100% Gratis (MIT No-profit)'
+      it: '100% gratis (MIT no-profit)'
     },
     offline: {
       en: 'Web / tablet, zero ads',
-      it: 'Web / tablet, zero ads'
+      it: 'Web e tablet, zero pubblicità'
     },
     shortName: {
       en: 'Scratch (MIT)',
@@ -782,7 +782,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Free Creative Coding Platform (Ages 8+)',
-      it: 'Miglior Piattaforma Gratuita di Coding (8+ Anni)'
+      it: 'Migliore piattaforma gratuita di coding (8+ anni)'
     },
     specs: {
       en: [
@@ -792,8 +792,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 8-16 anni' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis, Zero Ads' },
-        { icon: 'fa-solid fa-code', text: 'Progetti Interattivi' }
+        { icon: 'fa-solid fa-tag', text: '100% gratis, zero pubblicità' },
+        { icon: 'fa-solid fa-code', text: 'Progetti interattivi' }
       ]
     },
     paragraphs: {
@@ -820,7 +820,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Monument Valley',
@@ -836,18 +836,18 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Artistic Optical Puzzle for Older Kids',
-      it: 'Miglior Puzzle Visivo Artistico per Famiglie'
+      it: 'Miglior puzzle visivo artistico per famiglie'
     },
     specs: {
       en: [
         { icon: 'fa-solid fa-child', text: 'Ages 7+' },
         { icon: 'fa-solid fa-tag', text: 'One-Time Purchase' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' }
+        { icon: 'fa-solid fa-wifi', text: '100% offline' }
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 7+ anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico' },
+        { icon: 'fa-solid fa-wifi', text: '100% offline' }
       ]
     },
     paragraphs: {
@@ -874,7 +874,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Tayasui Sketches School',
@@ -890,7 +890,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Clean Digital Sketchbook',
-      it: 'Miglior Album da Disegno Digitale Pulito'
+      it: 'Miglior album da disegno digitale'
     },
     specs: {
       en: [
@@ -900,7 +900,7 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 5-12 anni' },
-        { icon: 'fa-solid fa-palette', text: '100% Silenziosa e Offline' },
+        { icon: 'fa-solid fa-palette', text: '100% silenziosa e offline' },
         { icon: 'fa-solid fa-tag', text: 'Gratis base + Pro (iOS / Android)' }
       ]
     },
@@ -924,11 +924,11 @@ const baseCatalog = {
     ages: '5-12+ (or 4-9+)',
     pricing: {
       en: '100% Free (Non-profit)',
-      it: '100% Gratis (No-profit)'
+      it: '100% gratis (no-profit)'
     },
     offline: {
       en: 'Offline species camera, zero ads',
-      it: 'Riconoscimento offline, zero ads'
+      it: 'Riconoscimento offline, zero pubblicità'
     },
     shortName: {
       en: 'Seek by iNaturalist',
@@ -944,7 +944,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Free Privacy-First Outdoor Field Guide',
-      it: 'Miglior Guida Gratuita per Riconoscere Piante e Animali'
+      it: 'La migliore guida gratuita per riconoscere piante e animali'
     },
     specs: {
       en: [
@@ -954,8 +954,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 4-12+ anni (con adulto)' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis, Zero Account' },
-        { icon: 'fa-solid fa-camera', text: 'Anche Offline in Passeggiata' }
+        { icon: 'fa-solid fa-tag', text: '100% gratis, zero account' },
+        { icon: 'fa-solid fa-camera', text: 'Anche offline in passeggiata' }
       ]
     },
     paragraphs: {
@@ -982,7 +982,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Lumino City',
@@ -998,7 +998,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Handcrafted Paper-Craft Adventure',
-      it: 'Miglior Avventura Artigianale di Logica e Carta'
+      it: 'Migliore avventura artigianale di logica e carta'
     },
     specs: {
       en: [
@@ -1008,8 +1008,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 7-10+ anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico (~4,99 €), Zero IAP' },
-        { icon: 'fa-solid fa-lightbulb', text: '100% Offline, Enigmi Meccanici' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (~4,99 €), zero acquisti extra' },
+        { icon: 'fa-solid fa-lightbulb', text: '100% offline, enigmi meccanici' }
       ]
     },
     paragraphs: {
@@ -1032,11 +1032,11 @@ const baseCatalog = {
     ages: '5-12+',
     pricing: {
       en: '100% Free (Cornell Lab)',
-      it: '100% Gratis (Cornell Lab)'
+      it: '100% gratis (Cornell Lab)'
     },
     offline: {
       en: 'Offline Bird Packs, zero ads',
-      it: 'Pacchetti regionali offline, zero ads'
+      it: 'Pacchetti regionali offline, zero pubblicità'
     },
     shortName: {
       en: 'Merlin Bird ID',
@@ -1052,7 +1052,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Free Real-World Birdwatching Companion',
-      it: 'Miglior Guida Gratuita per Riconoscere gli Uccelli'
+      it: 'La migliore guida gratuita per riconoscere gli uccelli'
     },
     specs: {
       en: [
@@ -1062,8 +1062,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 5-12+ anni' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis, Zero Ads' },
-        { icon: 'fa-solid fa-feather', text: 'Riconoscimento dal Canto' }
+        { icon: 'fa-solid fa-tag', text: '100% gratis, zero pubblicità' },
+        { icon: 'fa-solid fa-feather', text: 'Riconoscimento dal canto' }
       ]
     },
     paragraphs: {
@@ -1086,11 +1086,11 @@ const baseCatalog = {
     ages: '6-12',
     pricing: {
       en: '100% Free (iOS / iPadOS only)',
-      it: '100% Gratis (solo iOS / iPadOS)'
+      it: '100% gratis (solo iOS / iPadOS)'
     },
     offline: {
       en: 'Offline once downloaded, zero ads',
-      it: 'Offline dopo download, zero ads'
+      it: 'Offline dopo il download, zero pubblicità'
     },
     shortName: {
       en: 'WWF Together',
@@ -1106,7 +1106,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Free Conservation Explorer (iOS / iPadOS)',
-      it: 'Miglior App Gratuita Sulla Tutela Ambientale (iOS)'
+      it: 'Migliore app gratuita sulla tutela ambientale (iOS)'
     },
     specs: {
       en: [
@@ -1116,8 +1116,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 6-12 anni' },
-        { icon: 'fa-solid fa-tag', text: '100% Gratis (solo iOS / iPadOS)' },
-        { icon: 'fa-solid fa-paw', text: 'Offline Dopo Download' }
+        { icon: 'fa-solid fa-tag', text: '100% gratis (solo iOS / iPadOS)' },
+        { icon: 'fa-solid fa-paw', text: 'Offline dopo il download' }
       ]
     },
     paragraphs: {
@@ -1140,11 +1140,11 @@ const baseCatalog = {
     ages: '6-10+',
     pricing: {
       en: 'One-time (~$6.99), zero IAP',
-      it: 'Acquisto unico (~6,99 €), zero IAP'
+      it: 'Acquisto unico (~6,99 €), zero extra'
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Botanicula',
@@ -1160,7 +1160,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Hand-Illustrated Forest Story Adventure',
-      it: 'Miglior Avventura Naturalistica Illustrata a Mano'
+      it: 'Migliore avventura naturalistica illustrata a mano'
     },
     specs: {
       en: [
@@ -1170,8 +1170,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 6-10+ anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico (~6,99 €), Zero IAP' },
-        { icon: 'fa-solid fa-tree', text: '100% Offline, Senza Testo' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (~6,99 €), zero extra' },
+        { icon: 'fa-solid fa-tree', text: '100% offline, senza testo' }
       ]
     },
     paragraphs: {
@@ -1198,7 +1198,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Prune',
@@ -1214,7 +1214,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Meditative Low-Stimulation Puzzle',
-      it: 'Miglior Puzzle Meditativo Senza Rumore'
+      it: 'Miglior puzzle meditativo senza rumore'
     },
     specs: {
       en: [
@@ -1224,8 +1224,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 6-10+ anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico (~3,99-4,99 €), Zero IAP' },
-        { icon: 'fa-solid fa-tree', text: '100% Offline, Arte Minimalista' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (~3,99-4,99 €), zero extra' },
+        { icon: 'fa-solid fa-tree', text: '100% offline, arte minimalista' }
       ]
     },
     paragraphs: {
@@ -1252,7 +1252,7 @@ const baseCatalog = {
     },
     offline: {
       en: 'Works offline outdoors, zero ads',
-      it: 'Funziona offline, zero ads'
+      it: 'Funziona offline, zero pubblicità'
     },
     shortName: {
       en: 'Star Walk Kids',
@@ -1268,7 +1268,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Pay-Once Astronomy App for Kids',
-      it: 'Miglior App di Astronomia Pay-Once'
+      it: 'Migliore app di astronomia ad acquisto unico'
     },
     specs: {
       en: [
@@ -1278,8 +1278,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 5-11 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico, Zero Ads' },
-        { icon: 'fa-solid fa-moon', text: 'Mappa Celeste Offline' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico, zero pubblicità' },
+        { icon: 'fa-solid fa-moon', text: 'Mappa celeste offline' }
       ]
     },
     paragraphs: {
@@ -1292,7 +1292,7 @@ const baseCatalog = {
     },
     highlight: {
       en: '<strong>Why families love it:</strong> No accounts, no tracking, and sparks unforgettable evening sky conversations.',
-      it: '<strong>Perché piace alle famiglie:</strong> Zero account o canoni mensili, perfetta per osservare le stelle insieme la sera.'
+      it: '<strong>Perché piace alle famiglie:</strong> Zero account o abbonamenti mensili, perfetta per osservare le stelle insieme la sera.'
     }
   },
 
@@ -1302,11 +1302,11 @@ const baseCatalog = {
     ages: '2-6',
     pricing: {
       en: 'One-time (~$2.99 each), zero IAP',
-      it: 'Acquisto unico (~2,99 € cad.), zero IAP'
+      it: 'Acquisto unico (~2,99 € cad.), zero extra'
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Minibombo Picture-Book Apps',
@@ -1318,22 +1318,22 @@ const baseCatalog = {
     },
     tagline: {
       en: 'Italian indie picture-book apps (no menus, no ads)',
-      it: 'Albi illustrati interattivi indie italiani senza menu né ads'
+      it: 'Albi illustrati interattivi italiani senza menu né pubblicità'
     },
     pill: {
       en: 'Best Handcrafted Picture-Book Apps (Ages 2-6)',
-      it: 'Migliori Albi Illustrati Indie Italiani (2-6 Anni)'
+      it: 'Migliori albi illustrati indie italiani (2-6 anni)'
     },
     specs: {
       en: [
         { icon: 'fa-solid fa-child', text: 'Ages 2-6' },
         { icon: 'fa-solid fa-tag', text: 'One-Time (~$2.99), Zero IAP' },
-        { icon: 'fa-solid fa-book', text: '100% Offline, iOS &amp; Android' }
+        { icon: 'fa-solid fa-book', text: '100% offline, iOS e Android' }
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 2-6 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico (~2,99 €), Zero IAP' },
-        { icon: 'fa-solid fa-book', text: '100% Offline, iOS &amp; Android' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (~2,99 €), zero extra' },
+        { icon: 'fa-solid fa-book', text: '100% offline, iOS e Android' }
       ]
     },
     paragraphs: {
@@ -1360,7 +1360,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Stack the Countries',
@@ -1376,7 +1376,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Hands-On World Geography App',
-      it: 'Miglior App Ludica di Geografia Mondiale'
+      it: 'Migliore app giocosa di geografia mondiale'
     },
     specs: {
       en: [
@@ -1386,7 +1386,7 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 6-12 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico, Zero Ads' },
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico, zero pubblicità' },
         { icon: 'fa-solid fa-earth-americas', text: '100% Offline' }
       ]
     },
@@ -1400,7 +1400,7 @@ const baseCatalog = {
     },
     highlight: {
       en: '<strong>Why families love it:</strong> Turns dry map memorization into tactile spatial play without monthly fees.',
-      it: '<strong>Perché piace alle famiglie:</strong> Unisce ripasso geografico e logica spaziale senza canoni ricorrenti.'
+      it: '<strong>Perché piace alle famiglie:</strong> Unisce ripasso geografico e logica spaziale senza abbonamenti.'
     }
   },
 
@@ -1410,11 +1410,11 @@ const baseCatalog = {
     ages: '4-9',
     pricing: {
       en: 'One-time purchase, zero IAP',
-      it: 'Acquisto unico, zero IAP'
+      it: 'Acquisto unico, zero extra'
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'DNA Play',
@@ -1430,7 +1430,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Hands-On Genetics &amp; Biology Sandbox',
-      it: 'Miglior Laboratorio Creativo di Biologia e DNA'
+      it: 'Miglior laboratorio creativo di biologia e DNA'
     },
     specs: {
       en: [
@@ -1440,8 +1440,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 4-9 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico, Zero IAP' },
-        { icon: 'fa-solid fa-dna', text: '100% Offline, Biologia Giocata' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico, zero extra' },
+        { icon: 'fa-solid fa-dna', text: '100% offline, biologia interattiva' }
       ]
     },
     paragraphs: {
@@ -1468,7 +1468,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Gus on the Go',
@@ -1484,7 +1484,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Pay-Once Vocabulary Builder (30+ Languages)',
-      it: 'Miglior Vocabolario Multilingua Pay-Once'
+      it: 'Miglior vocabolario multilingua ad acquisto unico'
     },
     specs: {
       en: [
@@ -1494,8 +1494,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 3-7 anni' },
-        { icon: 'fa-solid fa-language', text: '30+ Lingue Disponibili' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico per Lingua' }
+        { icon: 'fa-solid fa-language', text: 'Oltre 30 lingue disponibili' },
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico per lingua' }
       ]
     },
     paragraphs: {
@@ -1503,7 +1503,7 @@ const baseCatalog = {
         'An independent family favorite, <a href="https://www.gusonthego.com/" target="_blank" rel="noopener noreferrer">Gus on the Go</a> publishes separate offline apps for 30+ languages (English, Italian, Spanish, French, Mandarin, Hebrew, Greek, and more) with clear native pronunciation of animals, numbers, food, and clothes.'
       ],
       it: [
-        'Molto apprezzata dalle famiglie bilingui, <a href="https://www.gusonthego.com/" target="_blank" rel="noopener noreferrer">Gus on the Go</a> offre oltre 30 app dedicate alle singole lingue (inglese, francese, spagnolo, cinese, ebraico e altre) con pronuncia nativa su animali, cibo e numeri, 100% offline e senza canoni mensili.'
+        'Molto apprezzata dalle famiglie bilingui, <a href="https://www.gusonthego.com/" target="_blank" rel="noopener noreferrer">Gus on the Go</a> offre oltre 30 app dedicate alle singole lingue (inglese, francese, spagnolo, cinese, ebraico e altre) con pronuncia nativa su animali, cibo e numeri, 100% offline e senza abbonamenti mensili.'
       ]
     },
     highlight: {
@@ -1522,7 +1522,7 @@ const baseCatalog = {
     },
     offline: {
       en: 'Offline lessons, zero ads',
-      it: 'Lezioni offline, zero ads'
+      it: 'Lezioni offline, zero pubblicità'
     },
     shortName: {
       en: 'Studycat (English / Spanish / French / German / Chinese)',
@@ -1538,7 +1538,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Structured Full-Immersion Course',
-      it: 'Miglior Corso Strutturato a Immersione Totale'
+      it: 'Miglior corso strutturato a immersione'
     },
     specs: {
       en: [
@@ -1548,8 +1548,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 3-8 anni' },
-        { icon: 'fa-solid fa-language', text: '5 Lingue Disponibili' },
-        { icon: 'fa-solid fa-ban', text: 'Zero Pubblicità' }
+        { icon: 'fa-solid fa-language', text: '5 lingue disponibili' },
+        { icon: 'fa-solid fa-ban', text: 'Zero pubblicità' }
       ]
     },
     paragraphs: {
@@ -1576,7 +1576,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Lost in Play',
@@ -1592,7 +1592,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Playable Hand-Animated Cartoon Adventure',
-      it: 'Miglior Alternativa come Cartone Animato Giocabile'
+      it: 'Migliore alternativa come cartone animato giocabile'
     },
     specs: {
       en: [
@@ -1602,8 +1602,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 6-10+ anni' },
-        { icon: 'fa-solid fa-tag', text: 'Prova Gratis + Sblocco Unico (~5,99 €)' },
-        { icon: 'fa-solid fa-wifi', text: '100% Offline, Zero Testo' }
+        { icon: 'fa-solid fa-tag', text: 'Prova gratis + sblocco unico (~5,99 €)' },
+        { icon: 'fa-solid fa-wifi', text: '100% offline, zero testo' }
       ]
     },
     paragraphs: {
@@ -1630,7 +1630,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Endless Alphabet &amp; Endless Reader',
@@ -1646,7 +1646,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Whimsical English Vocabulary Puzzles',
-      it: 'Migliori Puzzle Tattili di Vocabolario Inglese'
+      it: 'Migliori puzzle tattili di vocabolario inglese'
     },
     specs: {
       en: [
@@ -1656,8 +1656,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 2-6 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico' },
-        { icon: 'fa-solid fa-font', text: '100% Offline, Zero Timer' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico' },
+        { icon: 'fa-solid fa-font', text: '100% offline, zero timer' }
       ]
     },
     paragraphs: {
@@ -1670,7 +1670,7 @@ const baseCatalog = {
     },
     highlight: {
       en: '<strong>Why families love it:</strong> Tactile audio feedback makes phonics joyful without artificial dopamine loops.',
-      it: '<strong>Perché piace alle famiglie:</strong> Suoni e animazioni naturali rendono l\'inglese sereno e coinvolgente.'
+      it: '<strong>Perché piace alle famiglie:</strong> Animazioni buffe e ritmo senza fretta rendono l\'inglese leggero e divertente.'
     }
   },
 
@@ -1684,7 +1684,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads (iOS)',
-      it: '100% offline, zero ads (solo iOS)'
+      it: '100% offline, zero pubblicità (solo iOS)'
     },
     shortName: {
       en: 'Loopimal &amp; Bandimal (Yatatoy)',
@@ -1696,11 +1696,11 @@ const baseCatalog = {
     },
     tagline: {
       en: 'Gentle Scandinavian music &amp; rhythm play (iOS / iPadOS)',
-      it: 'Sequenziatori musicali ed estetica nordica (solo iOS / iPadOS)'
+      it: 'Giochi musicali a ritmo ed estetica nordica (solo iOS / iPadOS)'
     },
     pill: {
       en: 'Best Calm Musical Playroom (iOS / iPadOS Only)',
-      it: 'Miglior Gioco Musicale Indie (Solo iOS / iPadOS)'
+      it: 'Miglior gioco musicale indie (solo iOS / iPadOS)'
     },
     specs: {
       en: [
@@ -1710,8 +1710,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 3-7 anni' },
-        { icon: 'fa-solid fa-music', text: 'Musica e Ritmo Senza Testo' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico (~4,99 €), Solo iOS' }
+        { icon: 'fa-solid fa-music', text: 'Musica e ritmo senza testo' },
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (~4,99 €), solo iOS' }
       ]
     },
     paragraphs: {
@@ -1724,7 +1724,7 @@ const baseCatalog = {
     },
     highlight: {
       en: '<strong>Why families love it:</strong> Refined aesthetic calm with a single upfront purchase and zero subscription traps.',
-      it: '<strong>Perché piace alle famiglie:</strong> Sensibilità artistica curatissima e acquisto unico trasparente senza canoni.'
+      it: '<strong>Perché piace alle famiglie:</strong> Sensibilità artistica curatissima e acquisto unico trasparente senza abbonamenti.'
     }
   },
 
@@ -1738,7 +1738,7 @@ const baseCatalog = {
     },
     offline: {
       en: '100% offline, zero ads',
-      it: '100% offline, zero ads'
+      it: '100% offline, zero pubblicità'
     },
     shortName: {
       en: 'Labyrinth City: Pierre the Maze Detective',
@@ -1754,7 +1754,7 @@ const baseCatalog = {
     },
     pill: {
       en: 'Best Hand-Illustrated Maze World (Ages 5-10)',
-      it: 'Migliori Mondi Illustrati Interattivi (5-10 Anni)'
+      it: 'Migliori mondi illustrati interattivi (5-10 anni)'
     },
     specs: {
       en: [
@@ -1764,8 +1764,8 @@ const baseCatalog = {
       ],
       it: [
         { icon: 'fa-solid fa-child', text: 'Età 5-10 anni' },
-        { icon: 'fa-solid fa-tag', text: 'Acquisto Unico (~4,99 € iOS / Sblocco Android)' },
-        { icon: 'fa-solid fa-map', text: '100+ Segreti, Zero Shop Interni' }
+        { icon: 'fa-solid fa-tag', text: 'Acquisto unico (~4,99 € iOS / sblocco Android)' },
+        { icon: 'fa-solid fa-map', text: 'Oltre 100 segreti, zero negozi interni' }
       ]
     },
     paragraphs: {
@@ -1773,7 +1773,7 @@ const baseCatalog = {
         'Adapted from Hiro Kamigaki\'s celebrated picture books by French indie studio <a href="https://www.darjeelingprod.com/" target="_blank" rel="noopener noreferrer">Darjeeling</a>, <em>Labyrinth City</em> lets children wander through teeming hand-drawn cities, museums, and treetop villages where nearly every bystander and doorway triggers a charming surprise.'
       ],
       it: [
-        'Tratto dai celebri albi illustrati di Hiro Kamigaki e adattato dallo studio indie <a href="https://www.darjeelingprod.com/" target="_blank" rel="noopener noreferrer">Darjeeling</a>, <em>Labyrinth City</em> trasforma città, musei e villaggi tra gli alberi in tavole brulicanti di dettagli toccabili, senza shop interni (iOS acquisto unico; Android primo capitolo gratis + sblocco unico).'
+        'Tratto dai celebri albi illustrati di Hiro Kamigaki e adattato dallo studio indie <a href="https://www.darjeelingprod.com/" target="_blank" rel="noopener noreferrer">Darjeeling</a>, <em>Labyrinth City</em> trasforma città, musei e villaggi tra gli alberi in tavole ricchissime di dettagli tutti da toccare, senza negozi interni (su iOS ad acquisto unico; su Android primo capitolo gratis e poi sblocco unico).'
       ]
     },
     highlight: {

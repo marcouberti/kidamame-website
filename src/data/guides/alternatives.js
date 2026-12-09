@@ -52,42 +52,42 @@ module.exports = [
     },
     it: {
       slug: 'alternative-sane-youtube-kids',
-      badge: 'Cambio Abitudini',
+      badge: 'Cambio abitudini',
       readTime: '7 min di lettura',
       breadcrumb: 'Alternative a YouTube Kids',
-      shortTitle: 'Alternative Sane e Calme a YouTube Kids',
-      title: '7 Alternative Sane e Calme a YouTube Kids (Interattive e Senza Pubblicità)',
+      shortTitle: 'Alternative sane e calme a YouTube Kids',
+      title: '7 alternative sane e calme a YouTube Kids (interattive e senza pubblicità)',
       description: 'Vuoi sostituire i video in autoplay infinito con un uso dello schermo più sano e interattivo? Scopri 7 alternative serene a YouTube Kids.',
       keywords: 'alternative a youtube kids, app al posto di youtube per bambini, eliminare youtube bambini, app senza autoplay bambini',
-      h1Html: '7 Alternative Sane e Calme a <em>YouTube Kids</em>',
-      lead: 'Anche su YouTube Kids l\'autoplay infinito, i video frenetici di unboxing e gli stimoli continui rendono difficile spegnere il tablet. Ecco 7 alternative interattive e curate, senza pubblicità né algoritmi.',
+      h1Html: '7 alternative sane e calme a <em>YouTube Kids</em>',
+      lead: 'Anche su YouTube Kids l\'autoplay infinito, i video frenetici di spacchettamento giocattoli e gli stimoli continui rendono difficile spegnere il tablet. Ecco 7 alternative attive e curate, senza pubblicità né algoritmi.',
       heroAlt: 'Esplorazione interattiva attiva su Kidamame Discovery al posto dei video passivi.',
-      introTitle: 'Perché Togliere YouTube Kids Cambia l\'Umore in Casa',
+      introTitle: 'Perché togliere YouTube Kids cambia l\'umore in casa',
       introParagraphs: [
-        'I feed video automatici tolgono iniziativa ai bambini e alternano picchi artificiali di attenzione a proteste improvvise allo spegnimento. Passare a storie giocabili, esplorazione naturale e disegno attivo riduce subito nervosismo e passività.',
+        'I video a flusso continuo tolgono iniziativa ai bambini e alternano picchi di attenzione a proteste improvvise quando si spegne. Passare a storie giocabili, esplorazione naturale e disegno attivo riduce subito nervosismo e passività.',
         'Tutte le 7 scelte qui sotto hanno <strong>zero autoplay algoritmico e zero pubblicità</strong>.'
       ],
-      tableTitle: 'Confronto Rapido: Alternative a YouTube Kids',
+      tableTitle: 'Confronto rapido: alternative a YouTube Kids',
       tableCaption: 'Confronto delle 7 migliori alternative sane a YouTube Kids',
-      tableHeaders: ['Nome App', 'Cosa Sostituisce l\'Autoplay', 'Età', 'Autoplay e Ads', 'Prezzo'],
-      listTitle: 'Le 7 Migliori Alternative a YouTube Kids',
+      tableHeaders: ['Nome app', 'Cosa sostituisce l\'autoplay', 'Età', 'Autoplay e pubblicità', 'Prezzo'],
+      listTitle: 'Le 7 migliori alternative a YouTube Kids',
       kidamame: {
-        pill: '<i class="fa-solid fa-tv"></i> #1 Sostituta Interattiva: Curiosità Calma Senza Feed',
+        pill: '<i class="fa-solid fa-tv"></i> Prima scelta interattiva: curiosità calma senza video automatici',
         paragraphs: [
-          'Al posto di guardare passivamente video sugli animali, su <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> il bambino guida la scoperta in 6 biomi illustrati con oltre 120 elementi, versi reali e ~400 curiosità in italiano.'
+          'Invece di guardare passivamente video sugli animali, su <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> il bambino guida la scoperta in 6 biomi illustrati con oltre 120 elementi, versi reali e circa 400 curiosità in italiano.'
         ],
         bullets: [
-          '<strong>Tocco Attivo Invece di Sguardo Fisso:</strong> Il ritmo lo decide il bambino, non il montaggio.',
-          '<strong>100% Offline:</strong> Puoi letteralmente spegnere il Wi-Fi lasciando l\'app sempre pronta.'
+          '<strong>Tocco attivo invece dello sguardo fisso:</strong> il ritmo lo decide il bambino, non il montaggio del video.',
+          '<strong>100% offline:</strong> puoi tranquillamente spegnere il Wi-Fi lasciando l\'app sempre pronta.'
         ]
       },
       closingSection: {
-        title: 'Come Sostituire YouTube Kids Senza Battaglie Quotidiane',
+        title: 'Come sostituire YouTube Kids senza battaglie quotidiane',
         type: 'ol',
         items: [
-          '<strong>Sostituisci, Non Togliere nel Vuoto:</strong> Installa prima 2 o 3 alternative coinvolgenti come <strong><a href="/it/discovery/">Kidamame Discovery</a></strong>, RaiPlay Yoyo e ScratchJr così il tablet resta attraente.',
-          '<strong>Esplorate Insieme il Primo Giorno:</strong> Dedicate 10 minuti fianco a fianco a scoprire il primo bioma.',
-          '<strong>Sfrutta la Modalità Offline:</strong> Disattivando il Wi-Fi elimini i flussi video lasciando pronte le app offline.'
+          '<strong>Sostituisci, non limitarti a cancellare:</strong> installa prima 2 o 3 alternative coinvolgenti come <strong><a href="/it/discovery/">Kidamame Discovery</a></strong>, RaiPlay Yoyo e ScratchJr così il tablet resta invitante.',
+          '<strong>Esplorate insieme il primo giorno:</strong> dedicate dieci minuti fianco a fianco a scoprire il primo bioma.',
+          '<strong>Sfrutta la modalità offline:</strong> disattivando il Wi-Fi elimini i flussi video lasciando pronte le app offline.'
         ]
       }
     }
@@ -135,34 +135,34 @@ module.exports = [
     },
     it: {
       slug: 'alternative-a-lingokids',
-      badge: 'Confronto App',
+      badge: 'Confronto app',
       readTime: '6 min di lettura',
       breadcrumb: 'Alternative a Lingokids',
-      shortTitle: 'Alternative a Lingokids (Calme e Senza Abbonamento)',
-      title: '6 Migliori Alternative a Lingokids per Famiglie che Cercano Calma e Acquisto Unico',
+      shortTitle: 'Alternative a Lingokids (calme e senza abbonamento)',
+      title: '6 migliori alternative a Lingokids per famiglie che cercano calma e acquisto unico',
       description: 'Ti piace l\'approccio alle lingue di Lingokids ma cerchi meno stimoli o nessun abbonamento mensile? Scopri 6 valide alternative multilingua per bambini.',
       keywords: 'alternative a lingokids, app simili a lingokids senza abbonamento, app inglese bambini calme, app multilingua bambini',
-      h1Html: '6 Migliori <em>Alternative a Lingokids</em> Calme e Senza Canone',
-      lead: 'Lingokids è molto colorata e vivace, ma tante famiglie preferiscono ritmi più pacati, contenuti scientifici reali, più lingue oltre all\'inglese oppure un acquisto unico invece di un canone mensile continuo.',
+      h1Html: '6 migliori <em>alternative a Lingokids</em> calme e senza abbonamento',
+      lead: 'Lingokids è molto colorata e vivace, ma tante famiglie preferiscono ritmi più pacati, contenuti scientifici reali, più lingue oltre all\'inglese oppure un acquisto unico invece di un abbonamento mensile.',
       heroAlt: 'Esplorazione della natura in 6 lingue su Kidamame Discovery.',
-      introTitle: 'Cosa Cerchiamo Oltre Lingokids',
+      introTitle: 'Cosa cerchiamo oltre Lingokids',
       introParagraphs: [
-        'L\'esposizione giocosa a nuove parole funziona benissimo tra i 3 e gli 8 anni, soprattutto quando è legata al contesto anziché a mini-giochi frenetici.',
-        'Queste 6 alternative offrono alternative no-profit gratuite, corsi strutturati o app pay-once in più lingue senza pubblicità.'
+        'L\'incontro giocoso con parole nuove funziona benissimo tra i 3 e gli 8 anni, soprattutto quando è legato a un contesto vivo anziché a mini-giochi frenetici.',
+        'Queste 6 proposte offrono risorse gratuite no-profit oppure app ad acquisto unico in più lingue, sempre senza pubblicità.'
       ],
-      tableTitle: 'Confronto Rapido: Migliori Alternative a Lingokids',
+      tableTitle: 'Confronto rapido: migliori alternative a Lingokids',
       tableCaption: 'Confronto delle 6 migliori alternative a Lingokids senza abbonamento',
-      tableHeaders: ['Nome App', 'Punto di Forza', 'Età', 'Offline e Ads', 'Prezzo'],
-      listTitle: 'Le 6 Migliori Alternative a Lingokids',
+      tableHeaders: ['Nome app', 'Punto di forza', 'Età', 'Offline e pubblicità', 'Prezzo'],
+      listTitle: 'Le 6 migliori alternative a Lingokids',
       kidamame: {
-        pill: '<i class="fa-solid fa-language"></i> #1 Alternativa: 6 Lingue Incluse e Acquisto Unico',
+        pill: '<i class="fa-solid fa-language"></i> Prima alternativa: 6 lingue incluse e acquisto unico',
         tagline: 'Natura in 6 lingue (IT, EN, FR, DE, ES, PT) offline',
         paragraphs: [
-          'A differenza dell\'abbonamento mensile di Lingokids centrato sull\'inglese, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> offre 6 lingue complete con un unico acquisto una tantum e 100% offline su biomi e animali reali.'
+          'A differenza dell\'abbonamento mensile di Lingokids centrato sull\'inglese, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> mette a disposizione 6 lingue complete con un unico acquisto e 100% offline su biomi e animali reali.'
         ],
         bullets: [
-          '<strong>Ritmo Calmo Senza Timer:</strong> Suoni naturali al posto di effetti da sala giochi.',
-          '<strong>Doppia Lingua in Un Tocco:</strong> Perfetta per famiglie bilingui o prime letture.'
+          '<strong>Ritmo calmo senza timer:</strong> suoni naturali al posto degli effetti da sala giochi.',
+          '<strong>Cambio lingua in un tocco:</strong> comoda per famiglie bilingui o prime letture.'
         ]
       }
     }
@@ -209,33 +209,33 @@ module.exports = [
     },
     it: {
       slug: 'alternative-a-pok-pok',
-      badge: 'Confronto App',
+      badge: 'Confronto app',
       readTime: '6 min di lettura',
       breadcrumb: 'Alternative a Pok Pok',
-      shortTitle: 'Alternative a Pok Pok (Montessori e Acquisto Unico)',
-      title: '6 Migliori Alternative a Pok Pok: App Calme e Montessori Senza Abbonamento',
-      description: 'Apprezzi la filosofia Montessori di Pok Pok? Scopri le migliori alternative per varie fasce d\'età, incluse app con acquisto unico senza canone mensile.',
+      shortTitle: 'Alternative a Pok Pok (Montessori e acquisto unico)',
+      title: '6 migliori alternative a Pok Pok: app calme e Montessori senza abbonamento',
+      description: 'Apprezzi la filosofia Montessori di Pok Pok? Scopri le migliori alternative per varie fasce d\'età, incluse app con acquisto unico senza abbonamento mensile.',
       keywords: 'alternative a pok pok, app come pok pok senza abbonamento, app montessori calme bambini',
-      h1Html: '6 Migliori <em>Alternative a Pok Pok</em>: Calma e Montessori Senza Canoni',
-      lead: 'Pok Pok ha alzato l\'asticella del gioco digitale calmo e sensoriale. Se cerchi opzioni senza abbonamento ricorrente o tuo figlio è pronto a scoprire natura reale, musica nordica e albi illustrati indie, ecco 6 alternative splendide.',
+      h1Html: '6 migliori <em>alternative a Pok Pok</em>: calma e Montessori senza abbonamento',
+      lead: 'Pok Pok ha alzato l\'asticella del gioco digitale tranquillo e sensoriale. Se preferisci evitare l\'abbonamento mensile o tuo figlio è pronto per scoprire natura vera, musica e albi illustrati indie, ecco 6 alternative molto valide.',
       heroAlt: 'Esplorazione calma della natura in Kidamame Discovery senza abbonamenti.',
-      introTitle: 'Perché Ammiriamo Pok Pok (E Cosa Scegliere di Analogo)',
+      introTitle: 'Perché ammiriamo Pok Pok (e cosa cercare di simile)',
       introParagraphs: [
-        'Pok Pok dimostra che uno schermo può trasmettere la delicatezza di un gioco in legno. Queste 6 app condividono lo stesso rispetto per ritmi lenti, estetica curata e zero pubblicità.',
-        'Tutte e 6 offrono opzioni gratuite o con vero acquisto unico senza abbonamenti mensili.'
+        'Pok Pok dimostra che uno schermo può avere la delicatezza di un gioco in legno. Queste 6 app condividono la stessa attenzione per i ritmi lenti, la grafica curata e l\'assenza di pubblicità.',
+        'Tutte e 6 offrono accesso gratuito oppure acquisto unico senza abbonamenti mensili.'
       ],
-      tableTitle: 'Confronto Rapido: Migliori Alternative a Pok Pok',
+      tableTitle: 'Confronto rapido: migliori alternative a Pok Pok',
       tableCaption: 'Confronto delle 6 migliori alternative calme e Montessori a Pok Pok',
-      tableHeaders: ['Nome App', 'Stile Indie e Sensoriale', 'Età', 'Modalità Offline', 'Prezzo'],
-      listTitle: 'Le 6 Migliori Alternative a Pok Pok',
+      tableHeaders: ['Nome app', 'Stile indie e sensoriale', 'Età', 'Modalità offline', 'Prezzo'],
+      listTitle: 'Le 6 migliori alternative a Pok Pok',
       kidamame: {
-        pill: '<i class="fa-solid fa-puzzle-piece"></i> #1 Alternativa Montessori Pay-Once (4-10 Anni)',
+        pill: '<i class="fa-solid fa-puzzle-piece"></i> Prima alternativa Montessori ad acquisto unico (4-10 anni)',
         paragraphs: [
-          'Se ami la quiete di Pok Pok ma cerchi un\'esperienza <strong>senza abbonamento</strong> adatta dai 4 ai 10 anni, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> porta la stessa assenza di stress e timer dentro 6 biomi reali con ~400 curiosità in italiano.'
+          'Se ami la quiete di Pok Pok ma cerchi un\'app <strong>senza abbonamento</strong> adatta dai 4 ai 10 anni, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> porta la stessa assenza di stress e timer dentro 6 biomi reali con circa 400 curiosità in italiano.'
         ],
         bullets: [
-          '<strong>Acquisto Unico Trasparente:</strong> Provi gratis il primo bioma e sblocchi il resto una volta per tutte.',
-          '<strong>100% Offline e Zero Ads:</strong> Perfetta anche in viaggio.'
+          '<strong>Acquisto unico trasparente:</strong> provi gratis il primo bioma e sblocchi tutto il resto una volta per tutte.',
+          '<strong>100% offline e zero pubblicità:</strong> comodissima anche in viaggio.'
         ]
       }
     }
@@ -282,33 +282,33 @@ module.exports = [
     },
     it: {
       slug: 'alternative-a-sago-mini',
-      badge: 'Confronto App',
+      badge: 'Confronto app',
       readTime: '6 min di lettura',
       breadcrumb: 'Alternative a Sago Mini',
-      shortTitle: 'Alternative a Sago Mini World (Gioco Aperto e Senza Abbonamento)',
-      title: '6 Migliori Alternative a Sago Mini World per Piccoli Esploratori Curiosi',
+      shortTitle: 'Alternative a Sago Mini World (gioco aperto senza abbonamento)',
+      title: '6 migliori alternative a Sago Mini World per piccoli esploratori curiosi',
       description: 'La tua famiglia ama Sago Mini World? Scopri 6 app calme, adatte a scuola dell\'infanzia e primaria, con esplorazione aperta della natura e senza abbonamento.',
       keywords: 'alternative a sago mini, app simili a sago mini world senza abbonamento, giochi liberi bambini 4 anni',
-      h1Html: '6 Migliori <em>Alternative a Sago Mini World</em> (Gioco Aperto Senza Canoni)',
-      lead: 'Sago Mini World conquista i più piccoli con la gioia di toccare qualsiasi dettaglio senza regole rigide. Dai 4 anni in su, o se preferisci evitare gli abbonamenti mensili, esistono alternative indie artigianali meravigliose.',
+      h1Html: '6 migliori <em>alternative a Sago Mini World</em> (gioco libero senza abbonamento)',
+      lead: 'Sago Mini World conquista i più piccoli con la gioia di toccare qualsiasi dettaglio senza regole rigide. Dai 4 anni in su, o se preferisci evitare gli abbonamenti mensili, ci sono tante belle alternative artigianali.',
       heroAlt: 'Passaggio dal gioco prescolare alla natura reale con Kidamame Discovery.',
-      introTitle: 'Perché Cercare Alternative a Sago Mini',
+      introTitle: 'Perché cercare alternative a Sago Mini',
       introParagraphs: [
-        'La magia di Sago Mini è toccare ogni cespuglio o nuvola aspettandosi una piccola sorpresa visiva, senza timer né punteggi.',
-        'Queste 6 alternative mantengono intatta quella scoperta libera portandola in mondi illustrati ad acquerello, albi d\'autore e scienze reali.'
+        'La magia di Sago Mini sta nel poter toccare ogni cespuglio o nuvola aspettandosi una piccola sorpresa, senza timer né punteggi.',
+        'Queste 6 alternative mantengono intatta quella scoperta libera portandola in mondi dipinti ad acquerello, albi illustrati d\'autore e scienze reali.'
       ],
-      tableTitle: 'Confronto Rapido: Migliori Alternative a Sago Mini',
+      tableTitle: 'Confronto rapido: migliori alternative a Sago Mini',
       tableCaption: 'Confronto delle 6 migliori alternative aperte a Sago Mini World',
-      tableHeaders: ['Nome App', 'Scoperta al Tocco', 'Età', 'Modalità Offline', 'Prezzo'],
-      listTitle: 'Le 6 Migliori Alternative a Sago Mini World',
+      tableHeaders: ['Nome app', 'Scoperta al tocco', 'Età', 'Modalità offline', 'Prezzo'],
+      listTitle: 'Le 6 migliori alternative a Sago Mini World',
       kidamame: {
-        pill: '<i class="fa-solid fa-compass"></i> #1 Passo Successivo Dopo Sago Mini (4-10 Anni, Acquisto Unico)',
+        pill: '<i class="fa-solid fa-compass"></i> Passo successivo ideale dopo Sago Mini (4-10 anni, acquisto unico)',
         paragraphs: [
-          'Quando i bambini compiono 4 o 5 anni e sono pronti a passare dai personaggi fantastici al mondo reale, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> mantiene intatta la libertà di esplorare toccando tutto in 6 biomi reali con ~400 curiosità in italiano.'
+          'Quando i bambini compiono 4 o 5 anni e sono pronti a passare dai personaggi fantastici al mondo reale, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> mantiene la stessa libertà di esplorare toccando tutto in 6 biomi reali con circa 400 curiosità in italiano.'
         ],
         bullets: [
-          '<strong>Dalla Fantasia alla Natura Vera:</strong> Oltre 120 specie ed elementi interattivi.',
-          '<strong>Nessun Abbonamento Mensile:</strong> Prova gratuita e singolo sblocco una tantum 100% offline.'
+          '<strong>Dalla fantasia alla natura vera:</strong> oltre 120 specie ed elementi interattivi.',
+          '<strong>Nessun abbonamento mensile:</strong> prova gratuita e singolo sblocco una tantum 100% offline.'
         ]
       }
     }
@@ -355,33 +355,33 @@ module.exports = [
     },
     it: {
       slug: 'alternative-a-toca-boca',
-      badge: 'Confronto App',
+      badge: 'Confronto app',
       readTime: '6 min di lettura',
       breadcrumb: 'Alternative a Toca Boca',
-      shortTitle: 'Alternative Calme ed Educative a Toca Boca',
-      title: '6 Migliori Alternative Calme ed Educative a Toca Boca per Gioco Libero',
+      shortTitle: 'Alternative calme ed educative a Toca Boca',
+      title: '6 migliori alternative calme ed educative a Toca Boca per gioco libero',
       description: 'Ti piacciono i mondi aperti di Toca Boca ma preferisci zero negozi interni e più scienze naturali? Ecco 6 alternative calme ed educative per bambini.',
       keywords: 'alternative a toca boca, giochi come toca boca senza acquisti in app, app gioco libero bambini senza negozi',
-      h1Html: '6 Migliori Alternative <em>Calme ed Educative a Toca Boca</em>',
-      lead: 'I mondi aperti di Toca Boca piacciono tantissimo per la libertà di interagire con tutto, ma titoli moderni come <em>Toca Boca World</em> riempiono l\'interfaccia di micro-acquisti per mobili, vestiti e scenari. Ecco 6 alternative serene senza negozi interni.',
+      h1Html: '6 migliori alternative <em>calme ed educative a Toca Boca</em>',
+      lead: 'I mondi aperti di Toca Boca piacciono tantissimo per la libertà di interagire con tutto, ma titoli recenti come <em>Toca Boca World</em> riempiono lo schermo di piccoli acquisti per mobili, vestiti e scenari. Ecco 6 alternative serene senza negozi interni.',
       heroAlt: 'Mondi naturali interattivi senza negozi interni in Kidamame Discovery.',
-      introTitle: 'Libertà al Tocco Senza Negozi Interni',
+      introTitle: 'Libertà al tocco senza negozi interni',
       introParagraphs: [
-        'Ciò che conquista i bambini in un sandbox aperto è la risposta immediata a ogni gesto, senza cronometri né punteggi.',
-        'Queste 6 alternative mantengono mondi ricchissimi e interattivi eliminando negozi di pacchetti e pressioni commerciali sui più piccoli.'
+        'Quello che conquista i bambini in un mondo aperto è la risposta immediata a ogni gesto, senza cronometri né punteggi.',
+        'Queste 6 alternative mantengono scenari ricchissimi e interattivi togliendo negozi interni e tentazioni commerciali davanti ai più piccoli.'
       ],
-      tableTitle: 'Confronto Rapido: Alternative Calme a Toca Boca',
+      tableTitle: 'Confronto rapido: alternative calme a Toca Boca',
       tableCaption: 'Confronto delle 6 migliori alternative calme ed educative a Toca Boca',
-      tableHeaders: ['Nome App', 'Mondo Interattivo', 'Età', 'Negozi Interni e Offline', 'Prezzo'],
-      listTitle: 'Le 6 Migliori Alternative a Toca Boca',
+      tableHeaders: ['Nome app', 'Mondo interattivo', 'Età', 'Negozi interni e offline', 'Prezzo'],
+      listTitle: 'Le 6 migliori alternative a Toca Boca',
       kidamame: {
-        pill: '<i class="fa-solid fa-wand-magic-sparkles"></i> #1 Alternativa Educativa: Esplorazione Libera Senza Shop Interni',
+        pill: '<i class="fa-solid fa-wand-magic-sparkles"></i> Prima alternativa educativa: esplorazione libera senza negozi interni',
         paragraphs: [
-          'Proprio come nei mondi aperti più amati, su <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> ogni elemento reagisce al tocco: animali con versi reali, vulcani e ghiacciai in <strong>6 biomi reali</strong> con ~400 curiosità in italiano e un solo acquisto protetto da Controllo Genitori.'
+          'Proprio come nei mondi aperti più amati, su <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> ogni elemento reagisce al tocco: animali con versi veri, vulcani e ghiacciai in <strong>6 biomi reali</strong> con circa 400 curiosità in italiano e un solo acquisto protetto da Controllo Genitori.'
         ],
         bullets: [
-          '<strong>Zero Pacchetti di Mobili o Costumi:</strong> Tutto si sblocca una sola volta per sempre.',
-          '<strong>100% Offline e Calma:</strong> Ideale dai 4 ai 10 anni.'
+          '<strong>Zero pacchetti di mobili o vestiti:</strong> tutto si sblocca una sola volta per sempre.',
+          '<strong>100% offline e tranquilla:</strong> ideale dai 4 ai 10 anni.'
         ]
       }
     }
@@ -428,33 +428,33 @@ module.exports = [
     },
     it: {
       slug: 'alternative-a-khan-academy-kids',
-      badge: 'Confronto App',
+      badge: 'Confronto app',
       readTime: '6 min di lettura',
       breadcrumb: 'Alternative a Khan Academy Kids',
-      shortTitle: 'Alternative a Khan Academy Kids (Offline e in Italiano)',
-      title: '6 Migliori Alternative e Compagne di Khan Academy Kids (100% Offline e in Italiano)',
-      description: 'Khan Academy Kids è una risorsa gratuita splendida ma solo in inglese. Scopri 6 ottime app compagne, incluse scelte 100% offline e localizzate in italiano.',
+      shortTitle: 'Alternative a Khan Academy Kids (offline e in italiano)',
+      title: '6 migliori alternative da affiancare a Khan Academy Kids (100% offline e in italiano)',
+      description: 'Khan Academy Kids è una risorsa gratuita splendida ma solo in inglese. Scopri 6 ottime app da affiancarle, incluse scelte 100% offline e in italiano.',
       keywords: 'alternative a khan academy kids, app come khan academy kids in italiano, app educative offline gratis o pagamento unico',
-      h1Html: '6 Migliori Alternative e Compagne di <em>Khan Academy Kids</em> (Offline e in Italiano)',
-      lead: 'Khan Academy Kids è una meraviglia gratuita no-profit, ma è interamente in inglese e segue un percorso guidato di esercizi. Se cerchi app compagne localizzate in italiano, 100% offline in viaggio o più libere e naturalistiche, ecco le 6 migliori scelte.',
+      h1Html: '6 migliori alternative da affiancare a <em>Khan Academy Kids</em> (offline e in italiano)',
+      lead: 'Khan Academy Kids è una risorsa gratuita meravigliosa, ma è tutta in inglese e segue un percorso guidato a esercizi. Se cerchi app da affiancarle in italiano, 100% offline per i viaggi o più libere e dedicate alla natura, ecco 6 ottime scelte.',
       heroAlt: 'Scoperta libera della natura in italiano su Kidamame Discovery.',
-      introTitle: 'Come Affiancare Khan Academy Kids in Italiano e Offline',
+      introTitle: 'Come affiancare Khan Academy Kids in italiano e offline',
       introParagraphs: [
-        'Affiancare attività strutturate in inglese a giochi aperti in italiano e senza connessione crea un equilibrio ideale sul tablet di famiglia.',
-        'Tutte e 6 le compagne qui sotto sono prive di pubblicità e funzionano perfettamente offline.'
+        'Alternare esercizi guidati in inglese ad app più aperte in italiano e senza bisogno di connessione crea un bell\'equilibrio sul tablet di famiglia.',
+        'Tutte e 6 le app qui sotto sono senza pubblicità e funzionano tranquillamente offline.'
       ],
-      tableTitle: 'Confronto Rapido: Compagne di Khan Academy Kids',
-      tableCaption: 'Confronto delle 6 migliori alternative e compagne di Khan Academy Kids in italiano e offline',
-      tableHeaders: ['Nome App', 'Cosa Aggiunge in Più', 'Età', 'Offline e Lingua', 'Prezzo'],
-      listTitle: 'Le 6 Migliori Alternative e Compagne',
+      tableTitle: 'Confronto rapido: app da affiancare a Khan Academy Kids',
+      tableCaption: 'Confronto delle 6 migliori alternative da affiancare a Khan Academy Kids in italiano e offline',
+      tableHeaders: ['Nome app', 'Cosa aggiunge in più', 'Età', 'Offline e lingua', 'Prezzo'],
+      listTitle: 'Le 6 migliori alternative da affiancare',
       kidamame: {
-        pill: '<i class="fa-solid fa-graduation-cap"></i> #1 Scelta Complementare: In Italiano, 100% Offline e Senza Quiz',
+        pill: '<i class="fa-solid fa-graduation-cap"></i> Prima scelta complementare: in italiano, 100% offline e senza quiz',
         paragraphs: [
-          'Dove Khan Academy Kids propone lezioni guidate in inglese fino agli 8 anni, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> porta bambini dai 4 ai 10 anni in 6 biomi reali in italiano con ~400 curiosità scientifiche e 100% offline.'
+          'Dove Khan Academy Kids propone lezioni guidate in inglese fino agli 8 anni, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> porta bambini dai 4 ai 10 anni in 6 biomi reali in italiano con circa 400 curiosità scientifiche, al 100% offline.'
         ],
         bullets: [
-          '<strong>Zero Esercizi Imposti:</strong> Esplorazione aperta guidata solo dalla curiosità.',
-          '<strong>6 Lingue Incluse:</strong> Utile sia per l\'italiano sia come ponte naturale verso inglese e altre lingue.'
+          '<strong>Zero esercizi imposti:</strong> esplorazione libera guidata solo dalla curiosità.',
+          '<strong>6 lingue incluse:</strong> utile sia per l\'italiano sia come ponte naturale verso l\'inglese e altre lingue.'
         ]
       }
     }

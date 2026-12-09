@@ -43,33 +43,33 @@ module.exports = [
     },
     it: {
       slug: 'migliori-app-natura-animali-bambini',
-      badge: 'Natura e Animali',
+      badge: 'Natura e animali',
       readTime: '7 min di lettura',
-      breadcrumb: 'Natura e Animali',
-      shortTitle: 'Migliori App su Natura e Animali per Bambini',
-      title: '7 Migliori App su Natura e Animali per Bambini (Calme, Educative e Senza Pubblicità)',
+      breadcrumb: 'Natura e animali',
+      shortTitle: 'Migliori app su natura e animali per bambini',
+      title: '7 migliori app su natura e animali per bambini (calme, educative e senza pubblicità)',
       description: 'Scopri le migliori app calme e senza pubblicità su animali, piante, ecosistemi e biomi che accendono la curiosità dei bambini verso il mondo reale.',
       keywords: 'app natura bambini, app animali bambini, app ecosistemi scienze naturali scuola primaria, app ecologia bambini',
-      h1Html: '7 Migliori App su <em>Natura e Animali</em> per Bambini (Calme e Senza Pubblicità)',
-      lead: 'I bambini sono piccoli naturalisti nati. Le migliori app non sostituiscono le scarpe infangate nel bosco, ma nutrono lo stupore per animali reali, piante, uccelli ed ecosistemi sia all\'aperto sia nei giorni di pioggia.',
+      h1Html: '7 migliori app su <em>natura e animali</em> per bambini (calme e senza pubblicità)',
+      lead: 'I bambini sono piccoli naturalisti nati. Le app fatte bene non sostituiscono le scarpe infangate nel bosco, ma alimentano la meraviglia per gli animali veri, le piante e gli ecosistemi sia all\'aperto sia nei giorni di pioggia.',
       heroAlt: 'Bambini alla scoperta degli animali della Savana Africana su Kidamame Discovery.',
-      introTitle: 'Esplorazione in Casa e Guide dal Vivo: Perché Servono Entrambe',
+      introTitle: 'Esplorare in casa e osservare dal vivo: due lati della stessa curiosità',
       introParagraphs: [
-        'Strumenti all\'aperto come <em>Seek</em> e <em>Merlin</em> trasformano una passeggiata al parco in ricerca sul campo, mentre app come <em>Kidamame Discovery</em>, <em>Little Mouse\'s Encyclopedia</em> e <em>Botanicula</em> portano deserti, boschi e foreste pluviali in salotto.',
-        'Tutte le 7 app selezionate sono prive di pubblicità e trattano il mondo naturale con rigore e poesia.'
+        'Guide da campo come <em>Seek</em> e <em>Merlin</em> trasformano una passeggiata al parco in una piccola spedizione scientifica, mentre app come <em>Kidamame Discovery</em>, <em>Little Mouse\'s Encyclopedia</em> e <em>Botanicula</em> portano deserti, boschi e foreste pluviali sul divano di casa.',
+        'Tutte le 7 app selezionate sono prive di pubblicità e raccontano la natura con cura e rispetto.'
       ],
-      tableTitle: 'Confronto Rapido: Migliori App su Natura e Animali',
+      tableTitle: 'Confronto rapido: migliori app su natura e animali',
       tableCaption: 'Confronto delle 7 migliori app calme su natura e animali per bambini',
-      tableHeaders: ['Nome App', 'Focus Naturalistico', 'Età', 'Uso Offline', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App su Natura e Animali',
+      tableHeaders: ['Nome app', 'Tema naturalistico', 'Età', 'Uso offline', 'Prezzo'],
+      listTitle: 'Le 7 migliori app su natura e animali',
       kidamame: {
-        pill: '<i class="fa-solid fa-leaf"></i> #1 Scelta Natura: 6 Biomi del Mondo e Suoni Reali',
+        pill: '<i class="fa-solid fa-leaf"></i> Prima scelta natura: 6 biomi del mondo e suoni veri',
         paragraphs: [
-          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> porta bambini e ragazzi in 6 ecosistemi vivi (Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora e Amazzonia) con 120+ elementi toccabili e ~400 curiosità in italiano.'
+          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> accompagna bambini e ragazzi in 6 ecosistemi vivi (Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora e Amazzonia) tra oltre 120 elementi interattivi e circa 400 curiosità in italiano.'
         ],
         bullets: [
-          '<strong>Versi Autentici degli Animali:</strong> Lupi, elefanti, cascate e vulcani senza colonne sonore artificiali.',
-          '<strong>100% Offline e Acquisto Unico:</strong> Nessun abbonamento né pubblicità.'
+          '<strong>Versi veri degli animali:</strong> lupi, elefanti, cascate e vulcani senza musichette invadenti.',
+          '<strong>100% offline e acquisto unico:</strong> niente abbonamenti né pubblicità.'
         ]
       }
     }
@@ -119,30 +119,30 @@ module.exports = [
       badge: 'Metodo Montessori',
       readTime: '7 min di lettura',
       breadcrumb: 'App Montessori',
-      shortTitle: 'Migliori App Montessori per Bambini (4-10 Anni)',
-      title: '7 Migliori App Montessori per Bambini: Esplorazione Libera, Natura e Calma',
+      shortTitle: 'Migliori app Montessori per bambini (4-10 anni)',
+      title: '7 migliori app Montessori per bambini: esplorazione libera, natura e calma',
       description: 'Cosa rende davvero Montessori un\'app per bambini? Ecco le 7 migliori app educative ispirate al metodo Montessori senza timer, punti o pubblicità.',
       keywords: 'app montessori bambini, giochi montessori tablet, app educative metodo montessori italiano, app bambini senza premi',
-      h1Html: '7 Migliori <em>App Montessori</em> per Bambini: Esplorazione Libera e Natura',
-      lead: 'Il metodo Montessori mette al centro il mondo reale, l\'autonomia di scelta del bambino e la concentrazione serena senza premi artificiali o timer. Pochissime app rispettano davvero questi principi: ecco le 7 scelte più autentiche.',
+      h1Html: '7 migliori <em>app Montessori</em> per bambini: esplorazione libera e natura',
+      lead: 'Il metodo Montessori mette al centro la realtà concreta, la libertà di scelta e la concentrazione tranquilla senza premi né timer. Pochissime app rispettano davvero questi principi: ecco le 7 scelte più fedeli.',
       heroAlt: 'Esplorazione calma della natura ispirata al metodo Montessori in Kidamame Discovery.',
-      introTitle: 'I 4 Principi di un\'App Davvero Montessori',
+      introTitle: 'I 4 principi di un\'app davvero Montessori',
       introParagraphs: [
-        'Un\'esperienza digitale vicina a Maria Montessori rispetta quattro criteri: <strong>1. Radicata nella Realtà</strong> (natura, fisica, linguaggio vero), <strong>2. Scelta Libera</strong>, <strong>3. Controllo dell\'Errore Gentile</strong> e <strong>4. Grafica Pulita Senza Pubblicità</strong>.',
-        'Dalle tavole tattili di Pok Pok all\'Alfabeto Mobile, dalle routine serali calme alla natura sul campo, ecco le migliori app coerenti.'
+        'Un\'app vicina all\'approccio di Maria Montessori si riconosce da quattro cose: <strong>1. È radicata nella realtà</strong> (natura, fisica, linguaggio vero), <strong>2. Lascia libera scelta</strong>, <strong>3. Permette di correggersi senza frustrazione</strong> e <strong>4. Ha un\'estetica pulita senza pubblicità</strong>.',
+        'Dalle tavole tattili di Pok Pok all\'Alfabeto Mobile, dalle routine serali calme all\'osservazione sul campo, ecco le app più coerenti.'
       ],
-      tableTitle: 'Confronto Rapido: Migliori App Ispirate a Montessori',
+      tableTitle: 'Confronto rapido: migliori app ispirate a Montessori',
       tableCaption: 'Confronto delle 7 migliori app Montessori per bambini',
-      tableHeaders: ['Nome App', 'Principio Montessori', 'Età', 'Ads e Premi', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Montessori per Bambini',
+      tableHeaders: ['Nome app', 'Principio Montessori', 'Età', 'Pubblicità e premi', 'Prezzo'],
+      listTitle: 'Le 7 migliori app Montessori per bambini',
       kidamame: {
-        pill: '<i class="fa-solid fa-seedling"></i> #1 Educazione Cosmica Montessori (4-10 Anni)',
+        pill: '<i class="fa-solid fa-seedling"></i> Prima scelta educazione cosmica Montessori (4-10 anni)',
         paragraphs: [
-          'In linea con l\'educazione cosmica montessoriana, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> presenta 6 biomi terrestri fedeli alla realtà con versi autentici e ~400 curiosità scientifiche in italiano senza punti, medaglie né cronometri.'
+          'Ispirata all\'educazione cosmica montessoriana, <strong><a href="/it/discovery/">Kidamame Discovery</a></strong> racconta 6 biomi terrestri realistici con versi autentici e circa 400 curiosità scientifiche in italiano senza punti, medaglie né cronometri.'
         ],
         bullets: [
-          '<strong>Zero Ricompense Artificiali:</strong> Nessuna moneta virtuale: la scoperta stessa nutre l\'attenzione.',
-          '<strong>Interfaccia Pulita e Calma:</strong> Il bambino sceglie liberamente cosa osservare.'
+          '<strong>Zero ricompense artificiali:</strong> niente monetine o stelline, è la curiosità stessa a guidare.',
+          '<strong>Interfaccia pulita e calma:</strong> ogni bambino sceglie liberamente cosa osservare.'
         ]
       }
     }
@@ -189,33 +189,33 @@ module.exports = [
     },
     it: {
       slug: 'app-calme-bassa-stimolazione-bambini',
-      badge: 'Bassa Stimolazione',
+      badge: 'Bassa stimolazione',
       readTime: '6 min di lettura',
-      breadcrumb: 'App Calme e Bassa Stimolazione',
-      shortTitle: 'App Calme e a Bassa Stimolazione per Bambini',
-      title: '7 Migliori App Calme e a Bassa Stimolazione per Bambini (Senza Sovraccarico)',
-      description: 'Cerchi un tempo davanti allo schermo che non agiti tuo figlio? Scopri 7 app tranquille e a bassa stimolazione senza luci lampeggianti, timer o pubblicità.',
+      breadcrumb: 'App calme e a bassa stimolazione',
+      shortTitle: 'App calme e a bassa stimolazione per bambini',
+      title: '7 migliori app calme e a bassa stimolazione per bambini (senza sovraccarico)',
+      description: 'Cerchi app che non agitino tuo figlio? Scopri 7 app tranquille e a bassa stimolazione senza luci lampeggianti, timer o pubblicità.',
       keywords: 'app calme bambini, giochi bassa stimolazione bambini, app senza sovraccarico sensoriale, app tranquille ipad bambini',
-      h1Html: '7 Migliori App <em>Calme e a Bassa Stimolazione</em> per Bambini',
-      lead: 'Non tutto il tempo su tablet rende i bambini agitati o nervosi. Scegliere app serene e a bassa stimolazione, prive di lampi, musica martellante e conti alla rovescia, cambia completamente la serenità in casa.',
+      h1Html: '7 migliori app <em>calme e a bassa stimolazione</em> per bambini',
+      lead: 'Non tutti i giochi sul tablet lasciano i bambini agitati o nervosi. Scegliere app serene e a bassa stimolazione, senza lampi, musiche martellanti né conti alla rovescia, cambia davvero l\'aria in casa.',
       heroAlt: 'Paesaggio alpino calmo su Kidamame Discovery senza lampi né distrazioni.',
-      introTitle: 'Perché Alcune App Agitano i Bambini (E Come Evitarle)',
+      introTitle: 'Perché alcune app agitano i bambini (e come evitarle)',
       introParagraphs: [
-        'Cambi di scena continui, esplosioni di coriandoli e timer ticchettanti creano un carico sensoriale alto che rende difficilissimo spegnere lo schermo.',
-        'Le 7 app selezionate qui sotto adottano colori riposanti, ritmi lenti e suoni acustici o silenziosi per lasciare il bambino sereno anche a tablet spento.'
+        'Cambi di scena continui, piogge di coriandoli e conti alla rovescia caricano troppo l\'attenzione e rendono faticoso il momento di spegnere.',
+        'Le 7 app qui sotto usano colori riposanti, ritmi pacati e suoni naturali per lasciare i bambini sereni anche dopo aver chiuso il tablet.'
       ],
-      tableTitle: 'Confronto Rapido: App a Bassa Stimolazione',
+      tableTitle: 'Confronto rapido: app a bassa stimolazione',
       tableCaption: 'Confronto delle 7 migliori app calme e a bassa stimolazione per bambini',
-      tableHeaders: ['Nome App', 'Come Aiuta la Calma', 'Età', 'Ritmo Lento?', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Calme e a Bassa Stimolazione',
+      tableHeaders: ['Nome app', 'Come aiuta la calma', 'Età', 'Ritmo lento?', 'Prezzo'],
+      listTitle: 'Le 7 migliori app calme e a bassa stimolazione',
       kidamame: {
-        pill: '<i class="fa-solid fa-spa"></i> #1 Scelta Calma: Zero Dopamina Artificiale, 100% Natura',
+        pill: '<i class="fa-solid fa-spa"></i> Prima scelta per la calma: ritmo lento e suoni veri della natura',
         paragraphs: [
-          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> è nata proprio come alternativa calma ai giochi iper-eccitanti: niente musichette elettroniche ripetitive né cronometri, solo vento, acqua, versi reali e ~400 curiosità in italiano.'
+          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> nasce proprio come risposta ai giochi frenetici: niente musichette elettroniche in loop né cronometri, solo vento, acqua, versi degli animali e circa 400 curiosità in italiano.'
         ],
         bullets: [
-          '<strong>Zero Punteggi né Vite da Perdere:</strong> Spegnere il tablet è sempre facile e senza proteste.',
-          '<strong>100% Offline:</strong> Ideale anche la sera o in viaggio.'
+          '<strong>Zero punteggi né vite da perdere:</strong> posare il tablet è facile e senza discussioni.',
+          '<strong>100% offline:</strong> perfetta anche la sera o in viaggio.'
         ]
       }
     }
@@ -272,43 +272,43 @@ module.exports = [
     },
     it: {
       slug: 'app-bambini-privacy-senza-tracciamento-login',
-      badge: 'Privacy e Sicurezza',
+      badge: 'Privacy e sicurezza',
       readTime: '6 min di lettura',
-      breadcrumb: 'App Privacy-First',
-      shortTitle: 'App per Bambini Privacy-First (Zero Tracciamento e Login)',
-      title: 'Migliori App Privacy-First per Bambini: Zero Pubblicità, Zero Tracciamento e Zero Login',
-      description: 'Stanco di app per bambini che chiedono email, tracciano dati e impongono abbonamenti? Scopri le migliori app che rispettano davvero la privacy dei minori.',
+      breadcrumb: 'App sicure per la privacy',
+      shortTitle: 'App rispettose della privacy (zero tracciamento e login)',
+      title: 'Migliori app rispettose della privacy per bambini: zero pubblicità, tracciamento e login',
+      description: 'Stanco di app per bambini che chiedono email, tracciano dati e impongono abbonamenti? Scopri le migliori app che rispettano davvero la privacy dei più piccoli.',
       keywords: 'app bambini privacy, app senza tracciamento bambini, giochi bambini senza login registrazione, app sicure minori',
-      h1Html: 'Migliori App <em>Privacy-First</em> per Bambini: Zero Login e Zero Tracciamento',
-      lead: 'Troppe app apparentemente gratuite per bambini chiedono subito un indirizzo email o integrano SDK pubblicitari di tracciamento. Tutte le 7 app selezionate qui funzionano senza account né login obbligatori.',
+      h1Html: 'Migliori app <em>rispettose della privacy</em>: zero login e zero tracciamento',
+      lead: 'Troppe app gratuite per bambini chiedono subito un\'email o integrano sistemi di tracciamento pubblicitario. Tutte le 7 app selezionate qui funzionano senza account né registrazioni.',
       heroAlt: 'Uso sicuro e protetto offline su Kidamame Discovery senza pubblicità.',
-      introTitle: 'Perché "Zero Login + 100% Offline" È la Migliore Garanzia',
+      introTitle: 'Perché "Zero login + 100% offline" è la garanzia migliore',
       introParagraphs: [
-        'Quando un\'app educativa non richiede registrazione e funziona completamente offline sul dispositivo, nessun dato personale dei tuoi figli viene raccolto o profilato.',
-        'Tutte e 7 le proposte uniscono assenza di pubblicità, nessun account obbligatorio e prezzo gratuito o acquisto unico trasparente.'
+        'Quando un\'app educativa non chiede registrazione e funziona interamente offline sul dispositivo, nessun dato personale dei tuoi figli viene raccolto né usato per la profilazione.',
+        'Tutte e 7 le app qui sotto uniscono zero pubblicità, nessun account richiesto e prezzi chiari: gratuite oppure ad acquisto unico.'
       ],
-      tableTitle: 'Confronto Rapido: App Privacy-First Senza Account',
-      tableCaption: 'Confronto delle 7 migliori app privacy-first per bambini senza login né tracciamento',
-      tableHeaders: ['Nome App', 'Garanzia Privacy', 'Età', 'Account Richiesto?', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Privacy-First (Zero Login)',
+      tableTitle: 'Confronto rapido: app sicure senza account',
+      tableCaption: 'Confronto delle 7 migliori app rispettose della privacy per bambini senza login né tracciamento',
+      tableHeaders: ['Nome app', 'Garanzia privacy', 'Età', 'Serve un account?', 'Prezzo'],
+      listTitle: 'Le 7 migliori app rispettose della privacy (zero login)',
       kidamame: {
-        pill: '<i class="fa-solid fa-shield-halved"></i> #1 Scelta Privacy: Zero Account e Controllo Genitori',
-        offline: 'Zero login, zero tracking, 100% offline',
+        pill: '<i class="fa-solid fa-shield-halved"></i> Prima scelta per la privacy: zero account e Controllo Genitori',
+        offline: 'Zero login, zero tracciamento, 100% offline',
         paragraphs: [
           '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> non chiede email, non crea profili di gioco e funziona al 100% offline in modalità aereo, con sblocco unico protetto da Controllo Genitori.'
         ],
         bullets: [
-          '<strong>Zero Raccolta Dati:</strong> Tutto gira sul dispositivo del bambino senza tracciamento.',
-          '<strong>Prezzo Trasparente:</strong> Prova gratis e sblocco una tantum senza abbonamenti.'
+          '<strong>Zero raccolta dati:</strong> tutto resta sul dispositivo del bambino, senza tracciamento.',
+          '<strong>Prezzo trasparente:</strong> prova gratuita e sblocco una tantum senza abbonamenti.'
         ]
       },
       closingSection: {
-        title: 'Come Controllare la Privacy di un\'App in 10 Secondi',
+        title: 'Come controllare la privacy di un\'app in 10 secondi',
         type: 'ol',
         items: [
-          '<strong>Leggi l\'Etichetta Privacy su App Store e Google Play:</strong> Controlla la voce "Dati non raccolti" e verifica l\'assenza di tracciamento pubblicitario.',
-          '<strong>Controlla gli Acquisti In-App:</strong> Diffida di gemme, valute virtuali o rinnovi settimanali.',
-          '<strong>Prova Senza Connessione:</strong> Le vere app privacy-first funzionano serenamente anche offline.'
+          '<strong>Leggi la scheda privacy su App Store e Google Play:</strong> cerca la dicitura "Dati non raccolti" e controlla che non ci sia tracciamento pubblicitario.',
+          '<strong>Controlla la lista degli acquisti in-app:</strong> diffida di gemme, monete virtuali o rinnovi settimanali.',
+          '<strong>Provala senza connessione:</strong> le app davvero attente alla privacy funzionano tranquillamente anche offline.'
         ]
       }
     }
@@ -363,41 +363,41 @@ module.exports = [
     },
     it: {
       slug: 'app-bambini-senza-abbonamento-acquisto-unico',
-      badge: 'Prezzo Trasparente',
+      badge: 'Prezzo trasparente',
       readTime: '6 min di lettura',
-      breadcrumb: 'App Senza Abbonamento',
-      shortTitle: 'App per Bambini Senza Abbonamento (Acquisto Unico)',
-      title: '7 Migliori App per Bambini Senza Abbonamento (Si Pagano Una Sola Volta)',
-      description: 'Stanco dei canoni mensili per le app dei bambini? Scopri le 7 migliori app educative con acquisto unico una tantum, zero costi ricorrenti e zero pubblicità.',
+      breadcrumb: 'App senza abbonamento',
+      shortTitle: 'App per bambini senza abbonamento (acquisto unico)',
+      title: '7 migliori app per bambini senza abbonamento (si pagano una sola volta)',
+      description: 'Stanco di pagare ogni mese per le app dei bambini? Scopri le 7 migliori app educative con acquisto unico, zero costi ricorrenti e zero pubblicità.',
       keywords: 'app bambini senza abbonamento, giochi educativi acquisto unico, app pay once bambini ipad android',
-      h1Html: '7 Migliori App per Bambini <em>Senza Abbonamento</em> (Acquisto Unico)',
-      lead: 'La stanchezza da abbonamenti mensili riguarda quasi tutte le famiglie: perché pagare ogni mese per anni quando esistono capolavori indie da comprare una sola volta? Ecco 7 app eccellenti senza canoni ricorrenti.',
+      h1Html: '7 migliori app per bambini <em>senza abbonamento</em> (acquisto unico)',
+      lead: 'Siamo tutti un po\' stanchi degli abbonamenti mensili: perché pagare ogni mese per anni quando esistono piccoli gioielli indie da comprare una sola volta? Ecco 7 app eccellenti senza costi fissi.',
       heroAlt: 'Esplorazione calma su Kidamame Discovery senza abbonamenti mensili.',
-      introTitle: 'Perché l\'Acquisto Unico Conviene Alle Famiglie',
+      introTitle: 'Perché l\'acquisto unico conviene alle famiglie',
       introParagraphs: [
-        'Pagare una sola volta significa poter tenere il tablet spento per settimane e ritrovare l\'app pronta in vacanza, risparmiare rispetto a un abbonamento annuale e poterla passare anche ai fratelli più piccoli.',
-        'Tutte le app indie qui sotto offrono un modello trasparente ad acquisto unico senza abbonamenti né su iOS né su Android.'
+        'Pagare una sola volta significa poter tenere il tablet spento per settimane e ritrovare l\'app sempre pronta in vacanza, risparmiare rispetto a un abbonamento annuale e passarla anche ai fratelli più piccoli.',
+        'Tutte le app indie qui sotto offrono un acquisto unico trasparente, senza abbonamenti né su iOS né su Android.'
       ],
-      tableTitle: 'Confronto Rapido: App Senza Abbonamento',
+      tableTitle: 'Confronto rapido: app senza abbonamento',
       tableCaption: 'Confronto delle 7 migliori app educative per bambini senza abbonamento',
-      tableHeaders: ['Nome App', 'Area Educativa', 'Età', 'Offline e Ads', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App per Bambini Senza Abbonamento',
+      tableHeaders: ['Nome app', 'Area educativa', 'Età', 'Offline e pubblicità', 'Prezzo'],
+      listTitle: 'Le 7 migliori app per bambini senza abbonamento',
       kidamame: {
-        pill: '<i class="fa-solid fa-tag"></i> #1 Scelta Pay-Once: Primo Bioma Gratis, Poi Sblocco Unico',
+        pill: '<i class="fa-solid fa-tag"></i> Prima scelta ad acquisto unico: primo bioma gratis, poi sblocco unico',
         paragraphs: [
-          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> permette di provare gratis il bioma delle Alpi e di sbloccare tutti e 6 i biomi, 120+ elementi interattivi e ~400 curiosità in italiano con un solo acquisto una tantum.'
+          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> ti fa provare gratis il bioma delle Alpi e poi sblocca tutti e 6 i biomi, oltre 120 elementi interattivi e circa 400 curiosità in italiano con un solo acquisto.'
         ],
         bullets: [
-          '<strong>Nessun Rinnovo Automatico:</strong> Resta tua per sempre su iOS e Android.',
-          '<strong>Zero Pubblicità:</strong> Sblocco unico protetto dal Controllo Genitori.'
+          '<strong>Nessun rinnovo automatico:</strong> resta tua per sempre su iOS e Android.',
+          '<strong>Zero pubblicità:</strong> sblocco unico protetto dal Controllo Genitori.'
         ]
       },
       closingSection: {
-        title: 'Come Riconoscere i Veri Acquisti Unici Sugli Store',
+        title: 'Come riconoscere i veri acquisti unici sugli store',
         type: 'ul',
         items: [
-          '<strong>Controlla la Voce "Acquisti In-App":</strong> Evita piani mensili o annuali mascherati dietro prove gratuite di 3 giorni.',
-          '<strong>Premia gli Studi Indie:</strong> Sviluppatori come <em>Circus Atos</em>, <em>Minibombo</em>, <em>L\'Escapadou</em> e <em>Vito Technology</em> vendono ancora opere finite e trasparenti.'
+          '<strong>Controlla la voce "Acquisti in-app":</strong> evita piani mensili o annuali nascosti dietro prove gratuite di 3 giorni.',
+          '<strong>Premia gli studi indie:</strong> realtà come <em>Circus Atos</em>, <em>Minibombo</em>, <em>L\'Escapadou</em> e <em>Vito Technology</em> propongono ancora opere complete con prezzi chiari.'
         ]
       }
     }
@@ -453,42 +453,42 @@ module.exports = [
     },
     it: {
       slug: 'migliori-app-educative-bambini-senza-pubblicita',
-      badge: 'Senza Pubblicità',
+      badge: 'Senza pubblicità',
       readTime: '6 min di lettura',
-      breadcrumb: 'App Senza Pubblicità',
-      shortTitle: 'Migliori App Educative per Bambini Senza Pubblicità',
-      title: '7 Migliori App Educative per Bambini Senza Pubblicità (Sicure e Senza Interruzioni)',
+      breadcrumb: 'App senza pubblicità',
+      shortTitle: 'Migliori app educative per bambini senza pubblicità',
+      title: '7 migliori app educative per bambini senza pubblicità (sicure e senza interruzioni)',
       description: 'Vuoi proteggere i bambini da banner, video pubblicitari e acquisti involontari? Scopri 7 app educative davvero senza pubblicità per iOS e Android.',
       keywords: 'app bambini senza pubblicità, giochi educativi zero ads, app sicure senza banner bambini',
-      h1Html: '7 Migliori App Educative per Bambini <em>Senza Pubblicità</em>',
-      lead: 'Nulla spezza la concentrazione più di un video pubblicitario a tutto schermo che parte proprio sotto il dito di un bambino. Ecco 7 app educative realmente prive di qualsiasi pubblicità su iOS e Android.',
+      h1Html: '7 migliori app educative per bambini <em>senza pubblicità</em>',
+      lead: 'Nulla spezza la concentrazione più di un video pubblicitario a tutto schermo che parte proprio sotto il dito di un bambino. Ecco 7 app educative davvero prive di pubblicità su iOS e Android.',
       heroAlt: 'Apprendimento sereno e senza interruzioni pubblicitarie su Kidamame Discovery.',
-      introTitle: 'Perché i Giochi "Gratis con Pubblicità" Non Convengono',
+      introTitle: 'Perché i giochi "gratis con pubblicità" non convengono',
       introParagraphs: [
-        'Le app piene di banner mostrano spot rumorosi di giochi per adulti pensati per far sbagliare tocco e portare i piccoli fuori dall\'app sullo store.',
-        'Tutte le 7 app selezionate qui sotto mantengono <strong>zero banner, zero video pubblicitari e zero popup aggressivi</strong>, gratis no-profit oppure con acquisto unico pulito.'
+        'Le app piene di banner mostrano spot rumorosi pensati per far sbagliare tocco e portare i piccoli fuori dall\'app, direttamente sullo store.',
+        'Tutte le 7 app selezionate qui sotto garantiscono <strong>zero banner, zero video pubblicitari e zero popup fastidiosi</strong>, sia nelle versioni gratuite no-profit sia in quelle ad acquisto unico.'
       ],
-      tableTitle: 'Confronto Rapido: App Davvero Senza Pubblicità',
+      tableTitle: 'Confronto rapido: app davvero senza pubblicità',
       tableCaption: 'Confronto delle 7 migliori app educative senza pubblicità per bambini',
-      tableHeaders: ['Nome App', 'Area Educativa', 'Età', 'Pubblicità', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Educative Senza Pubblicità',
+      tableHeaders: ['Nome app', 'Area educativa', 'Età', 'Pubblicità', 'Prezzo'],
+      listTitle: 'Le 7 migliori app educative senza pubblicità',
       kidamame: {
-        pill: '<i class="fa-solid fa-ban"></i> #1 Scelta Sicura: Zero Pubblicità Anche Nella Versione Gratis',
+        pill: '<i class="fa-solid fa-ban"></i> Prima scelta sicura: zero pubblicità anche nella prova gratis',
         paragraphs: [
-          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> non mostra alcuna pubblicità né nella prova gratuita delle Alpi né dopo lo sblocco unico protetto dal Controllo Genitori.'
+          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> non mostra mai pubblicità: né nella prova gratuita delle Alpi né dopo lo sblocco unico protetto dal Controllo Genitori.'
         ],
         bullets: [
-          '<strong>Zero Link Esterni ai Bambini:</strong> Nessun banner o finestra promozionale invasiva.',
-          '<strong>100% Offline:</strong> Funziona senza rete e senza SDK pubblicitari.'
+          '<strong>Nessun link esterno a portata di mano:</strong> niente banner o finestre promozionali.',
+          '<strong>100% offline:</strong> funziona senza rete e senza circuiti pubblicitari.'
         ]
       },
       closingSection: {
-        title: '3 Controlli Rapidi Prima di Scaricare',
+        title: '3 controlli rapidi prima di scaricare',
         type: 'ol',
         items: [
-          '<strong>Controlla le App No-Profit:</strong> <em>Khan Academy Kids</em>, <em>Seek</em>, <em>Merlin</em> e <em>ScratchJr</em> sono gratuite e senza pubblicità per statuto.',
-          '<strong>Diffida del "Gratis per Provare" con Banner:</strong> Spesso i banner compaiono dopo appena 30 secondi.',
-          '<strong>Scegli Studi Indie Pay-Once:</strong> Come <em>Little Mouse\'s Encyclopedia</em> o <em>Nighty Night!</em>, pulite dal primo istante.'
+          '<strong>Guarda le app no-profit:</strong> <em>Khan Academy Kids</em>, <em>Seek</em>, <em>Merlin</em> e <em>ScratchJr</em> sono gratuite e senza pubblicità per statuto.',
+          '<strong>Diffida delle app gratuite piene di banner:</strong> spesso gli spot compaiono già dopo trenta secondi.',
+          '<strong>Scegli studi indie ad acquisto unico:</strong> come <em>Little Mouse\'s Encyclopedia</em> o <em>Nighty Night!</em>, pulite fin dal primo tocco.'
         ]
       }
     }
@@ -543,41 +543,41 @@ module.exports = [
     },
     it: {
       slug: 'migliori-app-scienze-geografia-bambini',
-      badge: 'Scienze e Geografia',
+      badge: 'Scienze e geografia',
       readTime: '7 min di lettura',
-      breadcrumb: 'Scienze e Geografia',
-      shortTitle: 'Migliori App di Scienze, Geografia ed Ecosistemi per Bambini',
-      title: '7 Migliori App di Scienze, Geografia ed Ecosistemi per Bambini (Scuola Primaria)',
+      breadcrumb: 'Scienze e geografia',
+      shortTitle: 'Migliori app di scienze, geografia ed ecosistemi per bambini',
+      title: '7 migliori app di scienze, geografia ed ecosistemi per bambini (scuola primaria)',
       description: 'Accendi la curiosità su biomi, scienze della Terra, astronomia e geografia del mondo con 7 app calme e senza pubblicità ideali per la scuola primaria.',
       keywords: 'app scienze bambini, app geografia bambini primaria, app biomi ecosistemi bambini, astronomia bambini',
-      h1Html: '7 Migliori App di <em>Scienze, Geografia ed Ecosistemi</em> per Bambini',
-      lead: 'Dalla geologia dei vulcani al cielo stellato, dalla genetica ai biomi del mondo, i modelli visivi interattivi aiutano i bambini della primaria a capire davvero come funziona il pianeta senza noiose schede mnemoniche.',
+      h1Html: '7 migliori app di <em>scienze, geografia ed ecosistemi</em> per bambini',
+      lead: 'Dalla geologia dei vulcani al cielo stellato, dalla genetica ai biomi del mondo, i modelli visivi interattivi aiutano i bambini della primaria a capire davvero come funziona la Terra senza dover imparare tutto a memoria.',
       heroAlt: 'Esplorazione degli ecosistemi e della geografia terrestre in Kidamame Discovery.',
-      introTitle: 'Perché Gli Ecosistemi Interattivi Battono le Schede Ripetitive',
+      introTitle: 'Perché gli ecosistemi interattivi battono le schede ripetitive',
       introParagraphs: [
-        'I bambini ricordano molto meglio i fenomeni scientifici quando possono innescare un\'eruzione, modificare il DNA di una creatura o confrontare un deserto con una foresta pluviale.',
-        'Ecco 7 app educative calme e senza pubblicità perfette come supporto a casa e per la scuola primaria.'
+        'I bambini ricordano molto meglio un fenomeno scientifico quando possono scatenare un\'eruzione, modificare il DNA di una creatura o confrontare un deserto con una foresta pluviale.',
+        'Ecco 7 app educative serene e senza pubblicità perfette per accompagnare le scoperte a casa e i programmi della primaria.'
       ],
-      tableTitle: 'Confronto Rapido: Scienze, Geografia ed Ecosistemi',
+      tableTitle: 'Confronto rapido: scienze, geografia ed ecosistemi',
       tableCaption: 'Confronto delle 7 migliori app di scienze, geografia ed ecosistemi per bambini',
-      tableHeaders: ['Nome App', 'Materia Scientifica', 'Età', 'Offline e Ads', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App di Scienze, Geografia ed Ecosistemi',
+      tableHeaders: ['Nome app', 'Materia scientifica', 'Età', 'Offline e pubblicità', 'Prezzo'],
+      listTitle: 'Le 7 migliori app di scienze, geografia ed ecosistemi',
       kidamame: {
-        pill: '<i class="fa-solid fa-earth-americas"></i> #1 Scelta Ecosistemi: 6 Biomi e ~400 Curiosità',
+        pill: '<i class="fa-solid fa-earth-americas"></i> Prima scelta ecosistemi: 6 biomi e circa 400 curiosità',
         paragraphs: [
-          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> mette a confronto 6 biomi globali (Alpi, Savana, Outback Australiano, Artico, Deserto di Sonora, Amazzonia) unendo geologia, clima e ~400 schede scientifiche in italiano.'
+          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> mette a confronto 6 biomi del mondo (Alpi, Savana, Outback Australiano, Artico, Deserto di Sonora, Amazzonia) unendo geologia, clima e circa 400 schede scientifiche in italiano.'
         ],
         bullets: [
-          '<strong>Scienze della Terra + Biologia:</strong> Dai vulcani ai ghiacciai fino agli animali di ogni continente.',
-          '<strong>Multilingua Integrato:</strong> Utile anche per lezioni CLIL in inglese o altre lingue.'
+          '<strong>Scienze della Terra e biologia insieme:</strong> dai vulcani ai ghiacciai fino agli animali di ogni continente.',
+          '<strong>Multilingua integrato:</strong> utile anche per i primi esperimenti in inglese o in un\'altra lingua.'
         ]
       },
       closingSection: {
-        title: 'Come Collegare App Scientifiche e Studio Reale',
+        title: 'Come collegare le app scientifiche al mondo reale',
         type: 'ol',
         items: [
-          '<strong>Un Bioma a Settimana:</strong> Esplorate un ambiente diverso su Kidamame Discovery affiancando libri della biblioteca.',
-          '<strong>Guardate il Cielo Dopo Cena:</strong> Usate <em>Star Walk Kids</em> in giardino per ritrovare le costellazioni viste su schermo.'
+          '<strong>Un bioma alla settimana:</strong> esplorate insieme un ambiente diverso su Kidamame Discovery affiancando qualche libro preso in biblioteca.',
+          '<strong>Guardate il cielo dopo cena:</strong> usate <em>Star Walk Kids</em> sul balcone o in giardino per ritrovare le costellazioni viste sullo schermo.'
         ]
       }
     }
@@ -634,43 +634,43 @@ module.exports = [
     },
     it: {
       slug: 'migliori-app-bilingue-multilingua-bambini',
-      badge: 'Gioco Multilingua',
+      badge: 'Gioco multilingua',
       readTime: '6 min di lettura',
-      breadcrumb: 'App Bilingue e Multilingua',
-      shortTitle: 'Migliori App Bilingue e Multilingua per Bambini',
-      title: '7 Migliori App Bilingue e Multilingua per Bambini (Calme e Senza Pubblicità)',
+      breadcrumb: 'App bilingue e multilingua',
+      shortTitle: 'Migliori app bilingue e multilingua per bambini',
+      title: '7 migliori app bilingue e multilingua per bambini (calme e senza pubblicità)',
       description: 'Cresci figli bilingue o esplorate nuove lingue insieme in famiglia? Scopri 7 app educative calme e senza pubblicità con supporto multilingua.',
       keywords: 'app bilingue bambini, migliori app multilingua bambini, app inglese bambini senza pubblicità, famiglie bilingui app',
-      h1Html: '7 Migliori App <em>Bilingue e Multilingua</em> per Bambini',
-      lead: 'Che in casa si parlino due lingue, si viva all\'estero o si voglia introdurre inglese, francese o spagnolo in modo naturale e sereno, ecco 7 app calme e senza pubblicità ricche di supporto multilingua.',
+      h1Html: '7 migliori app <em>bilingue e multilingua</em> per bambini',
+      lead: 'Che in casa si parlino due lingue, si viva all\'estero o si voglia avvicinare i bambini a inglese, francese o spagnolo in modo spontaneo e sereno, ecco 7 app tranquille e senza pubblicità piene di lingue.',
       heroAlt: 'Schede naturali illustrate di Kidamame Discovery disponibili in 6 lingue.',
-      introTitle: 'Perché il Contesto Naturale Batte le Flashcard Ripetitive',
+      introTitle: 'Perché il contesto naturale batte le schede mnemoniche',
       introParagraphs: [
-        'I bambini assorbono parole nuove molto più velocemente quando sono legate a qualcosa di concreto: un animale toccato in un bosco illustrato, una fiaba della nanna o una foglia trovata al parco.',
-        'Queste 7 app senza pubblicità permettono di cambiare lingua senza ansia da classifiche né abbonamenti rigidi.'
+        'I bambini assorbono parole nuove molto più in fretta quando sono legate a qualcosa di vivo: un animale toccato in un bosco illustrato, una favola prima di dormire o una foglia trovata al parco.',
+        'Queste 7 app senza pubblicità permettono di passare da una lingua all\'altra senza punteggi né ansie.'
       ],
-      tableTitle: 'Confronto Rapido: App Bilingue e Multilingua',
+      tableTitle: 'Confronto rapido: app bilingue e multilingua',
       tableCaption: 'Confronto delle 7 migliori app bilingue e multilingua per bambini',
-      tableHeaders: ['Nome App', 'Lingue e Focus', 'Età', 'Offline e Ads', 'Prezzo'],
-      listTitle: 'Le 7 Migliori App Bilingue e Multilingua',
+      tableHeaders: ['Nome app', 'Lingue e approccio', 'Età', 'Offline e pubblicità', 'Prezzo'],
+      listTitle: 'Le 7 migliori app bilingue e multilingua',
       kidamame: {
-        pill: '<i class="fa-solid fa-globe"></i> #1 Scelta Multilingua: 6 Lingue Incluse, 100% Offline',
-        tagline: '6 lingue (IT, EN, FR, DE, ES, PT) integrate senza costi extra',
+        pill: '<i class="fa-solid fa-globe"></i> Prima scelta multilingua: 6 lingue incluse, 100% offline',
+        tagline: '6 lingue (IT, EN, FR, DE, ES, PT) incluse senza costi extra',
         paragraphs: [
-          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> permette di passare istantaneamente tra italiano, inglese, francese, tedesco, spagnolo e portoghese leggendo ~400 curiosità scientifiche sulla natura con un solo acquisto.'
+          '<strong><a href="/it/discovery/">Kidamame Discovery</a></strong> permette di cambiare al volo tra italiano, inglese, francese, tedesco, spagnolo e portoghese leggendo circa 400 curiosità scientifiche sulla natura con un solo acquisto.'
         ],
         bullets: [
-          '<strong>100% Offline Anche all\'Estero:</strong> Perfetta per vacanze o visite ai parenti.',
-          '<strong>Vocabolario Reale e Ricco:</strong> Nomi veri di animali, piante, meteo ed ecosistemi.'
+          '<strong>100% offline anche all\'estero:</strong> perfetta in vacanza o quando si vanno a trovare i parenti.',
+          '<strong>Vocabolario ricco e concreto:</strong> nomi reali di animali, piante, meteo ed ecosistemi.'
         ]
       },
       closingSection: {
-        title: '3 Modi Naturali per Usare App Multilingua in Famiglia',
+        title: '3 modi naturali per usare le app multilingua in famiglia',
         type: 'ol',
         items: [
-          '<strong>Una Lingua per Bioma:</strong> Oggi le Alpi in italiano, domani l\'Artico in inglese su <strong><a href="/it/discovery/">Kidamame Discovery</a></strong>.',
-          '<strong>Prima di un Viaggio all\'Estero:</strong> Scoprite i nomi degli animali e dei paesaggi nella lingua locale prima di partire.',
-          '<strong>All\'Aperto in Passeggiata:</strong> Usate <em>Seek by iNaturalist</em> per nominare fiori e insetti reali in entrambe le lingue.'
+          '<strong>Una lingua per bioma:</strong> oggi le Alpi in italiano, domani l\'Artico in inglese su <strong><a href="/it/discovery/">Kidamame Discovery</a></strong>.',
+          '<strong>Prima di un viaggio all\'estero:</strong> scoprite insieme i nomi degli animali e dei paesaggi nella lingua locale prima di partire.',
+          '<strong>All\'aperto in passeggiata:</strong> usate <em>Seek by iNaturalist</em> per dare il nome a fiori e insetti veri in entrambe le lingue.'
         ]
       }
     }

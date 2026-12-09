@@ -65,7 +65,7 @@ module.exports = {
       ourApps: 'Le nostre app',
       resources: 'Risorse',
       parentingGuides: 'Guide per genitori',
-      contactsMedia: 'Contatti e Media',
+      contactsMedia: 'Contatti e media',
       legal: 'Note legali',
       language: 'Lingua',
       trademark: 'un marchio di Marco Uberti. Tutti i diritti riservati.',
@@ -75,8 +75,8 @@ module.exports = {
       closeLightboxAria: 'Chiudi visualizzazione ingrandita'
     },
     head: {
-      orgDescription: 'Studio indipendente per famiglie che crea app educative calme, senza pubblicità e ispirate al metodo Montessori per bambini dai 4 ai 10 anni. Niente abbonamenti, niente pubblicità, niente tracciamento, 100% offline.',
-      mobileAppDescription: 'App educativa calma ispirata al metodo Montessori su natura e scienza per bambini 4-10 anni. 100% offline, senza pubblicità, senza tracciamento e senza abbonamenti.'
+      orgDescription: 'Studio indipendente fondato da genitori: creiamo app educative tranquille, senza pubblicità e ispirate al metodo Montessori per bambini dai 4 ai 10 anni. Niente abbonamenti, zero tracciamento, 100% offline.',
+      mobileAppDescription: 'App educativa tranquilla ispirata al metodo Montessori su natura e scienza per bambini dai 4 ai 10 anni. 100% offline, senza pubblicità, senza tracciamento e senza abbonamenti.'
     },
     guideBottom: {
       guidesLabel: 'Guide',
@@ -85,8 +85,8 @@ module.exports = {
       readGuide: 'Leggi la guida'
     },
     downloadCard: {
-      title: 'Inizia a Esplorare Oggi',
-      desc: 'Scarica gratis e scopri insieme il primo bioma. Sblocca tutti e 6 i biomi con un unico acquisto una tantum. Nessuna pubblicità, nessun abbonamento.',
+      title: 'Inizia a esplorare',
+      desc: 'Scarica gratis l\'app e prova il primo bioma con tuo figlio. Se vi piace, sblocchi tutti e 6 i biomi per sempre con un solo acquisto. Zero pubblicità, nessun abbonamento.',
       appleAlt: 'Scarica su App Store',
       googleAlt: 'Disponibile su Google Play'
     },

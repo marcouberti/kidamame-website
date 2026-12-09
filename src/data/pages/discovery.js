@@ -143,8 +143,8 @@ module.exports = {
 
   it: {
     head: {
-      title: 'Kidamame Discovery | App Natura e Montessori 100% Offline per Bambini',
-      description: 'Esplora 6 biomi interattivi, oltre 120 animali e piante e ~400 curiosità sulla natura. App educativa calma ispirata al metodo Montessori per bambini 4-10 anni. 100% offline, senza pubblicità né abbonamenti.',
+      title: 'Kidamame Discovery | App natura e Montessori 100% offline per bambini',
+      description: 'Esplora 6 biomi interattivi, oltre 120 animali e piante e circa 400 curiosità sulla natura. App educativa calma ispirata al metodo Montessori per bambini dai 4 ai 10 anni. 100% offline, senza pubblicità né abbonamenti.',
       keywords: 'Kidamame Discovery, app Montessori bambini, app natura e animali bambini, app offline per viaggi in aereo bambini, app bassa stimolazione bambini 4-10 anni, app senza abbonamento bambini'
     },
     storeBadges: {
@@ -153,28 +153,28 @@ module.exports = {
     },
     breadcrumbApps: 'App',
     h1Html: 'Kidamame <em>Discovery</em>',
-    leadHtml: 'Benvenuti in un mondo calmo e interattivo pensato per <strong>bambini dai 4 ai 10 anni</strong> e le loro famiglie. <strong>Kidamame Discovery</strong> sostituisce obiettivi frenetici e istruzioni rigide con l\'<strong>esplorazione guidata dal bambino</strong>, invitando i piccoli a toccare, ascoltare e scoprire al proprio ritmo. Funzionando <strong>al 100% offline</strong> senza connessione internet richiesta, è la compagna ideale per voli in aereo, viaggi in auto, attese al ristorante e momenti sereni a casa.',
+    leadHtml: 'Un mondo tranquillo e interattivo pensato per <strong>bambini dai 4 ai 10 anni</strong> e le loro famiglie. <strong>Kidamame Discovery</strong> mette da parte obiettivi frenetici e istruzioni rigide per lasciare spazio alla <strong>scoperta libera</strong>: i bambini toccano, ascoltano e imparano con i propri tempi. Funziona <strong>al 100% offline</strong>, senza bisogno di connessione: è perfetta per i voli in aereo, i viaggi in auto, le attese al ristorante e i momenti di relax a casa.',
     heroAlt: 'Mappa interattiva dei 6 biomi di Kidamame Discovery: Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora e Foresta Amazzonica.',
     downloadBox: {
-      title: 'Inizia a Esplorare Oggi',
-      desc: 'Scarica gratis ed esplora insieme il primo bioma. Sblocca tutti e 6 i biomi con un unico acquisto una tantum. Nessuna pubblicità, nessun abbonamento.'
+      title: 'Inizia a esplorare',
+      desc: 'Scarica gratis l\'app e prova il primo bioma con tuo figlio. Se vi piace, sblocchi tutti e 6 i biomi per sempre con un solo acquisto. Zero pubblicità, nessun abbonamento.'
     },
     specsAriaLabel: 'Caratteristiche principali di Kidamame Discovery',
     specs: [
-      { icon: 'fa-solid fa-child-reaching', title: 'Età 4-10 e Famiglia', subtitle: 'Lettura condivisa con i più piccoli o autonoma per chi legge già' },
-      { icon: 'fa-solid fa-earth-americas', title: '6 Biomi Interattivi', subtitle: 'Alpi, Savana, Outback, Artico, Deserto di Sonora e Amazzonia' },
-      { icon: 'fa-solid fa-magnifying-glass', title: '120+ Elementi e 400 Curiosità', subtitle: 'Animali, piante e fenomeni naturali tutti da scoprire' },
-      { icon: 'fa-solid fa-volume-high', title: 'Suoni Autentici della Natura', subtitle: 'Richiami reali di animali e paesaggi sonori rilassanti' },
-      { icon: 'fa-solid fa-plane-departure', title: '100% Pronta Offline', subtitle: 'Funziona in modalità aereo senza Wi-Fi né caricamenti' },
-      { icon: 'fa-solid fa-unlock-keyhole', title: 'Prova Gratis, Zero Abbonamenti', subtitle: 'Sblocco unico per sempre protetto da Controllo Genitori' },
-      { icon: 'fa-solid fa-users', title: 'Condivisione in Famiglia', subtitle: 'Automatica su iOS; su Android o tra Apple e Android ti aiutiamo gratis via email' },
-      { icon: 'fa-solid fa-shield-halved', title: 'Privacy Totale dei Bambini', subtitle: 'Zero pubblicità, zero tracciamento dati, nessun login richiesto' },
-      { icon: 'fa-solid fa-language', title: '6 Lingue Incluse', subtitle: 'Italiano, Inglese, Francese, Tedesco, Spagnolo e Portoghese' }
+      { icon: 'fa-solid fa-child-reaching', title: 'Età 4-10 anni e famiglia', subtitle: 'Lettura condivisa con i più piccoli o autonoma per chi legge già' },
+      { icon: 'fa-solid fa-earth-americas', title: '6 biomi interattivi', subtitle: 'Alpi, Savana, Outback, Artico, Deserto di Sonora e Amazzonia' },
+      { icon: 'fa-solid fa-magnifying-glass', title: 'Oltre 120 elementi e 400 curiosità', subtitle: 'Animali, piante e fenomeni naturali tutti da scoprire' },
+      { icon: 'fa-solid fa-volume-high', title: 'Suoni reali della natura', subtitle: 'Richiami autentici di animali e paesaggi sonori rilassanti' },
+      { icon: 'fa-solid fa-plane-departure', title: '100% offline', subtitle: 'Funziona in modalità aereo senza Wi-Fi né caricamenti' },
+      { icon: 'fa-solid fa-unlock-keyhole', title: 'Prova gratis, zero abbonamenti', subtitle: 'Sblocco unico per sempre protetto da Controllo Genitori' },
+      { icon: 'fa-solid fa-users', title: 'Condivisione in famiglia', subtitle: 'Automatica su iOS; su Android o tra Apple e Android ti aiutiamo gratis via email' },
+      { icon: 'fa-solid fa-shield-halved', title: 'Privacy totale', subtitle: 'Zero pubblicità, zero tracciamento dati, nessun login richiesto' },
+      { icon: 'fa-solid fa-language', title: '6 lingue incluse', subtitle: 'Italiano, Inglese, Francese, Tedesco, Spagnolo e Portoghese' }
     ],
     sections: [
       {
-        titleHtml: 'Pura Esplorazione e Meraviglia',
-        bodyHtml: 'Costruita interamente attorno alla curiosità e ai <strong>principi Montessori</strong>, non ci sono <strong>né livelli da superare né puzzle da risolvere con l\'ansia del tempo</strong>. I bambini scorrono liberamente il paesaggio, osservano l\'ambiente e ascoltano gli autentici <strong>suoni degli animali e della natura</strong>. Toccando la lente d\'ingrandimento si aprono schede illustrate ricche di curiosità scientifiche su ogni elemento.',
+        titleHtml: 'Pura esplorazione e meraviglia',
+        bodyHtml: 'Ispirata al metodo Montessori e guidata solo dalla curiosità, non ha <strong>né livelli da superare né puzzle con l\'ansia del tempo</strong>. I bambini scorrono liberamente il paesaggio, osservano ogni angolo e ascoltano gli autentici <strong>suoni degli animali e della natura</strong>. Toccando la lente d\'ingrandimento si aprono schede illustrate piene di curiosità scientifiche su ogni elemento.',
         gallery: [
           { src: '/images/screenshots/phone/kidamame_discovery_screenshot_24.jpeg', alt: 'Il bioma delle Alpi in Kidamame Discovery con orso bruno, lupo, marmotta, aquila reale e giovane esploratore.' },
           { src: '/images/screenshots/phone/kidamame_discovery_screenshot_15.jpeg', alt: 'Scheda educativa illustrata sulla Savana Africana in Kidamame Discovery.' },
@@ -183,8 +183,8 @@ module.exports = {
         ]
       },
       {
-        titleHtml: 'Animali Interattivi, Piante e Fenomeni Naturali',
-        bodyHtml: 'L\'app offre <strong>6 ambientazioni curate nei minimi dettagli</strong>: le Alpi, la Savana Africana, l\'Outback Australiano, l\'Artico, il Deserto di Sonora e la Foresta Amazzonica. Ogni bioma contiene <strong>20 o più elementi interattivi</strong> tra animali, piante e fenomeni naturali. Abbiamo dato spazio anche alle "piccole meraviglie", mostrando quanti segreti nascondono gli esseri viventi più piccoli: tocca lo struzzo per vedere rotolare le sue uova, sfiora il vulcano per scatenare un\'eruzione o guarda il fronte del ghiacciaio tuffarsi in mare! Con oltre 120 elementi interattivi in totale, ci sono <strong>circa 400 schede "Lo sapevi che?"</strong> tutte da scoprire.',
+        titleHtml: 'Animali, piante e fenomeni naturali tutti da toccare',
+        bodyHtml: 'L\'app offre <strong>6 ambientazioni curate nei minimi dettagli</strong>: le Alpi, la Savana Africana, l\'Outback Australiano, l\'Artico, il Deserto di Sonora e la Foresta Amazzonica. Ogni bioma contiene <strong>almeno 20 elementi interattivi</strong> tra animali, piante e fenomeni naturali. Abbiamo voluto dare spazio anche agli abitanti più minuscoli del bosco e del deserto, pieni di segreti sorprendenti: tocca lo struzzo per vedere rotolare le sue uova, sfiora il vulcano per scatenare un\'eruzione o guarda il fronte del ghiacciaio staccarsi e tuffarsi in mare! Con oltre 120 elementi interattivi, ci sono <strong>circa 400 schede "Lo sapevi che?"</strong> tutte da scoprire.',
         gallery: [
           { src: '/images/screenshots/phone/kidamame_discovery_screenshot_40.jpeg', alt: 'Diario delle scoperte interattivo per tracciare gli elementi trovati nelle Alpi.' },
           { src: '/images/screenshots/phone/kidamame_discovery_screenshot_34.jpeg', alt: 'Scheda scientifica illustrata sull\'Aurora Boreale nel bioma Artico.' },
@@ -193,8 +193,8 @@ module.exports = {
         ]
       },
       {
-        titleHtml: 'Tempo di Qualità Insieme',
-        bodyHtml: 'Abbiamo progettato Kidamame Discovery come un\'<strong>esperienza condivisa</strong>. L\'app dà il meglio quando bambino e genitore esplorano i biomi fianco a fianco leggendo insieme le schede educative (che, tra l\'altro, sorprendono spesso anche gli adulti!). In linea con le più recenti <strong>raccomandazioni pediatriche (AAP)</strong> sull\'uso consapevole degli schermi, Kidamame incoraggia la co-visione e la conversazione in famiglia, con l\'obiettivo di far nascere la voglia di uscire fuori e osservare la natura dal vivo.',
+        titleHtml: 'Tempo di qualità insieme',
+        bodyHtml: 'Abbiamo progettato Kidamame Discovery come un\'<strong>esperienza condivisa</strong>. L\'app dà il meglio quando bambino e genitore esplorano i biomi fianco a fianco leggendo insieme le schede educative (che, tra l\'altro, sorprendono spesso anche gli adulti!). In linea con le più recenti <strong>raccomandazioni pediatriche (AAP)</strong> sull\'uso consapevole degli schermi, Kidamame incoraggia l\'uso condiviso del tablet e il dialogo in famiglia, con la speranza di far nascere la voglia di uscire all\'aperto a osservare la natura dal vivo.',
         gallery: [
           { src: '/images/screenshots/phone/kidamame_discovery_screenshot_30.jpeg', alt: 'Scheda botanica illustrata che confronta aghi di pino e abete rosso nelle Alpi.' },
           { src: '/images/screenshots/phone/kidamame_discovery_screenshot_14.jpeg', alt: 'La Savana Africana al tramonto con leone, suricato, babbuino, zebra, ghepardo e giraffe vicino al Kilimangiaro.' },
@@ -203,7 +203,7 @@ module.exports = {
         ]
       },
       {
-        titleHtml: '100% Offline e Ideale per Viaggi e Vacanze',
+        titleHtml: '100% offline, ideale per viaggi e vacanze',
         bodyHtml: 'Che siate su un lungo <strong>volo in aereo</strong>, durante un <strong>viaggio in auto</strong>, in attesa al ristorante o in una casa vacanze senza campo, Kidamame Discovery è sempre pronta. Tutte le animazioni, i versi degli animali e le schede sulla natura sono già salvati sul dispositivo: zero caricamenti, zero consumo di giga e zero necessità di Wi-Fi.',
         gallery: [
           { src: '/images/screenshots/phone/kidamame_discovery_screenshot_17.jpeg', alt: 'Scheda sull\'ecosistema della Savana Africana con il baobab.' },
@@ -215,22 +215,22 @@ module.exports = {
     ],
     promise: {
       title: 'Niente pubblicità. Niente tracciamento. Nessun abbonamento.',
-      bodyHtml: 'Sappiamo quanto sia difficile trovare spazi digitali sicuri per i bambini. Per questo esiste <strong>La Promessa Kidamame</strong>: nelle nostre app non ci saranno mai pubblicità, abbonamenti nascosti o monete virtuali. Puoi <strong>scaricare e provare gratis il primo bioma</strong> e, se piace alla tua famiglia, un <strong>unico acquisto una tantum</strong> sblocca tutti e 6 i biomi per sempre, protetto da un <strong>Controllo Genitori</strong> a prova di bambino. Su iOS l\'acquisto si condivide in automatico tramite <strong>In famiglia di Apple</strong>; poiché Google Play non supporta la condivisione familiare sugli acquisti in-app (e Apple e Google gestiscono gli store separatamente), basta scriverci e Marco ti aiuterà con piacere a sbloccarla gratis anche sugli altri dispositivi di famiglia. Inoltre <strong>non raccogliamo alcun dato personale</strong> (progettata secondo COPPA e GDPR-K, senza account né tracker di terze parti) e l\'app <strong>funziona interamente offline</strong>.',
+      bodyHtml: 'Sappiamo quanto sia difficile trovare spazi digitali sicuri per i bambini. Per questo esiste <strong>La Promessa Kidamame</strong>: nelle nostre app non ci saranno mai pubblicità, abbonamenti nascosti o monete virtuali. Puoi <strong>scaricare e provare gratis il primo bioma</strong> e, se piace alla tua famiglia, un <strong>unico acquisto</strong> sblocca tutti e 6 i biomi per sempre, protetto da un <strong>Controllo Genitori</strong> accessibile solo agli adulti. Su iOS l\'acquisto si condivide in automatico tramite <strong>In famiglia di Apple</strong>; poiché Google Play non supporta la condivisione familiare sugli acquisti in-app (e Apple e Google gestiscono gli store separatamente), basta scriverci e Marco ti aiuterà con piacere a sbloccarla gratis anche sugli altri dispositivi di famiglia. Inoltre <strong>non raccogliamo alcun dato personale</strong> (progettata nel rispetto di COPPA e GDPR-K, senza account né tracker di terze parti) e l\'app <strong>funziona interamente offline</strong>.',
       galleryAlt: 'Vista panoramica del bioma delle Alpi in Kidamame Discovery con animali alpini e boschi di conifere.'
     },
-    faqTitle: 'Domande Frequenti',
+    faqTitle: 'Domande frequenti',
     faqs: [
       {
         q: 'Kidamame Discovery contiene pubblicità?',
-        aHtml: 'No. Kidamame Discovery è al 100% senza pubblicità. Crediamo che i bambini debbano poter esplorare e imparare in un ambiente calmo e senza interruzioni pubblicitarie.'
+        aHtml: 'No. Kidamame Discovery è al 100% senza pubblicità. Crediamo che i bambini debbano poter esplorare e imparare in un ambiente tranquillo e senza interruzioni pubblicitarie.'
       },
       {
         q: 'Serve un abbonamento e cosa è incluso nella prova gratuita?',
-        aHtml: 'Nessun abbonamento, mai. Puoi scaricare l\'app ed esplorare gratuitamente il primo bioma per capire se fa per la tua famiglia. Se vi piace, un unico acquisto una tantum sblocca per sempre tutti e 6 i biomi e circa 400 curiosità naturali, senza costi mensili ricorrenti.'
+        aHtml: 'Nessun abbonamento, mai. Puoi scaricare l\'app ed esplorare gratuitamente il primo bioma per capire se fa per la tua famiglia. Se vi piace, un unico acquisto sblocca per sempre tutti e 6 i biomi e circa 400 curiosità naturali, senza costi mensili.'
       },
       {
         q: 'Come sono protetti gli acquisti in-app e la privacy dei bambini?',
-        aHtml: 'Lo sblocco una tantum della versione completa è protetto da un Controllo Genitori (Parental Gate), così i bambini piccoli non possono effettuare acquisti per sbaglio. Kidamame Discovery non richiede account o login, raccoglie zero dati personali e non contiene tracker di terze parti.'
+        aHtml: 'Lo sblocco della versione completa è protetto da un Controllo Genitori che evita tocchi e acquisti accidentali da parte dei bambini piccoli. Kidamame Discovery non richiede account o login, raccoglie zero dati personali e non contiene tracker di terze parti.'
       },
       {
         q: 'Posso condividere l\'acquisto sui dispositivi della mia famiglia (iOS e Android)?',
@@ -238,19 +238,19 @@ module.exports = {
       },
       {
         q: 'L\'app funziona completamente offline?',
-        aHtml: 'Sì! La connessione internet serve solo al momento dell\'eventuale acquisto per sbloccare la versione completa. Dopodiché Kidamame Discovery funziona al 100% senza internet: perfetta in modalità aereo, in treno, in auto e in vacanza.'
+        aHtml: 'Sì! La connessione internet serve solo al momento dell\'eventuale acquisto per sbloccare la versione completa. Dopodiché Kidamame Discovery funziona al 100% offline: perfetta in modalità aereo, in treno, in auto e in vacanza.'
       },
       {
         q: 'Quante ore di esplorazione offre?',
-        aHtml: 'Esplorando insieme con calma ogni elemento e leggendo tutte le schede, ciascun bioma richiede circa 30 minuti, per un totale di circa 3 ore di scoperta tra tutti e 6 i biomi. Essendo un mondo aperto, i bambini tornano spesso nelle loro scene preferite per ascoltare i suoni naturali e notare nuovi dettagli.'
+        aHtml: 'Esplorando insieme con calma ogni elemento e leggendo tutte le schede, ciascun bioma richiede circa 30 minuti, per un totale di circa 3 ore di scoperta nei 6 biomi. Essendo un mondo aperto, i bambini tornano spesso nelle loro scene preferite per ascoltare i suoni naturali e notare nuovi dettagli.'
       },
       {
         q: 'Ci sono puzzle da risolvere o livelli a tempo?',
-        aHtml: 'No. Kidamame è pura esplorazione e scoperta in stile Montessori, pensata per nutrire la curiosità sul nostro pianeta senza timer stressanti, classifiche o punteggi.'
+        aHtml: 'No. Kidamame è pura esplorazione in stile Montessori, pensata per nutrire la curiosità sul nostro pianeta senza timer stressanti, classifiche o punteggi.'
       },
       {
         q: 'Aggiungerete altri biomi o scene in futuro?',
-        aHtml: 'Potremmo aggiungere una o due scene, ma non è garantito: proprio perché l\'app è 100% offline e contiene già tutti i contenuti al download, dobbiamo tenere leggero lo spazio occupato sul dispositivo. È più probabile che futuri biomi diventino nuovi capitoli dedicati. Iscriviti alla nostra <a href="https://kidamame.substack.com/subscribe" target="_blank" rel="noopener noreferrer" style="color: var(--blue); font-weight: 700;">newsletter</a> per restare aggiornato!'
+        aHtml: 'Potremmo aggiungere una o due scene, ma non è garantito: proprio perché l\'app è 100% offline e contiene già tutti i contenuti al download, dobbiamo contenere lo spazio occupato sul dispositivo. È più probabile che futuri biomi diventino nuovi capitoli dedicati. Iscriviti alla nostra <a href="https://kidamame.substack.com/subscribe" target="_blank" rel="noopener noreferrer" style="color: var(--blue); font-weight: 700;">newsletter</a> per restare aggiornato!'
       },
       {
         q: 'Qual è l\'età consigliata per l\'app?',
@@ -262,18 +262,18 @@ module.exports = {
       }
     ],
     schema: {
-      subCategory: 'Natura e Scienza per Bambini',
+      subCategory: 'Natura e scienza per bambini',
       description: 'App educativa calma e ispirata al metodo Montessori su natura e animali per bambini dai 4 ai 10 anni. Include 6 biomi del mondo, oltre 120 animali, piante e fenomeni naturali e circa 400 schede educative. 100% offline, senza pubblicità, senza tracciamento e senza abbonamenti.',
       inLanguage: ['it', 'en', 'fr', 'de', 'es', 'pt'],
       featureList: [
-        '100% Offline (pronta per modalità aereo e viaggi)',
+        '100% offline (pronta per modalità aereo e viaggi)',
         'Zero pubblicità e zero tracciamento dati',
-        'Nessun abbonamento (prova gratuita + acquisto una tantum)',
+        'Nessun abbonamento (prova gratuita + acquisto unico)',
         'Condivisione In famiglia su iOS e assistenza gratuita multi-dispositivo su Android',
-        'Controllo Genitori a prova di bambino',
-        '6 Biomi interattivi (Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora, Foresta Amazzonica)',
+        'Controllo Genitori accessibile solo agli adulti',
+        '6 biomi interattivi (Alpi, Savana Africana, Outback Australiano, Artico, Deserto di Sonora, Foresta Amazzonica)',
         'Oltre 120 elementi interattivi e circa 400 schede educative',
-        'Suoni autentici di animali e natura'
+        'Suoni reali di animali e natura'
       ],
       priceCurrency: 'EUR',
       offerDescription: 'Download gratuito con il primo bioma incluso; sblocco completo una tantum di tutti e 6 i biomi senza abbonamento.'

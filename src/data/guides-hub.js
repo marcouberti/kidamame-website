@@ -20,19 +20,19 @@ module.exports = {
     readGuideLabel: 'Read guide'
   },
   it: {
-    headTitle: 'Guide per Genitori su App Educative, Viaggi e Tablet Sicuri | Kidamame',
-    description: 'Guide pratiche scritte dai genitori dietro Kidamame per scegliere le migliori app calme, Montessori, offline e senza pubblicità per bambini dai 4 ai 10 anni.',
+    headTitle: 'Guide per genitori su app educative, viaggi e tablet sicuri | Kidamame',
+    description: 'Guide pratiche scritte dai genitori che hanno creato Kidamame per scegliere le migliori app calme, Montessori, offline e senza pubblicità per bambini dai 4 ai 10 anni.',
     keywords: 'guide app bambini, migliori app tablet bambini, app offline bambini viaggi, app montessori bambini, app calme bassa stimolazione, app bambini senza pubblicità',
     homeLabel: 'Home',
     breadcrumbLabel: 'Guide',
-    h1Html: 'Guide pratiche per un tempo davanti allo schermo <em>calmo e di qualità</em>',
-    leadHtml: 'Trovare spazi digitali di cui fidarsi davvero non è facile. Da genitori e creatori indipendenti di <strong><a href="/it/discovery/" style="color: var(--blue); text-decoration: underline; text-underline-offset: 3px;">Kidamame Discovery</a></strong>, abbiamo scritto queste guide per aiutare le famiglie a orientarsi tra le app per bambini, puntando su metodo Montessori, scoperta della natura, gioco offline in viaggio, calma e assenza di pubblicità o abbonamenti.',
+    h1Html: 'Guide pratiche per un uso <em>sereno e di qualità</em> dello schermo',
+    leadHtml: 'Trovare app di cui fidarsi davvero non è facile. Da genitori e creatori indipendenti di <strong><a href="/it/discovery/" style="color: var(--blue); text-decoration: underline; text-underline-offset: 3px;">Kidamame Discovery</a></strong>, abbiamo raccolto qui le nostre guide per aiutarti a orientarti tra le app per bambini, puntando su metodo Montessori, scoperta della natura, gioco offline in viaggio, calma e niente pubblicità né abbonamenti.',
     heroImage: '/images/guides/australia_empty.jpeg',
     heroAlt: 'Vista panoramica dell\'Outback Australiano in Kidamame Discovery con rocce rosse e fauna selvatica.',
     groups: [
       { key: 'situation', heading: 'Per età, dispositivo e viaggi' },
       { key: 'pillar', heading: 'Per metodo educativo e valori' },
-      { key: 'alternatives', heading: 'Confronti e Alternative alle App più Note' }
+      { key: 'alternatives', heading: 'Confronti e alternative alle app più note' }
     ],
     readGuideLabel: 'Leggi la guida'
   },
