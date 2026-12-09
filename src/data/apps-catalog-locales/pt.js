@@ -437,7 +437,7 @@ module.exports = {
       { icon: 'fa-solid fa-earth-americas', text: '100% Offline' }
     ],
     paragraphs: [
-      '<a href="https://www.dan-russell-pinson.com/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> ensina países, capitais e mapas (em inglês) com física lúdica 100% offline.'
+      '<a href="https://dan-russell-pinson.com/my-games/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> ensina países, capitais e mapas (em inglês) com física lúdica 100% offline.'
     ],
     highlight: '<strong>Por que famílias adoram:</strong> Sem mensalidades.'
   },

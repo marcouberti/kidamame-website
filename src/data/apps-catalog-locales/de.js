@@ -437,7 +437,7 @@ module.exports = {
       { icon: 'fa-solid fa-earth-americas', text: '100% Offline' }
     ],
     paragraphs: [
-      '<a href="https://www.dan-russell-pinson.com/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> verbindet Länder, Flaggen und Hauptstädte (auf Englisch) mit physikalischem Stapelspiel offline auf iOS und Android.'
+      '<a href="https://dan-russell-pinson.com/my-games/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> verbindet Länder, Flaggen und Hauptstädte (auf Englisch) mit physikalischem Stapelspiel offline auf iOS und Android.'
     ],
     highlight: '<strong>Warum Eltern sie mögen:</strong> Keine monatlichen Kosten.'
   },

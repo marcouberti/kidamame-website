@@ -437,7 +437,7 @@ module.exports = {
       { icon: 'fa-solid fa-earth-americas', text: '100% hors ligne' }
     ],
     paragraphs: [
-      '<a href="https://www.dan-russell-pinson.com/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> transforme pays, drapeaux et capitales (en anglais) en jeu de construction 100% hors ligne sur iOS et Android.'
+      '<a href="https://dan-russell-pinson.com/my-games/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> transforme pays, drapeaux et capitales (en anglais) en jeu de construction 100% hors ligne sur iOS et Android.'
     ],
     highlight: '<strong>Pourquoi les familles l\'aiment :</strong> Zéro publicité ni abonnement mensuel.'
   },

@@ -1352,7 +1352,7 @@ const baseCatalog = {
 
   'stack-countries': {
     id: 'stack-countries',
-    url: 'https://www.dan-russell-pinson.com/',
+    url: 'https://dan-russell-pinson.com/my-games/',
     ages: '6-12',
     pricing: {
       en: 'One-time purchase',
@@ -1392,10 +1392,10 @@ const baseCatalog = {
     },
     paragraphs: {
       en: [
-        'Created by indie teacher-developer Dan Russell-Pinson, <a href="https://www.dan-russell-pinson.com/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> turns capitals, flags, borders, and continents into a physics-stacking game that works 100% offline with zero ads on iOS and Android.'
+        'Created by indie teacher-developer Dan Russell-Pinson, <a href="https://dan-russell-pinson.com/my-games/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> turns capitals, flags, borders, and continents into a physics-stacking game that works 100% offline with zero ads on iOS and Android.'
       ],
       it: [
-        'Creata dall\'insegnante indie Dan Russell-Pinson, <a href="https://www.dan-russell-pinson.com/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> trasforma capitali, confini e bandiere in un gioco di fisica divertente su iOS e Android (con interfaccia in inglese, zero pubblicità e 100% offline).'
+        'Creata dall\'insegnante indie Dan Russell-Pinson, <a href="https://dan-russell-pinson.com/my-games/" target="_blank" rel="noopener noreferrer">Stack the Countries</a> trasforma capitali, confini e bandiere in un gioco di fisica divertente su iOS e Android (con interfaccia in inglese, zero pubblicità e 100% offline).'
       ]
     },
     highlight: {
