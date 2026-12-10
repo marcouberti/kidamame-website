@@ -9,7 +9,9 @@ module.exports = {
       apps: 'Apps',
       values: 'Values',
       contacts: 'Contacts',
-      langSelectorAria: 'Language selector'
+      langSelectorAria: 'Language selector',
+      menu: 'Menu',
+      closeMenu: 'Close'
     },
     footer: {
       followUs: 'Follow Us',
@@ -33,7 +35,8 @@ module.exports = {
       guidesLabel: 'Guides',
       moreGuidesHeading: 'More Parenting Guides',
       viewAllGuides: 'View all guides',
-      readGuide: 'Read guide'
+      readGuide: 'Read guide',
+      onThisPage: 'On this page'
     },
     downloadCard: {
       title: 'Start Exploring Today',
@@ -58,7 +61,9 @@ module.exports = {
       apps: 'App',
       values: 'Valori',
       contacts: 'Contatti',
-      langSelectorAria: 'Seleziona lingua'
+      langSelectorAria: 'Seleziona lingua',
+      menu: 'Menu',
+      closeMenu: 'Chiudi'
     },
     footer: {
       followUs: 'Seguici',
@@ -82,7 +87,8 @@ module.exports = {
       guidesLabel: 'Guide',
       moreGuidesHeading: 'Altre guide per genitori',
       viewAllGuides: 'Vedi tutte le guide',
-      readGuide: 'Leggi la guida'
+      readGuide: 'Leggi la guida',
+      onThisPage: 'In questa pagina'
     },
     downloadCard: {
       title: 'Inizia a esplorare',
@@ -107,7 +113,9 @@ module.exports = {
       apps: 'Applications',
       values: 'Valeurs',
       contacts: 'Contact',
-      langSelectorAria: 'Choisir la langue'
+      langSelectorAria: 'Choisir la langue',
+      menu: 'Menu',
+      closeMenu: 'Fermer'
     },
     footer: {
       followUs: 'Suivez-nous',
@@ -131,7 +139,8 @@ module.exports = {
       guidesLabel: 'Guides',
       moreGuidesHeading: 'Autres guides pour les parents',
       viewAllGuides: 'Voir tous les guides',
-      readGuide: 'Lire le guide'
+      readGuide: 'Lire le guide',
+      onThisPage: 'Sur cette page'
     },
     downloadCard: {
       title: 'Commencez à explorer aujourd\'hui',
@@ -156,7 +165,9 @@ module.exports = {
       apps: 'Apps',
       values: 'Werte',
       contacts: 'Kontakt',
-      langSelectorAria: 'Sprache wählen'
+      langSelectorAria: 'Sprache wählen',
+      menu: 'Menü',
+      closeMenu: 'Schließen'
     },
     footer: {
       followUs: 'Folge uns',
@@ -180,7 +191,8 @@ module.exports = {
       guidesLabel: 'Ratgeber',
       moreGuidesHeading: 'Weitere Eltern-Ratgeber',
       viewAllGuides: 'Alle Ratgeber ansehen',
-      readGuide: 'Ratgeber lesen'
+      readGuide: 'Ratgeber lesen',
+      onThisPage: 'Auf dieser Seite'
     },
     downloadCard: {
       title: 'Heute gemeinsam entdecken',
@@ -205,7 +217,9 @@ module.exports = {
       apps: 'Apps',
       values: 'Valores',
       contacts: 'Contacto',
-      langSelectorAria: 'Seleccionar idioma'
+      langSelectorAria: 'Seleccionar idioma',
+      menu: 'Menú',
+      closeMenu: 'Cerrar'
     },
     footer: {
       followUs: 'Síguenos',
@@ -229,7 +243,8 @@ module.exports = {
       guidesLabel: 'Guías',
       moreGuidesHeading: 'Más guías para familias',
       viewAllGuides: 'Ver todas las guías',
-      readGuide: 'Leer guía'
+      readGuide: 'Leer guía',
+      onThisPage: 'En esta página'
     },
     downloadCard: {
       title: 'Empieza a explorar hoy',
@@ -254,7 +269,9 @@ module.exports = {
       apps: 'Apps',
       values: 'Valores',
       contacts: 'Contato',
-      langSelectorAria: 'Selecionar idioma'
+      langSelectorAria: 'Selecionar idioma',
+      menu: 'Menu',
+      closeMenu: 'Fechar'
     },
     footer: {
       followUs: 'Siga-nos',
@@ -278,7 +295,8 @@ module.exports = {
       guidesLabel: 'Guias',
       moreGuidesHeading: 'Mais guias para famílias',
       viewAllGuides: 'Ver todos os guias',
-      readGuide: 'Ler guia'
+      readGuide: 'Ler guia',
+      onThisPage: 'Nesta página'
     },
     downloadCard: {
       title: 'Comece a explorar hoje',

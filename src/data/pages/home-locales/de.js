@@ -12,9 +12,8 @@ module.exports = {
     googleAlt: 'Jetzt bei Google Play'
   },
   hero: {
-    taglineHtml: '<i class="fa-solid fa-leaf"></i> &nbsp;Ruhig &nbsp;&middot;&nbsp; Sicher &nbsp;&middot;&nbsp; Werbefrei &nbsp;&middot;&nbsp; Offline',
-    h1Html: 'Sichere, ruhige Welten zum <span>Entdecken</span> und <span>Staunen.</span>',
-    desc: 'Wir sind ein kleines unabhängiges Studio von Eltern für Eltern. Unsere Lern-Apps wecken echte Freude an Natur, Wissenschaft und der Welt jenseits des Bildschirms.',
+    h1Html: 'Sichere, ruhige Welten zum&nbsp;<span>Entdecken</span> und&nbsp;<span>Staunen.</span>',
+    desc: 'Ruhige, liebevoll illustrierte Apps, die Freude an Natur und Wissenschaft wecken. Von Eltern gemacht, damit Kinder nicht am Bildschirm kleben bleiben.',
     videoFallback: 'Dein Browser unterstützt das Video-Tag nicht.',
     soundToggleLabel: 'Ton ein- oder ausschalten',
     unmuteLabel: 'Ton einschalten',
@@ -34,7 +33,7 @@ module.exports = {
     galleryAlt: 'Panoramablick auf das Alpen-Biom in Kidamame Discovery mit Bergtieren, Kiefern und kleinem Entdecker.',
     founderTitle: 'Warum wir Kidamame gegründet haben',
     founderSub: 'Eine persönliche Nachricht von einem Vater an Eltern',
-    founderQuote: '"Als Vater war ich zunehmend frustriert bei der Suche nach digitalen Räumen, denen ich wirklich vertrauen konnte: Apps ohne grelle Belohnungsschleifen, ohne Werbeunterbrechungen und ohne teure Monatsabos. Ich habe Kidamame gegründet, um das ruhige, liebevoll illustrierte Naturfenster zu bauen, das ich mir für meine eigene Familie gewünscht habe: 100% offline, datensparsam und eine Einladung, draußen gemeinsam weiterzuentdecken."',
+    founderQuote: 'Als Vater war ich zunehmend frustriert bei der Suche nach digitalen Räumen, denen ich wirklich vertrauen konnte: Apps ohne grelle Belohnungsschleifen, ohne Werbeunterbrechungen und ohne teure Monatsabos. Ich habe Kidamame gegründet, um das ruhige, liebevoll illustrierte Naturfenster zu bauen, das ich mir für meine eigene Familie gewünscht habe: 100% offline, datensparsam und eine Einladung, draußen gemeinsam weiterzuentdecken.',
     founderAlt: 'Marco Uberti, Vater und Gründer von Kidamame',
     founderName: 'Marco',
     founderRole: 'Vater &amp; Gründer von Kidamame, aus Italien'
@@ -72,6 +71,6 @@ module.exports = {
     label: 'Jetzt verfügbar',
     title: 'Bereit für eure Entdeckungsreise?',
     desc: 'Ladet Kidamame Discovery kostenlos für iPhone, iPad und Android. Probiert das erste Biom in Ruhe aus und schaltet alles dauerhaft mit einem einzigen Kauf frei.',
-    note: 'Gratis testen &middot; Einmalkauf &middot; Keine Werbung, kein Tracking, kein Abo.'
+    note: 'Gratis testen &middot; Einmalkauf'
   }
 };

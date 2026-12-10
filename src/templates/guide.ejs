@@ -11,22 +11,30 @@
   <body>
     <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
 
-      <main style="background: var(--white);">
-        <section class="product" style="padding-top: 8rem;">
-          <div class="container guide-article-container">
-            <p class="section-label reveal">
-              <i class="<%= guide.icon %>"></i> &nbsp;<a href="<%= langConfig.homePath %>"><%= ui.nav.home %></a> &gt;
-              <a href="<%= langConfig.guidesPath %>"><%= ui.guideBottom.guidesLabel %></a> &gt; <%= guide.breadcrumb %>
-            </p>
-            <h1 class="section-title reveal d1"><%- guide.h1Html %></h1>
+      <main>
+        <section class="k-page-head">
+          <div class="k-wrap">
+            <%- include('../partials/crumbs', { items: [
+              { label: ui.nav.home, href: langConfig.homePath },
+              { label: ui.guideBottom.guidesLabel, href: langConfig.guidesPath },
+              { label: guide.breadcrumb }
+            ] }) %>
+            <h1 class="k-h1 k-h1--page reveal d1"><%- guide.h1Html %></h1>
+            <p class="k-lead reveal d2"><%- guide.lead %></p>
+          </div>
+        </section>
 
-            <div class="product-simple-content">
-              <p class="reveal d2"><%- guide.lead %></p>
+        <div class="k-pad">
+          <div class="k-wrap">
+            <figure class="k-figure k-figure--hero reveal">
+              <img src="<%= guide.heroImage %>" alt="<%= guide.heroAlt %>" width="1280" height="574" />
+            </figure>
+          </div>
+        </div>
 
-              <div class="simple-gallery reveal">
-                <img src="<%= guide.heroImage %>" class="landscape" alt="<%= guide.heroAlt %>" loading="lazy" />
-              </div>
-
+        <section class="k-sec k-sec--tight">
+          <div class="k-wrap k-doc">
+          <article class="k-prose guide-article-container">
               <h2><%- guide.introTitle %></h2>
               <% (guide.introParagraphs || []).forEach(function(p) { %>
                 <p><%- p %></p>
@@ -52,7 +60,7 @@
                   </thead>
                   <tbody>
                     <% guide.apps.forEach(function(app) { %>
-                      <tr class="<%= app.isKidamame ? 'highlight-row' : '' %>">
+                      <tr>
                         <th scope="row">
                           <% if (app.isKidamame) { %>
                             <a href="<%= app.url %>"><%= app.number %>. <%- app.shortName %></a>
@@ -73,18 +81,8 @@
               <h2><%- guide.listTitle %></h2>
 
               <% guide.apps.forEach(function(app) { %>
-                <div class="app-review-card<%= app.isKidamame ? ' kidamame-pick' : '' %>">
-                  <div class="app-review-header">
-                    <div>
-                      <span class="app-pick-pill<%= app.isKidamame ? '' : ' neutral' %>"><%- app.pill %></span>
-                      <h3 style="margin-top: 0.6rem !important;"><%= app.number %>. <%- app.name %></h3>
-                    </div>
-                  </div>
-                  <div class="app-specs-bar">
-                    <% (app.specs || []).forEach(function(spec) { %>
-                      <span><i class="<%= spec.icon %>"></i> <%- spec.text %></span>
-                    <% }); %>
-                  </div>
+                <div class="app-review-card">
+                  <h3><%= app.number %>. <%- app.name %></h3>
                   <% (app.paragraphs || []).forEach(function(p) { %>
                     <p><%- p %></p>
                   <% }); %>
@@ -124,13 +122,15 @@
                 <% } %>
               <% } %>
 
-              <%- include('../partials/guide-bottom', {
-                currentSlug: guide.slug,
-                relatedSlugs: guide.relatedSlugs
-              }) %>
-            </div>
+          </article>
+          <%- include('../partials/toc') %>
           </div>
         </section>
+
+        <%- include('../partials/guide-bottom', {
+          currentSlug: guide.slug,
+          relatedSlugs: guide.relatedSlugs
+        }) %>
       </main>
 
       <%- include('../partials/new-footer') %>

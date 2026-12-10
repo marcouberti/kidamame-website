@@ -1,0 +1,6 @@
+<nav class="k-crumbs reveal" aria-label="Breadcrumb">
+  <% items.forEach(function(item, i) { %>
+    <% if (i > 0) { %><span class="k-crumbs-sep" aria-hidden="true">/</span><% } %>
+    <% if (item.href) { %><a class="k-crumb" href="<%= item.href %>"><%- item.label %></a><% } else { %><span aria-current="page"><%- item.label %></span><% } %>
+  <% }); %>
+</nav>

@@ -42,7 +42,7 @@
     <div class="footer-col">
       <h5><%= ui.footer.ourApps %></h5>
       <a href="<%= lc.discoveryPath %>"><i class="fa-solid fa-mobile-screen"></i>Kidamame Discovery</a>
-      <h5 style="margin-top: 1.6rem;"><%= ui.footer.resources %></h5>
+      <h5 class="footer-h5-spaced"><%= ui.footer.resources %></h5>
       <a href="<%= lc.guidesPath %>"><i class="fa-solid fa-book-open"></i><%= ui.footer.parentingGuides %></a>
     </div>
     <div class="footer-col">
@@ -52,12 +52,12 @@
     </div>
     <div class="footer-col">
       <h5><%= ui.footer.legal %></h5>
-      <a href="/privacy/" style="text-decoration: underline; text-underline-offset: 4px;">Privacy
+      <a href="/privacy/">Privacy
         Policy</a>
-      <a href="/terms/" style="text-decoration: underline; text-underline-offset: 4px;">Terms of
+      <a href="/terms/">Terms of
         Service</a>
       <% if (hasTranslations) { %>
-      <h5 style="margin-top: 1.6rem;"><%= ui.footer.language %></h5>
+      <h5 class="footer-h5-spaced"><%= ui.footer.language %></h5>
       <div class="footer-lang-grid">
         <% allLangs.forEach(function(item) { if (switchUrls[item.code]) { %>
           <a href="<%= switchUrls[item.code] %>" hreflang="<%= item.code %>"><i class="fa-solid fa-globe"></i><%= item.nativeName %></a>
@@ -92,6 +92,26 @@
     window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60));
   }
 
+  // Mobile / tablet menu
+  (function initNavMenu() {
+    const toggle = document.querySelector('.nav-toggle');
+    const panel = document.getElementById('nav-panel');
+    if (!nav || !toggle || !panel) return;
+    const setOpen = open => {
+      panel.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? toggle.dataset.labelClose : toggle.dataset.labelOpen;
+      nav.classList.toggle('menu-open', open);
+      document.documentElement.classList.toggle('nav-locked', open);
+    };
+    toggle.addEventListener('click', () => setOpen(panel.hidden));
+    panel.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !panel.hidden) { setOpen(false); toggle.focus(); }
+    });
+    window.matchMedia('(min-width: 1025px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
+  })();
+
   const reveals = document.querySelectorAll('.reveal');
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
@@ -105,6 +125,56 @@
     const startYear = 2025;
     dynamicYearEl.textContent = currentYear > startYear ? startYear + ' - ' + currentYear : startYear;
   }
+
+  // "On this page" table of contents for long-form pages (guides, legal, press kit)
+  (function initToc() {
+    const list = document.querySelector('[data-toc]');
+    const article = document.querySelector('.k-doc > .k-prose');
+    if (!list || !article) return;
+    const heads = Array.from(article.querySelectorAll(':scope > h2, :scope > .app-review-card h3'));
+    if (heads.length < 3) return;
+    const used = new Set();
+    const slug = t => {
+      let base = t.replace(/^\s*\d+[.)]\s*/, '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-').slice(0, 6).join('-') || 'section';
+      if (/^\d/.test(base)) base = 's-' + base;
+      let id = base, n = 2;
+      while (used.has(id) || (document.getElementById(id) && !heads.some(h => h.id === id))) id = base + '-' + n++;
+      used.add(id);
+      return id;
+    };
+    const links = [];
+    let parentLi = null;
+    heads.forEach(h => {
+      if (!h.id) h.id = slug(h.textContent.trim());
+      else used.add(h.id);
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.textContent = h.textContent.trim();
+      li.appendChild(a);
+      if (h.tagName === 'H3' && parentLi) {
+        let sub = parentLi.querySelector('ol');
+        if (!sub) { sub = document.createElement('ol'); parentLi.appendChild(sub); }
+        sub.appendChild(li);
+      } else {
+        list.appendChild(li);
+        parentLi = li;
+      }
+      links.push([h, a]);
+    });
+    list.closest('.k-toc').hidden = false;
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const limit = (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--k-nav-h')) || 72) + 120;
+      let current = null;
+      links.forEach(([h, a]) => { if (h.getBoundingClientRect().top <= limit) current = a; });
+      links.forEach(([, a]) => a === current ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    };
+    window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
+  })();
 
   // Lightbox for small images in groups (excluding full-width/landscape or single images)
   function initLightbox() {
@@ -154,10 +224,8 @@
     });
 
     // Target only small images in groups (excluding full-width/landscape or single images)
-    const galleries = document.querySelectorAll('.simple-gallery');
+    const galleries = document.querySelectorAll('.k-gallery, .k-shots');
     galleries.forEach((gallery) => {
-      if (gallery.closest('.mission')) return;
-
       const allImgs = Array.from(gallery.querySelectorAll('img'));
       const smallImgs = allImgs.filter((img) => !img.classList.contains('landscape'));
 

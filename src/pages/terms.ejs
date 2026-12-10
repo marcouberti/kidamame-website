@@ -8,11 +8,17 @@
 
         <main>
             <!-- LEGAL CONTENT -->
-            <section class="legal-content">
-                <div class="legal-container">
-                    <p class="section-label"><i class="fa-solid fa-file-contract"></i> &nbsp;<a href="/">Home</a> &gt; Terms of Service</p>
-                    <h1>Terms of Service</h1>
-                    <span class="last-updated">Last updated: October 25, 2026</span>
+            <section class="k-page-head">
+                <div class="k-wrap">
+                    <%- include('../partials/crumbs', { items: [{ label: 'Home', href: '/' }, { label: 'Terms of Service' }] }) %>
+                    <h1 class="k-h1 k-h1--page reveal d1">Terms of Service</h1>
+                    <p class="k-page-meta reveal d2">Last updated: October 25, 2026</p>
+                </div>
+            </section>
+
+            <section class="k-sec k-sec--flush-top">
+                <div class="k-wrap k-doc">
+                    <article class="k-prose legal-container">
 
                     <p>Please read these Terms of Service ("Terms") carefully before using the Kidamame website and
                         applications. Kidamame&reg; is a trademark of <strong>Marco Uberti</strong> ("we", "us").</p>
@@ -123,6 +129,8 @@
                     <h2>10. Contact Us</h2>
                     <p>If you have any questions about these Terms, feel free to contact us at
                         <a href="mailto:support@kidamame.com">support@kidamame.com</a>.</p>
+                </article>
+                    <%- include('../partials/toc') %>
                 </div>
             </section>
         </main>

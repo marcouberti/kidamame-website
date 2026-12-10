@@ -8,11 +8,17 @@
 
         <main>
             <!-- LEGAL CONTENT -->
-            <section class="legal-content">
-                <div class="legal-container">
-                    <p class="section-label"><i class="fa-solid fa-shield-halved"></i> &nbsp;<a href="/">Home</a> &gt; Privacy Policy</p>
-                    <h1>Privacy Policy</h1>
-                    <span class="last-updated">Last updated: November 28, 2026</span>
+            <section class="k-page-head">
+                <div class="k-wrap">
+                    <%- include('../partials/crumbs', { items: [{ label: 'Home', href: '/' }, { label: 'Privacy Policy' }] }) %>
+                    <h1 class="k-h1 k-h1--page reveal d1">Privacy Policy</h1>
+                    <p class="k-page-meta reveal d2">Last updated: November 28, 2026</p>
+                </div>
+            </section>
+
+            <section class="k-sec k-sec--flush-top">
+                <div class="k-wrap k-doc">
+                    <article class="k-prose legal-container">
 
                     <p>At Kidamame, your privacy and the privacy of your children are extremely important to us. This
                         Privacy Policy explains, in plain language, what information is (and is not) handled when you
@@ -196,11 +202,6 @@
                         <li><strong>Cookies:</strong> we do not use analytics, advertising, tracking, or profiling
                             cookies on our website, and we do not set any non-essential cookies. Because no tracking
                             cookies are used, we do not display a cookie consent banner.</li>
-                        <!-- Cookiebot notice (uncomment if Cookiebot is re-enabled):
-                        <li><strong>Cookies:</strong> we use a consent tool (Cookiebot) and only strictly necessary
-                            cookies. We do not use analytics, advertising, or profiling cookies. See our
-                            <a href="/cookie/">Cookie Policy</a>.</li>
-                        -->
                         <li><strong>Newsletter:</strong> we do not collect emails on our site. Subscribing redirects you
                             to Substack, which handles your data under its own
                             <a href="https://substack.com/privacy" target="_blank" rel="noopener">privacy policy</a>.
@@ -242,14 +243,6 @@
                                     <td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
                                             target="_blank" rel="noopener">Unity</a></td>
                                 </tr>
-                                <!-- Cookiebot provider row (uncomment if Cookiebot is re-enabled):
-                                <tr>
-                                    <td>Cookiebot (Usercentrics)</td>
-                                    <td>Website cookie consent</td>
-                                    <td><a href="https://www.cookiebot.com/en/privacy-policy/" target="_blank"
-                                            rel="noopener">Cookiebot</a></td>
-                                </tr>
-                                -->
                                 <tr>
                                     <td>Substack</td>
                                     <td>Newsletter (only if you choose to subscribe)</td>
@@ -277,6 +270,8 @@
                     <h2 id="contact">14. Contact Us</h2>
                     <p>For any question about this Privacy Policy or our data practices, write to us at
                         <a href="mailto:support@kidamame.com">support@kidamame.com</a>.</p>
+                </article>
+                    <%- include('../partials/toc') %>
                 </div>
             </section>
         </main>

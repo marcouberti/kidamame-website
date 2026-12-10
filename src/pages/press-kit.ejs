@@ -9,34 +9,30 @@
 
             <main>
                 <!-- LEGAL CONTENT / PRESS KIT -->
-                <section class="legal-content">
-                    <div class="legal-container">
-                        <p class="section-label"><i class="fa-regular fa-folder-open"></i> &nbsp;<a href="/">Home</a>
-                            &gt; Press Kit</p>
-                        <h1>Press Kit</h1>
+                <section class="k-page-head">
+                    <div class="k-wrap">
+                        <%- include('../partials/crumbs', { items: [{ label: 'Home', href: '/' }, { label: 'Press Kit' }] }) %>
+                        <h1 class="k-h1 k-h1--page reveal d1">Press Kit</h1>
+                        <p class="k-lead reveal d2">Welcome to the official Kidamame Press Kit. Here you can find all high-resolution logos, screenshots, videos, fact sheets, and brand assets for media, press, content creators, and promotional use.</p>
+                    </div>
+                </section>
 
-                        <p>Welcome to the official Kidamame Press Kit. Here you can find all high-resolution logos,
-                            screenshots, videos, fact sheets, and brand assets for media, press, content creators, and
-                            promotional use.</p>
+                <section class="k-sec k-sec--flush-top">
+                    <div class="k-wrap k-doc">
+                        <article class="k-prose legal-container">
 
-                        <div class="legal-highlight"
-                            style="align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;">
-                            <div
-                                style="display: flex; gap: 1.2rem; align-items: flex-start; flex: 1; min-width: 260px;">
-                                <div class="legal-highlight-icon">
-                                    <i class="fa-solid fa-file-zipper"></i>
-                                </div>
-                                <div class="legal-highlight-content">
-                                    <strong
-                                        style="font-family: var(--font-display); font-size: 1.2rem; color: var(--ink); display: block; margin-bottom: 0.25rem;">Full
-                                        Press Kit Package</strong>
-                                    <p>One convenient download with app icons, branding, screenshots, preview videos for
-                                        phones and tablets, and promotional graphics.</p>
-                                </div>
+                        <div class="legal-highlight k-press-download">
+                            <div class="legal-highlight-icon" aria-hidden="true">
+                                <i class="fa-solid fa-file-zipper"></i>
+                            </div>
+                            <div class="legal-highlight-content">
+                                <strong class="k-highlight-title">Full Press Kit Package</strong>
+                                <p>One convenient download with app icons, branding, screenshots, preview videos for
+                                    phones and tablets, and promotional graphics.</p>
                             </div>
                             <a href="https://github.com/marcouberti/kidamame-website/releases/download/1.4/Kidamame_PressKit.zip"
-                                class="btn-primary" style="white-space: nowrap; flex-shrink: 0;">
-                                <i class="fa-solid fa-download"></i>
+                                class="k-btn">
+                                <i class="fa-solid fa-download" aria-hidden="true"></i>
                                 Download Full Press Kit (ZIP)
                             </a>
                         </div>
@@ -68,8 +64,7 @@
                                     High-definition gameplay clips and preview videos formatted for phones and tablets.
                                     For easy web embedding, trailers are also available on our <a
                                         href="https://youtube.com/@Kidamame" target="_blank"
-                                        rel="noopener noreferrer"><i class="fa-brands fa-youtube"
-                                            style="color: #ff0000; margin-right: 0.2rem;"></i>YouTube channel</a>.
+                                        rel="noopener noreferrer">YouTube channel</a>.
                                 </span>
                             </li>
                             <li>
@@ -162,6 +157,8 @@
                         <p>If you're writing an article, need a review copy/promo code, want to arrange an interview, or
                             have other press inquiries, please contact us directly at <a
                                 href="mailto:info@kidamame.com">info@kidamame.com</a>.</p>
+                    </article>
+                        <%- include('../partials/toc') %>
                     </div>
                 </section>
             </main>

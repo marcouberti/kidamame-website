@@ -6,189 +6,183 @@
   keywords: home.head.keywords,
   url: canonicalUrl
 }) %>
+<%
+  const appStoreUrl = 'https://apps.apple.com/app/id6770446769';
+  const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.kidamame.discovery.app';
+%>
 
   <body>
     <%- include('../partials/new-nav') %>
 
       <main>
-        <!-- HERO: full width -->
-        <section class="hero">
+        <!-- HERO -->
+        <section class="k-hero">
+          <h1 class="k-h1"><%- home.hero.h1Html %></h1>
+          <p class="k-lead"><%= home.hero.desc %></p>
 
-          <div class="hero-bubble hero-bubble-1"></div>
-          <div class="hero-bubble hero-bubble-2"></div>
-          <div class="hero-bubble hero-bubble-3"></div>
-
-          <div class="hero-inner">
-            <div class="hero-text">
-              <div class="hero-tagline">
-                <%- home.hero.taglineHtml %>
-              </div>
-
-              <h1><%- home.hero.h1Html %></h1>
-              <p class="hero-desc"><%= home.hero.desc %></p>
-
-              <div class="hero-actions hero-actions--stores">
-                <div class="store-badges">
-                  <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
-                    <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="162" height="54" />
-                  </a>
-                  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
-                    rel="noopener noreferrer">
-                    <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="162" height="54" />
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div class="hero-visual">
-              <div class="hero-visual-box">
-                <video id="hero-video" autoplay muted loop playsinline preload="auto"
-                  poster="/images/video_poster_frame.jpeg">
-                  <source src="https://github.com/user-attachments/assets/3d27c22c-c841-4b2d-a2e1-ff8b2be3f9f3"
-                    type="video/mp4">
-                  <%= home.hero.videoFallback %>
-                </video>
-                <button type="button" class="hero-video-sound" id="hero-sound-btn"
-                  aria-label="<%= home.hero.soundToggleLabel %>" title="<%= home.hero.soundToggleLabel %>">
-                  <i class="fa-solid fa-volume-xmark"></i>
-                </button>
-              </div>
-            </div>
+          <div class="k-stores">
+            <a href="<%= appStoreUrl %>" target="_blank" rel="noopener noreferrer">
+              <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="156" height="52" />
+            </a>
+            <a href="<%= playStoreUrl %>" target="_blank" rel="noopener noreferrer">
+              <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="156" height="52" />
+            </a>
           </div>
+          <p class="k-note"><%- home.cta.note %></p>
 
+          <div class="k-hero-media">
+            <video id="hero-video" autoplay muted loop playsinline preload="auto"
+              poster="/images/video_poster_frame.jpeg">
+              <source src="https://github.com/user-attachments/assets/3d27c22c-c841-4b2d-a2e1-ff8b2be3f9f3"
+                type="video/mp4">
+              <%= home.hero.videoFallback %>
+            </video>
+            <button type="button" class="k-sound" id="hero-sound-btn"
+              aria-label="<%= home.hero.unmuteLabel %>" title="<%= home.hero.unmuteLabel %>">
+              <i class="fa-solid fa-volume-xmark" aria-hidden="true"></i>
+            </button>
+          </div>
         </section>
 
-        <!-- TRUST BAR -->
-        <div class="trust-bar" style="animation: fadeUp 0.8s 0.6s ease both;">
-          <% home.trustItems.forEach(function(item) { %>
-            <div class="trust-item">
-              <div class="trust-icon"><i class="<%= item.icon %>"></i></div>
-              <%= item.text %>
-            </div>
-          <% }); %>
+        <!-- TRUST STRIP -->
+        <div class="k-trust">
+          <div class="k-trust-row">
+            <% home.trustItems.forEach(function(item) { %>
+              <div class="k-trust-item">
+                <i class="<%= item.icon %>" aria-hidden="true"></i>
+                <span><%= item.text %></span>
+              </div>
+            <% }); %>
+          </div>
         </div>
 
         <!-- MISSION -->
-        <section class="mission" id="mission">
-          <div class="container">
-            <p class="section-label reveal"><i class="fa-solid fa-rocket"></i> &nbsp;<%= home.mission.label %></p>
-            <h2 class="section-title reveal"><%- home.mission.titleHtml %></h2>
-
-            <div class="product-simple-content reveal">
-              <p><%- home.mission.bodyHtml %></p>
-
-              <div class="simple-gallery">
-                <img src="/images/gallery/thumbs/08.webp" alt="<%= home.mission.galleryAlt %>" loading="lazy" />
-              </div>
-
-              <div class="founder-note reveal">
-                <div class="founder-note-header">
-                  <div class="founder-badge-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></div>
-                  <div>
-                    <div class="founder-note-title"><%= home.mission.founderTitle %></div>
-                    <div class="founder-note-sub"><%= home.mission.founderSub %></div>
-                  </div>
+        <section class="k-sec" id="mission">
+          <div class="k-wrap">
+            <div class="k-split">
+              <div class="reveal">
+                <p class="k-eyebrow"><%= home.mission.label %></p>
+                <h2 class="k-h2"><%- home.mission.titleHtml %></h2>
+                <div class="k-body">
+                  <p><%- home.mission.bodyHtml %></p>
                 </div>
-                <p style="font-size: 0.96rem; color: var(--ink-soft); line-height: 1.7; margin: 0;">
-                  <%= home.mission.founderQuote %>
-                </p>
-                <div class="founder-signature">
-                  <img src="/images/founder.jpeg" alt="<%= home.mission.founderAlt %>" class="founder-avatar"
-                    loading="lazy" width="60" height="60" />
-                  <div class="founder-signature-text">
+              </div>
+              <div class="k-media reveal d1">
+                <img src="/images/gallery/thumbs/08.webp" alt="<%= home.mission.galleryAlt %>" loading="lazy"
+                  width="2048" height="1152" />
+              </div>
+            </div>
+
+            <div class="k-founder reveal">
+              <div>
+                <div class="k-founder-title"><%= home.mission.founderTitle %></div>
+                <div class="k-founder-sub"><%= home.mission.founderSub %></div>
+                <div class="k-founder-sig">
+                  <img src="/images/founder.jpeg" alt="<%= home.mission.founderAlt %>" loading="lazy" width="56"
+                    height="56" />
+                  <div>
                     <strong><%= home.mission.founderName %></strong>
                     <span><%- home.mission.founderRole %></span>
                   </div>
                 </div>
               </div>
+              <blockquote class="k-quote"><%= home.mission.founderQuote %></blockquote>
             </div>
           </div>
-
         </section>
 
         <!-- PRODUCT -->
-        <section class="product" id="apps">
-          <div class="container">
-            <p class="section-label reveal"><i class="fa-solid fa-mobile-screen"></i> &nbsp;<%= home.product.label %></p>
-            <h2 class="section-title reveal"><%- home.product.titleHtml %></h2>
-
-            <div class="product-simple-content reveal">
-              <p><%- home.product.bodyHtml %></p>
-
-              <div class="simple-gallery">
-                <% home.product.screenshots.forEach(function(shot) { %>
-                  <img src="<%= shot.src %>" alt="<%= shot.alt %>" loading="lazy" />
-                <% }); %>
+        <section class="k-sec k-sec--quiet" id="apps">
+          <div class="k-wrap">
+            <div class="k-center reveal">
+              <p class="k-eyebrow"><%= home.product.label %></p>
+              <h2 class="k-h2"><%- home.product.titleHtml %></h2>
+              <div class="k-body">
+                <p><%- home.product.bodyHtml %></p>
               </div>
+            </div>
+          </div>
 
-              <div class="reveal"
-                style="text-align: center; margin-top: 3.5rem; background: var(--blue-light); padding: 2.5rem 2rem; border-radius: 20px;">
-                <h3
-                  style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--blue); margin-bottom: 0.8rem;">
-                  <%= home.product.downloadTitle %>
-                </h3>
-                <p
-                  style="font-size: 0.95rem; color: var(--ink-soft); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6;">
-                  <%= home.product.downloadDesc %>
-                </p>
-                <div class="store-badges store-badges--center">
-                  <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
-                    <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="162"
-                      height="54" loading="lazy" />
-                  </a>
-                  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
-                    rel="noopener noreferrer">
-                    <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="162"
-                      height="54" loading="lazy" />
-                  </a>
-                </div>
+          <div class="k-shots" aria-label="<%= home.product.label %>">
+            <% home.product.screenshots.forEach(function(shot) { %>
+              <img src="<%= shot.src %>" alt="<%= shot.alt %>" loading="lazy" width="1280" height="574" />
+            <% }); %>
+          </div>
+
+          <div class="k-wrap">
+            <div class="k-download reveal">
+              <div>
+                <h3><%= home.product.downloadTitle %></h3>
+                <p><%= home.product.downloadDesc %></p>
+              </div>
+              <div class="k-stores">
+                <a href="<%= appStoreUrl %>" target="_blank" rel="noopener noreferrer">
+                  <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="156"
+                    height="52" loading="lazy" />
+                </a>
+                <a href="<%= playStoreUrl %>" target="_blank" rel="noopener noreferrer">
+                  <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="156"
+                    height="52" loading="lazy" />
+                </a>
               </div>
             </div>
           </div>
         </section>
 
         <!-- VALUES -->
-        <section class="values" id="values">
-          <div class="container">
-            <p class="section-label reveal"><i class="fa-solid fa-heart"></i> &nbsp;<%= home.values.label %></p>
-            <h2 class="section-title reveal"><%- home.values.titleHtml %></h2>
-            <p class="section-sub reveal"><%= home.values.sub %></p>
-            <div class="values-grid">
-              <% home.values.cards.forEach(function(card) { %>
-                <div class="value-card reveal<%= card.delayClass %>">
-                  <div class="value-card-icon"><i class="<%= card.icon %>"></i></div>
+        <section class="k-sec k-sec--dark" id="values">
+          <div class="k-wrap">
+            <div class="k-values-head reveal">
+              <div>
+                <p class="k-eyebrow"><%= home.values.label %></p>
+                <h2 class="k-h2"><%- home.values.titleHtml %></h2>
+              </div>
+              <p><%= home.values.sub %></p>
+            </div>
+
+            <div class="k-values-grid">
+              <% home.values.cards.forEach(function(card, i) { %>
+                <div class="k-value reveal<%= card.delayClass %>">
+                  <div class="k-value-top">
+                    <div class="k-value-icon"><i class="<%= card.icon %>" aria-hidden="true"></i></div>
+                  </div>
                   <h3><%- card.title %></h3>
                   <p><%= card.text %></p>
                 </div>
               <% }); %>
             </div>
 
-            <div class="simple-gallery reveal" style="margin-top: 3.5rem;">
-              <img src="/images/main_image.webp" class="landscape" loading="lazy" alt="<%= home.values.collageAlt %>" />
+            <div class="k-collage reveal">
+              <img src="/images/main_image.webp" loading="lazy" alt="<%= home.values.collageAlt %>" width="2976"
+                height="1632" />
             </div>
-
           </div>
         </section>
 
         <!-- DOWNLOAD -->
-        <section class="cta-section" id="download">
-          <div class="container">
-            <div class="cta-inner">
-              <p class="section-label reveal"><i class="fa-solid fa-download"></i> &nbsp;<%= home.cta.label %></p>
-              <h2 class="reveal"><%= home.cta.title %></h2>
-              <p class="reveal"><%= home.cta.desc %></p>
-              <div class="store-badges store-badges--center reveal">
-                <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="162" height="54"
-                    loading="lazy" />
-                </a>
-                <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
-                  rel="noopener noreferrer">
-                  <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="162"
-                    height="54" loading="lazy" />
-                </a>
+        <section class="k-sec" id="download">
+          <div class="k-wrap">
+            <div class="k-cta-card reveal">
+              <div class="k-cta-text">
+                <p class="k-eyebrow"><%= home.cta.label %></p>
+                <h2 class="k-h2"><%= home.cta.title %></h2>
+                <p class="k-lead"><%= home.cta.desc %></p>
+                <div class="k-stores">
+                  <a href="<%= appStoreUrl %>" target="_blank" rel="noopener noreferrer">
+                    <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="156"
+                      height="52" loading="lazy" />
+                  </a>
+                  <a href="<%= playStoreUrl %>" target="_blank" rel="noopener noreferrer">
+                    <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="156"
+                      height="52" loading="lazy" />
+                  </a>
+                </div>
+                <p class="k-note"><%- home.cta.note %></p>
               </div>
-              <p class="form-note reveal"><%- home.cta.note %></p>
+              <div class="k-cta-media">
+                <img src="/images/kidamame_discovery_hero.webp" alt="Kidamame Discovery" loading="lazy" width="1920"
+                  height="1080" />
+              </div>
             </div>
           </div>
         </section>
@@ -207,17 +201,10 @@
                 e.stopPropagation();
                 video.muted = !video.muted;
                 const icon = soundBtn.querySelector('i');
-                if (icon) {
-                  if (video.muted) {
-                    icon.className = 'fa-solid fa-volume-xmark';
-                    soundBtn.setAttribute('aria-label', unmuteLabel);
-                    soundBtn.setAttribute('title', unmuteLabel);
-                  } else {
-                    icon.className = 'fa-solid fa-volume-high';
-                    soundBtn.setAttribute('aria-label', muteLabel);
-                    soundBtn.setAttribute('title', muteLabel);
-                  }
-                }
+                const label = video.muted ? unmuteLabel : muteLabel;
+                if (icon) icon.className = video.muted ? 'fa-solid fa-volume-xmark' : 'fa-solid fa-volume-high';
+                soundBtn.setAttribute('aria-label', label);
+                soundBtn.setAttribute('title', label);
               });
 
               video.addEventListener('click', function () {

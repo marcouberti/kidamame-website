@@ -14,24 +14,23 @@
 
 <% if (relatedList.length > 0) { %>
 <!-- RELATED GUIDES -->
-<div class="reveal" style="margin-top: 4rem;">
-  <div style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
-    <h3 style="font-family: var(--font-display); font-size: 1.8rem; color: var(--ink); margin: 0;"><%= ui.guideBottom.moreGuidesHeading %></h3>
-    <a href="<%= lc.guidesPath %>" style="font-size: 0.95rem; font-weight: 800; color: var(--blue);"><%= ui.guideBottom.viewAllGuides %> &rarr;</a>
+<section class="k-sec k-sec--quiet">
+  <div class="k-wrap">
+    <div class="k-group-head reveal">
+      <h2><%= ui.guideBottom.moreGuidesHeading %></h2>
+      <a href="<%= lc.guidesPath %>" class="k-link-arrow"><%= ui.guideBottom.viewAllGuides %> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="k-guide-grid">
+      <% relatedList.forEach(function(item) { %>
+        <%- include('guide-card', {
+          item: item,
+          href: lc.guidesPath + item.slug + '/',
+          moreLabel: ui.guideBottom.readGuide
+        }) %>
+      <% }); %>
+    </div>
   </div>
-  <div class="guides-grid" style="margin-top: 1.2rem;">
-    <% relatedList.forEach(function(item) { %>
-      <a href="<%= lc.guidesPath %><%= item.slug %>/" class="guide-card">
-        <div class="guide-card-top" style="margin-bottom: 0.8rem;">
-          <div class="guide-card-icon"><i class="<%= item.icon %>"></i></div>
-        </div>
-        <h3><%= item.shortTitle %></h3>
-        <p><%= item.description %></p>
-        <span class="guide-card-link"><%= ui.guideBottom.readGuide %> <i class="fa-solid fa-arrow-right"></i></span>
-      </a>
-    <% }); %>
-  </div>
-</div>
+</section>
 <% } %>
 
 <% if (currentGuide.slug) { %>

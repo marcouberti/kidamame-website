@@ -1,10 +1,26 @@
 <%
   const langCode = locals.lang || 'en';
-  const lc = locals.langConfig || { homePath: '/', discoveryPath: '/discovery/', label: 'EN' };
+  const lc = locals.langConfig || { homePath: '/', discoveryPath: '/discovery/', guidesPath: '/guides/', label: 'EN' };
   const ui = locals.ui || require('../data/ui-strings')[langCode];
   const allLangs = locals.allLangs || Object.values(require('../data/i18n').LANG_CONFIG);
   const switchUrls = locals.switchUrls || { en: '/' };
   const hasTranslations = Array.isArray(locals.alternates) && locals.alternates.length > 0;
+  const navItems = locals.isInnerPage
+    ? [
+        { href: lc.homePath, label: ui.nav.home },
+        { href: lc.discoveryPath, label: ui.nav.apps },
+        { href: lc.guidesPath, label: ui.guideBottom.guidesLabel },
+        { href: '#footer', label: ui.nav.contacts }
+      ]
+    : [
+        { href: '#mission', label: ui.nav.mission },
+        { href: lc.discoveryPath, label: ui.nav.apps },
+        { href: '#values', label: ui.nav.values },
+        { href: lc.guidesPath, label: ui.guideBottom.guidesLabel },
+        { href: '#footer', label: ui.nav.contacts }
+      ];
+  const langLinks = hasTranslations ? allLangs.filter(function(item) { return switchUrls[item.code]; }) : [];
+  const newsletterUrl = 'https://kidamame.substack.com';
 %>
 <nav id="nav" class="<% if (locals.alwaysScrolled) { %>always-scrolled scrolled<% } %>">
   <a href="<%= lc.homePath %>" class="nav-logo">
@@ -13,37 +29,50 @@
   </a>
   <% if (!locals.hideNavItems) { %>
     <ul class="nav-links">
-      <% if (locals.isInnerPage) { %>
-        <li><a href="<%= lc.homePath %>"><%= ui.nav.home %></a></li>
-        <li><a href="<%= lc.discoveryPath %>"><%= ui.nav.apps %></a></li>
-        <li><a href="#footer"><%= ui.nav.contacts %></a></li>
-        <% } else { %>
-          <li><a href="#mission"><%= ui.nav.mission %></a></li>
-          <li><a href="<%= lc.discoveryPath %>"><%= ui.nav.apps %></a></li>
-          <li><a href="#values"><%= ui.nav.values %></a></li>
-          <li><a href="#footer"><%= ui.nav.contacts %></a></li>
-          <% } %>
+      <% navItems.forEach(function(item) { %>
+        <li><a href="<%= item.href %>"><%= item.label %></a></li>
+      <% }); %>
     </ul>
     <div class="nav-right">
-      <% if (hasTranslations) { %>
+      <% if (langLinks.length) { %>
       <details class="lang-menu">
         <summary aria-label="<%= ui.nav.langSelectorAria %>">
-          <i class="fa-solid fa-globe" aria-hidden="true"></i>
           <span><%= lc.label %></span>
           <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
         </summary>
         <div class="lang-menu-panel" role="menu">
-          <% allLangs.forEach(function(item) { if (switchUrls[item.code]) { %>
+          <% langLinks.forEach(function(item) { %>
             <a href="<%= switchUrls[item.code] %>" hreflang="<%= item.code %>" role="menuitem" class="<%= item.code === langCode ? 'active' : '' %>"<% if (item.code === langCode) { %> aria-current="page"<% } %>>
               <span><%= item.nativeName %></span>
               <span class="lang-menu-code"><%= item.label %></span>
             </a>
-          <% } }); %>
+          <% }); %>
         </div>
       </details>
       <% } %>
-      <a href="https://kidamame.substack.com" target="_blank" rel="noopener noreferrer" class="nav-cta"><i
-          class="fa-regular fa-envelope"></i> <span class="nav-cta-text">Newsletter</span></a>
+      <a href="<%= newsletterUrl %>" target="_blank" rel="noopener noreferrer" class="nav-cta"><i
+          class="fa-regular fa-envelope" aria-hidden="true"></i> <span class="nav-cta-text">Newsletter</span></a>
     </div>
-    <% } %>
+
+    <!-- Mobile / tablet menu (shown below 1025px) -->
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-panel"
+      data-label-open="<%= ui.nav.menu %>" data-label-close="<%= ui.nav.closeMenu %>"><%= ui.nav.menu %></button>
+    <div class="nav-panel" id="nav-panel" hidden>
+      <ul class="nav-panel-links">
+        <% navItems.forEach(function(item) { %>
+          <li><a href="<%= item.href %>"><%= item.label %></a></li>
+        <% }); %>
+      </ul>
+      <% if (langLinks.length) { %>
+        <div class="nav-panel-langs" aria-label="<%= ui.nav.langSelectorAria %>">
+          <% langLinks.forEach(function(item) { %>
+            <a href="<%= switchUrls[item.code] %>" hreflang="<%= item.code %>" lang="<%= item.code %>" title="<%= item.nativeName %>"
+              class="<%= item.code === langCode ? 'active' : '' %>"<% if (item.code === langCode) { %> aria-current="page"<% } %>><%= item.label %></a>
+          <% }); %>
+        </div>
+      <% } %>
+      <a href="<%= newsletterUrl %>" target="_blank" rel="noopener noreferrer" class="nav-cta nav-panel-cta"><i
+          class="fa-regular fa-envelope" aria-hidden="true"></i> Newsletter</a>
+    </div>
+  <% } %>
 </nav>

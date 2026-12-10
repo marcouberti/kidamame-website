@@ -1,0 +1,12 @@
+<div class="k-cta-card reveal">
+  <div class="k-cta-text">
+    <% if (locals.eyebrow) { %><p class="k-eyebrow"><%= eyebrow %></p><% } %>
+    <h2 class="k-h2"><%= title %></h2>
+    <p class="k-lead"><%= desc %></p>
+    <%- include('store-badges', { appleAlt: appleAlt, googleAlt: googleAlt, lazy: true }) %>
+    <% if (locals.note) { %><p class="k-note"><%- note %></p><% } %>
+  </div>
+  <div class="k-cta-media">
+    <img src="<%= image %>" alt="<%= imageAlt %>" loading="lazy" width="1920" height="1080" />
+  </div>
+</div>

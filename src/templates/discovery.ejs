@@ -10,224 +10,205 @@
   <body>
     <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
 
-      <main style="background: var(--white);">
-        <!-- PRODUCT -->
-        <section class="product" id="apps" style="padding-top: 8rem;">
-          <div class="container">
-            <p class="section-label reveal">
-              <i class="fa-solid fa-mobile-screen"></i> &nbsp;<a href="<%= langConfig.homePath %>"><%= ui.nav.home %></a> &gt; <%= page.breadcrumbApps %>
-            </p>
-            <h1 class="section-title reveal d1"><%- page.h1Html %></h1>
+      <main>
+        <!-- PAGE HEAD -->
+        <section class="k-page-head">
+          <div class="k-wrap">
+            <%- include('../partials/crumbs', { items: [
+              { label: ui.nav.home, href: langConfig.homePath },
+              { label: page.breadcrumbApps }
+            ] }) %>
+            <h1 class="k-h1 k-h1--page reveal d1"><%- page.h1Html %></h1>
+            <p class="k-lead reveal d2"><%- page.leadHtml %></p>
+            <div class="reveal d3">
+              <%- include('../partials/store-badges', { appleAlt: page.storeBadges.appleAlt, googleAlt: page.storeBadges.googleAlt }) %>
+              <p class="k-note"><%= page.downloadBox.desc %></p>
+            </div>
+          </div>
+        </section>
 
-            <div class="product-simple-content">
-              <p class="reveal d2"><%- page.leadHtml %></p>
+        <div class="k-pad">
+          <div class="k-wrap">
+            <figure class="k-figure k-figure--hero reveal">
+              <img src="/images/kidamame_discovery_hero.webp" alt="<%= page.heroAlt %>" fetchpriority="high" width="1920"
+                height="1080" />
+            </figure>
+          </div>
+        </div>
 
-              <div class="simple-gallery reveal d3">
-                <img src="/images/kidamame_discovery_hero.webp" class="landscape" alt="<%= page.heroAlt %>"
-                  fetchpriority="high" />
-              </div>
-
-              <div class="reveal"
-                style="text-align: center; margin-top: 2rem; margin-bottom: 2.5rem; background: var(--blue-light); padding: 2rem; border-radius: 20px;">
-                <h2
-                  style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--blue); margin-bottom: 0.8rem;">
-                  <%= page.downloadBox.title %>
-                </h2>
-                <p
-                  style="font-size: 0.95rem; color: var(--ink-soft); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6;">
-                  <%= page.downloadBox.desc %>
-                </p>
-                <div class="store-badges store-badges--center">
-                  <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
-                    <img src="/images/apple_store_badge.webp" alt="<%= page.storeBadges.appleAlt %>" width="162" height="54" />
-                  </a>
-                  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
-                    rel="noopener noreferrer">
-                    <img src="/images/google_play_badge.webp" alt="<%= page.storeBadges.googleAlt %>" width="162" height="54" />
-                  </a>
-                </div>
-              </div>
-
-              <!-- AT-A-GLANCE SPECS FOR PARENTS & AI SEARCH (GEO) -->
-              <ul class="specs-glance-grid reveal" role="list" aria-label="<%= page.specsAriaLabel %>">
-                <% page.specs.forEach(function(spec) { %>
-                  <li class="spec-pill-card">
-                    <div class="spec-pill-icon" aria-hidden="true"><i class="<%= spec.icon %>"></i></div>
-                    <div class="spec-pill-text">
-                      <strong><%- spec.title %></strong>
-                      <span><%- spec.subtitle %></span>
-                    </div>
-                  </li>
-                <% }); %>
-              </ul>
-
-              <% page.sections.forEach(function(sec) { %>
-                <div class="reveal" style="margin-top: 2.5rem;">
-                  <h2
-                    style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 1rem; color: var(--ink);">
-                    <%- sec.titleHtml %>
-                  </h2>
-                  <p><%- sec.bodyHtml %></p>
-                </div>
-
-                <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-                  <% sec.gallery.forEach(function(img) { %>
-                    <img src="<%= img.src %>" alt="<%= img.alt %>" loading="lazy" />
-                  <% }); %>
-                </div>
-              <% }); %>
-
-              <div class="promise-block reveal"
-                style="background: var(--amber-soft); padding: 3rem; border-radius: 20px; border: 1px solid rgba(245, 165, 42, 0.2); margin-top: 4rem; margin-bottom: 2.5rem;">
-                <div style="display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.5rem;">
-                  <div
-                    style="width: 50px; height: 50px; flex-shrink: 0; border-radius: 12px; background: var(--amber); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.4rem;">
-                    <i class="fa-solid fa-shield-halved"></i>
+        <!-- AT-A-GLANCE SPECS FOR PARENTS & AI SEARCH (GEO) -->
+        <section class="k-sec k-sec--tight">
+          <div class="k-wrap">
+            <ul class="k-specs reveal" role="list" aria-label="<%= page.specsAriaLabel %>">
+              <% page.specs.forEach(function(spec) { %>
+                <li>
+                  <div class="k-specs-icon" aria-hidden="true"><i class="<%= spec.icon %>"></i></div>
+                  <div>
+                    <strong><%- spec.title %></strong>
+                    <span><%- spec.subtitle %></span>
                   </div>
-                  <h2
-                    style="font-family: var(--font-display); font-size: clamp(1.5rem, 5vw, 1.8rem); line-height: 1.2; color: var(--ink); margin: 0;">
-                    <%= page.promise.title %>
-                  </h2>
+                </li>
+              <% }); %>
+            </ul>
+          </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap">
+            <% page.sections.forEach(function(sec, i) { %>
+              <div class="k-feature">
+                <div class="k-feature-head reveal">
+                  <div>
+                    <h2 class="k-h3"><%- sec.titleHtml %></h2>
+                  </div>
+                  <div class="k-body">
+                    <p><%- sec.bodyHtml %></p>
+                  </div>
                 </div>
-                <p style="margin-bottom: 0;"><%- page.promise.bodyHtml %></p>
-              </div>
-
-              <div class="simple-gallery reveal" style="margin-top: 2.5rem; margin-bottom: 2.5rem;">
-                <img src="/images/gallery/thumbs/08.webp" class="landscape" alt="<%= page.promise.galleryAlt %>"
-                  loading="lazy" />
-              </div>
-
-              <!-- FAQ SECTION -->
-              <div class="faq-section reveal" style="margin-top: 4rem; margin-bottom: 4rem;">
-                <h2
-                  style="font-family: var(--font-display); font-size: 1.8rem; color: var(--ink); margin-bottom: 2rem; text-align: center;">
-                  <%= page.faqTitle %>
-                </h2>
-
-                <div class="faq-list" style="display: flex; flex-direction: column; gap: 1rem;">
-                  <% page.faqs.forEach(function(item) { %>
-                    <details name="discovery-faq"
-                      style="background: white; border: 1.5px solid rgba(58, 158, 228, 0.15); border-radius: 12px; padding: 1.2rem 1.5rem; cursor: pointer;">
-                      <summary
-                        style="font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center;">
-                        <%= item.q %>
-                        <i class="fa-solid fa-chevron-down" style="color: var(--blue); font-size: 0.9rem;"></i>
-                      </summary>
-                      <p style="margin-top: 1rem; color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 0;">
-                        <%- item.aHtml %>
-                      </p>
-                    </details>
+                <div class="k-gallery reveal">
+                  <% sec.gallery.forEach(function(img) { %>
+                    <img src="<%= img.src %>" alt="<%= img.alt %>" loading="lazy" width="1280" height="574" />
                   <% }); %>
                 </div>
               </div>
+            <% }); %>
+          </div>
+        </section>
 
-              <!-- STRUCTURED DATA: MOBILE APPLICATION, BREADCRUMBS & FAQ -->
-              <%
-                const siteBase = 'https://www.kidamame.com';
-                const homeFullUrl = siteBase + langConfig.homePath;
-                const stripHtml = (s) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-                const faqEntities = page.faqs.map(function(f) {
-                  return {
-                    '@type': 'Question',
-                    name: f.q,
-                    acceptedAnswer: {
-                      '@type': 'Answer',
-                      text: stripHtml(f.aHtml)
-                    }
-                  };
-                });
-                const schemaGraph = {
-                  '@context': 'https://schema.org',
-                  '@graph': [
-                    {
-                      '@type': 'BreadcrumbList',
-                      itemListElement: [
-                        {
-                          '@type': 'ListItem',
-                          position: 1,
-                          name: 'Home',
-                          item: homeFullUrl
-                        },
-                        {
-                          '@type': 'ListItem',
-                          position: 2,
-                          name: 'Kidamame Discovery',
-                          item: canonicalUrl
-                        }
-                      ]
-                    },
-                    {
-                      '@type': 'MobileApplication',
-                      name: 'Kidamame Discovery',
-                      operatingSystem: 'iOS, iPadOS, Android',
-                      applicationCategory: 'EducationalApplication',
-                      applicationSubCategory: page.schema.subCategory,
-                      url: canonicalUrl,
-                      sameAs: [
-                        'https://apps.apple.com/app/id6770446769',
-                        'https://play.google.com/store/apps/details?id=com.kidamame.discovery.app'
-                      ],
-                      image: 'https://www.kidamame.com/images/kidamame_discovery_hero.webp',
-                      screenshot: [
-                        'https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_7.jpeg',
-                        'https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_12.jpeg',
-                        'https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_21.jpeg',
-                        'https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_27.jpeg'
-                      ],
-                      description: page.schema.description,
-                      inLanguage: page.schema.inLanguage,
-                      featureList: page.schema.featureList,
-                      audience: {
-                        '@type': 'PeopleAudience',
-                        suggestedMinAge: 4,
-                        suggestedMaxAge: 10
-                      },
-                      author: {
-                        '@type': 'Organization',
-                        name: 'Kidamame',
-                        url: homeFullUrl
-                      },
-                      offers: {
-                        '@type': 'Offer',
-                        price: '0',
-                        priceCurrency: page.schema.priceCurrency,
-                        description: page.schema.offerDescription
-                      }
-                    },
-                    {
-                      '@type': 'FAQPage',
-                      mainEntity: faqEntities
-                    }
-                  ]
-                };
-              %>
-              <script type="application/ld+json">
-                <%- JSON.stringify(schemaGraph, null, 2) %>
-              </script>
+        <!-- PROMISE -->
+        <section class="k-sec k-sec--dark">
+          <div class="k-wrap">
+            <div class="k-promise">
+              <div class="reveal">
+                <div class="k-promise-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+                <h2 class="k-h3"><%= page.promise.title %></h2>
+                <p><%- page.promise.bodyHtml %></p>
+              </div>
+              <figure class="k-figure reveal d1">
+                <img src="/images/gallery/thumbs/08.webp" alt="<%= page.promise.galleryAlt %>" loading="lazy"
+                  width="2048" height="1152" />
+              </figure>
+            </div>
+          </div>
+        </section>
 
-              <div class="reveal"
-                style="text-align: center; margin-top: 3.5rem; background: var(--blue-light); padding: 2.5rem 2rem; border-radius: 20px;">
-                <h2
-                  style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--blue); margin-bottom: 0.8rem;">
-                  <%= page.downloadBox.title %>
-                </h2>
-                <p
-                  style="font-size: 0.95rem; color: var(--ink-soft); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.6;">
-                  <%= page.downloadBox.desc %>
-                </p>
-                <div class="store-badges store-badges--center">
-                  <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
-                    <img src="/images/apple_store_badge.webp" alt="<%= page.storeBadges.appleAlt %>" width="162"
-                      height="54" loading="lazy" />
-                  </a>
-                  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank"
-                    rel="noopener noreferrer">
-                    <img src="/images/google_play_badge.webp" alt="<%= page.storeBadges.googleAlt %>" width="162"
-                      height="54" loading="lazy" />
-                  </a>
-                </div>
+        <!-- FAQ SECTION -->
+        <section class="k-sec">
+          <div class="k-wrap">
+            <div class="k-faq">
+              <div class="k-faq-head reveal">
+                <h2 class="k-h2"><%= page.faqTitle %></h2>
+              </div>
+              <div class="k-faq-list reveal d1">
+                <% page.faqs.forEach(function(item) { %>
+                  <details name="discovery-faq">
+                    <summary><%= item.q %></summary>
+                    <p class="k-faq-a"><%- item.aHtml %></p>
+                  </details>
+                <% }); %>
               </div>
             </div>
+          </div>
+        </section>
+
+        <!-- STRUCTURED DATA: MOBILE APPLICATION, BREADCRUMBS & FAQ -->
+        <%
+          const siteBase = 'https://www.kidamame.com';
+          const homeFullUrl = siteBase + langConfig.homePath;
+          const stripHtml = (s) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+          const faqEntities = page.faqs.map(function(f) {
+            return {
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: stripHtml(f.aHtml)
+              }
+            };
+          });
+          const schemaGraph = {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: homeFullUrl
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: 'Kidamame Discovery',
+                    item: canonicalUrl
+                  }
+                ]
+              },
+              {
+                '@type': 'MobileApplication',
+                name: 'Kidamame Discovery',
+                operatingSystem: 'iOS, iPadOS, Android',
+                applicationCategory: 'EducationalApplication',
+                applicationSubCategory: page.schema.subCategory,
+                url: canonicalUrl,
+                sameAs: [
+                  'https://apps.apple.com/app/id6770446769',
+                  'https://play.google.com/store/apps/details?id=com.kidamame.discovery.app'
+                ],
+                image: 'https://www.kidamame.com/images/kidamame_discovery_hero.webp',
+                screenshot: [
+                  'https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_7.jpeg',
+                  'https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_12.jpeg',
+                  'https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_21.jpeg',
+                  'https://www.kidamame.com/images/screenshots/phone/kidamame_discovery_screenshot_27.jpeg'
+                ],
+                description: page.schema.description,
+                inLanguage: page.schema.inLanguage,
+                featureList: page.schema.featureList,
+                audience: {
+                  '@type': 'PeopleAudience',
+                  suggestedMinAge: 4,
+                  suggestedMaxAge: 10
+                },
+                author: {
+                  '@type': 'Organization',
+                  name: 'Kidamame',
+                  url: homeFullUrl
+                },
+                offers: {
+                  '@type': 'Offer',
+                  price: '0',
+                  priceCurrency: page.schema.priceCurrency,
+                  description: page.schema.offerDescription
+                }
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: faqEntities
+              }
+            ]
+          };
+        %>
+        <script type="application/ld+json">
+          <%- JSON.stringify(schemaGraph, null, 2) %>
+        </script>
+
+        <!-- DOWNLOAD -->
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap">
+            <%- include('../partials/cta-card', {
+              eyebrow: null,
+              title: page.downloadBox.title,
+              desc: page.downloadBox.desc,
+              note: null,
+              appleAlt: page.storeBadges.appleAlt,
+              googleAlt: page.storeBadges.googleAlt,
+              image: '/images/gallery/thumbs/amazon_forest.webp',
+              imageAlt: ''
+            }) %>
           </div>
         </section>
       </main>

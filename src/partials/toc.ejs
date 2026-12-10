@@ -1,0 +1,8 @@
+<%
+  const tocUi = locals.ui || require('../data/ui-strings')[locals.lang || 'en'];
+  const tocLabel = tocUi.guideBottom.onThisPage;
+%>
+<aside class="k-toc" aria-label="<%= tocLabel %>" hidden>
+  <p class="k-toc-title"><%= tocLabel %></p>
+  <ol class="k-toc-list" data-toc></ol>
+</aside>

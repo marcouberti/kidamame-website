@@ -8,11 +8,17 @@
 
         <main>
             <!-- LEGAL CONTENT -->
-            <section class="legal-content">
-                <div class="legal-container">
-                    <p class="section-label"><i class="fa-solid fa-cookie-bite"></i> &nbsp;<a href="/">Home</a> &gt; Cookie Policy</p>
-                    <h1>Cookie Policy</h1>
-                    <span class="last-updated">Last updated: November 28, 2026</span>
+            <section class="k-page-head">
+                <div class="k-wrap">
+                    <%- include('../partials/crumbs', { items: [{ label: 'Home', href: '/' }, { label: 'Cookie Policy' }] }) %>
+                    <h1 class="k-h1 k-h1--page reveal d1">Cookie Policy</h1>
+                    <p class="k-page-meta reveal d2">Last updated: November 28, 2026</p>
+                </div>
+            </section>
+
+            <section class="k-sec k-sec--flush-top">
+                <div class="k-wrap k-doc">
+                    <article class="k-prose legal-container">
 
                     <p>This Cookie Policy explains what cookies are and how Kidamame approaches them on our website.</p>
 
@@ -26,24 +32,11 @@
                         (kidamame.com) does not use analytics, advertising, tracking, or profiling cookies, and we do
                         not set any non-essential cookies. Because no tracking cookies are used, we do not display a
                         cookie consent banner.</p>
-                    <!-- Cookiebot banner notice (uncomment if Cookiebot is re-enabled):
-                    <p>When you visit our website, you may encounter a cookie consent banner (provided by Cookiebot). We
-                        use this for legal compliance and to respect your tracking preferences. By default, no
-                        non-essential cookies are loaded
-                        unless requested by third-party embedded content or unless you explicitly give your consent.</p>
-                    -->
 
                     <h2>3. Types of Cookies</h2>
                     <p>We do not set analytics, advertising, or profiling cookies of any kind. Only strictly necessary
                         technical mechanisms required by your web browser or hosting provider to deliver pages securely
                         may operate when you browse our website.</p>
-                    <!-- Strictly necessary Cookiebot description (uncomment if Cookiebot is re-enabled):
-                    <ul>
-                        <li><strong>Strictly Necessary Cookies:</strong> These are cookies that are required for the
-                            operation of our website. They include, for example, cookies that enable basic functions
-                            like page navigation and cookie consent preferences.</li>
-                    </ul>
-                    -->
 
                     <h2>4. Our Educational Apps</h2>
                     <p>Our educational apps designed for children (such as <strong>Kidamame Discovery</strong>) are
@@ -55,23 +48,12 @@
                     <h2>5. Browser Controls</h2>
                     <p>Most web browsers allow you to inspect, block, or delete cookies at any time through their
                         privacy and security settings.</p>
-                    <!-- Cookiebot preference management & declaration (uncomment if Cookiebot is re-enabled):
-                    <h2>5. Managing Your Preferences</h2>
-                    <p>You can manage your cookie preferences at any time through the cookie consent banner on our
-                        website or by adjusting the settings in your web browser. Most browsers allow you to control
-                        cookies through their settings preferences.</p>
 
-                    <h2>6. Cookie Declaration</h2>
-                    <p>The following table lists the cookies currently in use on our website, their purpose, and their
-                        duration. This list is automatically updated by Cookiebot.</p>
-                    <script id="CookieDeclaration"
-                        src="https://consent.cookiebot.com/8b9ca4b0-be72-4a83-ba31-a58229109c03/cd.js"
-                        type="text/javascript" async></script>
-                    -->
-
-                    <h2 style="margin-top: 3rem;">6. Contact Us</h2>
+                    <h2>6. Contact Us</h2>
                     <p>If you have any questions about our Cookie Policy, please contact us at <a
                             href="mailto:support@kidamame.com">support@kidamame.com</a>.</p>
+                </article>
+                    <%- include('../partials/toc') %>
                 </div>
             </section>
         </main>

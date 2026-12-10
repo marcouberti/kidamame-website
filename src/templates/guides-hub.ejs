@@ -10,41 +10,59 @@
   <body>
     <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
 
-      <main style="background: var(--white);">
-        <section class="product" style="padding-top: 8rem;">
-          <div class="container">
-            <p class="section-label reveal">
-              <i class="fa-solid fa-book-open"></i> &nbsp;<a href="<%= langConfig.homePath %>"><%= hub.homeLabel %></a> &gt; <%= hub.breadcrumbLabel %>
-            </p>
-            <h1 class="section-title reveal d1"><%- hub.h1Html %></h1>
+      <main>
+        <section class="k-page-head">
+          <div class="k-wrap">
+            <%- include('../partials/crumbs', { items: [
+              { label: hub.homeLabel, href: langConfig.homePath },
+              { label: hub.breadcrumbLabel }
+            ] }) %>
+            <h1 class="k-h1 k-h1--page reveal d1"><%- hub.h1Html %></h1>
+            <p class="k-lead reveal d2"><%- hub.leadHtml %></p>
+          </div>
+        </section>
 
-            <div class="product-simple-content">
-              <p class="reveal d2"><%- hub.leadHtml %></p>
+        <div class="k-pad">
+          <div class="k-wrap">
+            <figure class="k-figure k-figure--hero reveal">
+              <img src="<%= hub.heroImage %>" alt="<%= hub.heroAlt %>" width="1920" height="1080" />
+            </figure>
+          </div>
+        </div>
 
-              <div class="simple-gallery reveal">
-                <img src="<%= hub.heroImage %>" class="landscape" alt="<%= hub.heroAlt %>" loading="lazy" />
-              </div>
-
-              <% hub.groups.forEach(function(grp, gIdx) { %>
-                <div class="reveal" style="margin-top: <%= gIdx === 0 ? '3rem' : '4rem' %>;">
-                  <h2 style="font-family: var(--font-display); font-size: 1.8rem; margin-top: 0; margin-bottom: 0.6rem; color: var(--ink);">
-                    <%- grp.heading %>
-                  </h2>
-                  <div class="guides-grid" style="margin-top: 1.5rem;">
-                    <% (locals.guides || []).filter(function(g) { return g.group === grp.key; }).forEach(function(item) { %>
-                      <a href="<%= langConfig.guidesPath %><%= item.slug %>/" class="guide-card">
-                        <div class="guide-card-top" style="margin-bottom: 0.9rem;">
-                          <div class="guide-card-icon"><i class="<%= item.icon %>"></i></div>
-                        </div>
-                        <h3><%= item.shortTitle %></h3>
-                        <p><%= item.description %></p>
-                        <span class="guide-card-link"><%= hub.readGuideLabel %> <i class="fa-solid fa-arrow-right"></i></span>
-                      </a>
-                    <% }); %>
-                  </div>
+        <section class="k-sec k-sec--tight">
+          <div class="k-wrap">
+            <% hub.groups.forEach(function(grp) { %>
+              <div class="k-group">
+                <div class="k-group-head reveal">
+                  <h2><%- grp.heading %></h2>
                 </div>
-              <% }); %>
-            </div>
+                <div class="k-guide-grid">
+                  <% (locals.guides || []).filter(function(g) { return g.group === grp.key; }).forEach(function(item) { %>
+                    <%- include('../partials/guide-card', {
+                      item: item,
+                      href: langConfig.guidesPath + item.slug + '/',
+                      moreLabel: hub.readGuideLabel
+                    }) %>
+                  <% }); %>
+                </div>
+              </div>
+            <% }); %>
+          </div>
+        </section>
+
+        <section class="k-sec k-sec--flush-top" id="download">
+          <div class="k-wrap">
+            <%- include('../partials/cta-card', {
+              eyebrow: null,
+              title: ui.downloadCard.title,
+              desc: ui.downloadCard.desc,
+              note: null,
+              appleAlt: ui.downloadCard.appleAlt,
+              googleAlt: ui.downloadCard.googleAlt,
+              image: '/images/gallery/thumbs/amazon_forest.webp',
+              imageAlt: ''
+            }) %>
           </div>
         </section>
       </main>
