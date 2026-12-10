@@ -337,7 +337,7 @@
   }
 
   .k-h1 {
-    font-size: clamp(44px, 7.2vw, 96px);
+    font-size: clamp(44px, 10vw, 96px);
     line-height: 0.98;
     letter-spacing: -0.045em;
   }
@@ -954,11 +954,29 @@
   .k-hero .k-h1 {
     max-width: 19ch;
     margin: 0 auto;
+    font-weight: 700;
+  }
+
+  /* Hand-set line breaks in the copy: used on desktop only, so the headline is a compact 3-line block */
+  .k-h1 .k-br {
+    display: none;
+  }
+
+  @media (min-width: 1025px) {
+    .k-hero .k-h1 {
+      max-width: none;
+    }
+
+    .k-h1 .k-br {
+      display: inline;
+    }
   }
 
   .k-hero .k-lead {
-    max-width: 620px;
-    margin: 28px auto 0;
+    max-width: 640px;
+    margin: 32px auto 0;
+    font-size: clamp(18px, 1.6vw, 22px);
+    color: rgba(15, 27, 38, 0.78);
   }
 
   .k-hero .k-stores {
@@ -2421,7 +2439,14 @@
     }
 
     .k-hero {
-      padding-top: 120px;
+      padding-top: 112px;
+    }
+
+    /* Phone: let the headline fill the width, it is the first thing people see */
+    .k-hero .k-h1 {
+      font-size: clamp(40px, 13.5vw, 64px);
+      line-height: 0.96;
+      letter-spacing: -0.05em;
     }
 
     .k-hero-media,

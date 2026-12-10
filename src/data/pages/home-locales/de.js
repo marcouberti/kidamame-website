@@ -12,7 +12,7 @@ module.exports = {
     googleAlt: 'Jetzt bei Google Play'
   },
   hero: {
-    h1Html: 'Sichere, ruhige Welten zum&nbsp;<span>Entdecken</span> und&nbsp;<span>Staunen.</span>',
+    h1Html: 'Sichere, ruhige Welten <br class="k-br">zum&nbsp;<span>Entdecken</span> <br class="k-br">und&nbsp;<span>Staunen.</span>',
     desc: 'Ruhige, liebevoll illustrierte Apps, die Freude an Natur und Wissenschaft wecken. Von Eltern gemacht, damit Kinder nicht am Bildschirm kleben bleiben.',
     videoFallback: 'Dein Browser unterstützt das Video-Tag nicht.',
     soundToggleLabel: 'Ton ein- oder ausschalten',

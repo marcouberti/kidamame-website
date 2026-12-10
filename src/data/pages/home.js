@@ -13,7 +13,7 @@ module.exports = {
       googleAlt: 'Get it on Google Play'
     },
     hero: {
-      h1Html: 'Safe, quiet spaces for&nbsp;kids to&nbsp;<span>explore</span> and&nbsp;<span>learn.</span>',
+      h1Html: 'Safe, quiet spaces <br class="k-br">for&nbsp;kids to&nbsp;<span>explore</span> <br class="k-br">and&nbsp;<span>learn.</span>',
       desc: 'Calm, beautifully illustrated apps that spark a love for nature and science. Made by parents, built to be put down.',
       videoFallback: 'Your browser does not support the video tag.',
       soundToggleLabel: 'Toggle sound',
@@ -87,7 +87,7 @@ module.exports = {
       googleAlt: 'Disponibile su Google Play'
     },
     hero: {
-      h1Html: 'Spazi sicuri e&nbsp;sereni dove&nbsp;i&nbsp;bambini <span>esplorano</span> e&nbsp;<span>imparano.</span>',
+      h1Html: 'Spazi sicuri e&nbsp;sereni <br class="k-br">dove&nbsp;i&nbsp;bambini <br class="k-br"><span>esplorano</span> e&nbsp;<span>imparano.</span>',
       desc: 'App tranquille e splendidamente illustrate che fanno nascere l\'amore per la natura e la scienza. Create da genitori, pensate per non tenere i bambini incollati allo schermo.',
       videoFallback: 'Il tuo browser non supporta il tag video.',
       soundToggleLabel: 'Attiva o disattiva audio',
