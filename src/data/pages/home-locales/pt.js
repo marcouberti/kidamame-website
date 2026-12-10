@@ -41,7 +41,7 @@ module.exports = {
   product: {
     label: 'Nossos apps',
     titleHtml: 'Conheça o <em>Kidamame Discovery</em>',
-    bodyHtml: 'Bem-vindo ao <strong>Kidamame Discovery</strong>, nosso mundo interativo tranquilo criado para famílias. Baseado nos <strong>princípios Montessori</strong>, oferece tempo de tela construtivo para crianças de 4 a 10 anos, sem pressa nem pontuações. Ao tocar em cada animal ou planta, sons reais e fichas "Você sabia?" ganham vida. Por funcionar <strong>100% offline sem internet</strong>, é ideal para voos e viagens. <strong>Sem anúncios. Sem rastreamento. Sem assinaturas.</strong> <a href="/pt/discovery/" style="color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">Saiba mais sobre o Kidamame Discovery.</a>',
+    bodyHtml: 'Bem-vindo ao <strong>Kidamame Discovery</strong>, nosso mundo interativo tranquilo criado para famílias. Baseado nos <strong>princípios Montessori</strong>, oferece tempo de tela construtivo para crianças de 4 a 10 anos, sem pressa nem pontuações. Ao tocar em cada animal ou planta, sons reais e fichas "Você sabia?" ganham vida. Por funcionar <strong>100% offline sem internet</strong>, é ideal para voos e viagens. <strong>Sem anúncios. Sem rastreamento. Sem assinaturas.</strong> <a href="/pt/discovery/">Saiba mais sobre o Kidamame Discovery.</a>',
     screenshots: [
       { src: '/images/screenshots/phone/kidamame_discovery_screenshot_25.jpeg', alt: 'Lupa no urso-pardo nos Alpes abrindo ficha educativa sobre a natureza.' },
       { src: '/images/screenshots/phone/kidamame_discovery_screenshot_16.jpeg', alt: 'Ficha ilustrada de zebra e filhote na savana africana.' },

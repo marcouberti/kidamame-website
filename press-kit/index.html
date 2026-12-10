@@ -189,6 +189,12 @@
     --k-radius: 24px;
     --k-nav-h: 72px;
     --k-fs-sub: clamp(28px, 3vw, 38px);
+    /* Type scale: use these instead of raw pixel values */
+    --k-fs-body: 18px;      /* paragraphs, prose, FAQ answers */
+    --k-fs-card: 16px;      /* short descriptions inside cards and grids */
+    --k-fs-meta: 14px;      /* notes, breadcrumbs, dates, table headers */
+    --k-fs-title-sm: 22px;  /* small card titles, prose h3 */
+    --k-fs-title: clamp(22px, 2.2vw, 28px); /* app cards, download cards */
 
     /* Legacy aliases (still referenced by inline styles in localized copy) */
     --blue: var(--k-accent-deep);
@@ -209,7 +215,7 @@
     font-family: var(--k-font);
     background: var(--k-bg);
     color: var(--k-ink);
-    font-size: 18px;
+    font-size: var(--k-fs-body);
     line-height: 1.55;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
@@ -354,7 +360,7 @@
   }
 
   .k-body p {
-    font-size: 18px;
+    font-size: var(--k-fs-body);
     line-height: 1.65;
     color: var(--k-muted);
     text-wrap: pretty;
@@ -365,17 +371,8 @@
     font-weight: 600;
   }
 
-  .k-body a,
-  .k-lead a {
-    color: var(--k-ink) !important;
-    font-weight: 600 !important;
-    text-decoration: underline;
-    text-decoration-thickness: 1.5px;
-    text-underline-offset: 4px;
-  }
-
   .k-note {
-    font-size: 14px;
+    font-size: var(--k-fs-meta);
     color: var(--k-muted);
   }
 
@@ -1057,14 +1054,14 @@
   }
 
   .k-founder-title {
-    font-size: 22px;
+    font-size: var(--k-fs-title-sm);
     font-weight: 600;
     letter-spacing: -0.02em;
     line-height: 1.2;
   }
 
   .k-founder-sub {
-    font-size: 15px;
+    font-size: var(--k-fs-card);
     color: var(--k-muted);
     margin-top: 6px;
   }
@@ -1085,13 +1082,13 @@
 
   .k-founder-sig strong {
     display: block;
-    font-size: 16px;
+    font-size: var(--k-fs-card);
     font-weight: 600;
   }
 
   .k-founder-sig span {
     display: block;
-    font-size: 14px;
+    font-size: var(--k-fs-meta);
     color: var(--k-muted);
   }
 
@@ -1176,7 +1173,7 @@
   }
 
   .k-download h3 {
-    font-size: clamp(24px, 2.2vw, 30px);
+    font-size: var(--k-fs-title);
     font-weight: 600;
     letter-spacing: -0.03em;
     line-height: 1.15;
@@ -1185,7 +1182,7 @@
 
   .k-download p {
     color: var(--k-muted);
-    font-size: 17px;
+    font-size: var(--k-fs-body);
     max-width: 560px;
   }
 
@@ -1201,8 +1198,8 @@
     margin-bottom: clamp(48px, 6vw, 80px);
   }
 
-  .k-values-head p {
-    font-size: 17px;
+  .k-values-head p:not(.k-eyebrow) {
+    font-size: var(--k-fs-body);
     line-height: 1.65;
     color: var(--k-on-dark-muted);
     text-wrap: pretty;
@@ -1246,7 +1243,7 @@
   }
 
   .k-value h3 {
-    font-size: 22px;
+    font-size: var(--k-fs-title-sm);
     font-weight: 600;
     letter-spacing: -0.02em;
     line-height: 1.2;
@@ -1254,7 +1251,7 @@
   }
 
   .k-value p {
-    font-size: 16px;
+    font-size: var(--k-fs-card);
     line-height: 1.6;
     color: var(--k-on-dark-muted);
   }
@@ -1346,7 +1343,7 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 8px;
-    font-size: 14px;
+    font-size: var(--k-fs-meta);
     font-weight: 500;
     color: var(--k-muted);
     margin-bottom: 28px;
@@ -1372,7 +1369,7 @@
 
   .k-page-meta {
     margin-top: 24px;
-    font-size: 15px;
+    font-size: var(--k-fs-meta);
     color: var(--k-subtle);
   }
 
@@ -1391,7 +1388,7 @@
     overflow-y: auto;
     padding-left: 24px;
     border-left: 1px solid var(--k-line);
-    font-size: 14px;
+    font-size: var(--k-fs-meta);
     line-height: 1.4;
   }
 
@@ -1467,7 +1464,7 @@
 
   .k-specs strong {
     display: block;
-    font-size: 17px;
+    font-size: var(--k-fs-body);
     font-weight: 600;
     letter-spacing: -0.01em;
     line-height: 1.3;
@@ -1475,7 +1472,7 @@
 
   .k-specs span {
     display: block;
-    font-size: 15px;
+    font-size: var(--k-fs-card);
     color: var(--k-muted);
     line-height: 1.5;
     margin-top: 4px;
@@ -1495,7 +1492,7 @@
   }
 
   .k-feature-head .k-body p {
-    font-size: 17px;
+    font-size: var(--k-fs-body);
   }
 
   /* Callout (promise) */
@@ -1523,7 +1520,7 @@
   }
 
   .k-promise p {
-    font-size: 17px;
+    font-size: var(--k-fs-body);
     line-height: 1.65;
     color: var(--k-on-dark-muted);
   }
@@ -1565,7 +1562,7 @@
     align-items: center;
     gap: 24px;
     padding: 24px 0;
-    font-size: 19px;
+    font-size: 20px;
     font-weight: 600;
     letter-spacing: -0.01em;
     line-height: 1.35;
@@ -1608,7 +1605,7 @@
 
   .k-faq-list .k-faq-a {
     padding: 0 56px 28px 0;
-    font-size: 17px;
+    font-size: var(--k-fs-body);
     line-height: 1.65;
     color: var(--k-muted);
   }
@@ -1616,12 +1613,6 @@
   .k-faq-a strong {
     color: var(--k-ink);
     font-weight: 600;
-  }
-
-  .k-faq-a a {
-    color: var(--k-ink) !important;
-    text-decoration: underline;
-    text-underline-offset: 3px;
   }
 
   /* Download card (compact, used in articles) */
@@ -1638,7 +1629,7 @@
   }
 
   .k-dl-card h3 {
-    font-size: clamp(22px, 2.2vw, 28px) !important;
+    font-size: var(--k-fs-title) !important;
     font-weight: 600;
     letter-spacing: -0.03em;
     line-height: 1.15;
@@ -1647,7 +1638,7 @@
   }
 
   .k-dl-card p {
-    font-size: 16px !important;
+    font-size: var(--k-fs-card) !important;
     line-height: 1.55 !important;
     color: rgba(15, 27, 38, 0.8) !important;
     margin: 0 !important;
@@ -1723,7 +1714,7 @@
   }
 
   .k-guide-card h3 {
-    font-size: 20px;
+    font-size: var(--k-fs-title-sm);
     font-weight: 600;
     letter-spacing: -0.02em;
     line-height: 1.25;
@@ -1731,7 +1722,7 @@
   }
 
   .k-guide-card p {
-    font-size: 15px;
+    font-size: var(--k-fs-card);
     line-height: 1.55;
     color: var(--k-muted);
     margin-bottom: 24px;
@@ -1746,7 +1737,7 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    font-size: 14px;
+    font-size: var(--k-fs-meta);
     font-weight: 600;
   }
 
@@ -1761,7 +1752,7 @@
 
   /* ── Prose (guides, legal) ── */
   .k-prose {
-    font-size: 18px;
+    font-size: var(--k-fs-body);
     line-height: 1.7;
     color: var(--k-muted);
   }
@@ -1792,7 +1783,7 @@
 
   .k-prose h3 {
     scroll-margin-top: calc(var(--k-nav-h) + 96px);
-    font-size: 22px;
+    font-size: var(--k-fs-title-sm);
     font-weight: 600;
     letter-spacing: -0.02em;
     line-height: 1.25;
@@ -1805,8 +1796,12 @@
     font-weight: 600;
   }
 
-  .k-prose a:not(.k-btn):not(.btn-primary):not(.k-guide-card):not(.k-crumb) {
-    color: var(--k-ink) !important;
+  /* One style for every link inside running text */
+  .k-prose a:not(.k-btn):not(.btn-primary):not(.k-guide-card):not(.k-crumb),
+  .k-body a,
+  .k-lead a,
+  .k-faq-a a {
+    color: var(--k-ink);
     font-weight: 500;
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -1815,7 +1810,10 @@
     transition: text-decoration-color .2s;
   }
 
-  .k-prose a:not(.k-btn):not(.btn-primary):not(.k-guide-card):not(.k-crumb):hover {
+  .k-prose a:not(.k-btn):not(.btn-primary):not(.k-guide-card):not(.k-crumb):hover,
+  .k-body a:hover,
+  .k-lead a:hover,
+  .k-faq-a a:hover {
     text-decoration-color: var(--k-ink);
   }
 
@@ -1881,7 +1879,7 @@
 
   .last-updated {
     display: block;
-    font-size: 14px;
+    font-size: var(--k-fs-meta);
     color: var(--k-subtle);
     margin-top: 16px !important;
   }
@@ -1933,7 +1931,7 @@
   .guide-table thead th {
     padding-top: 18px;
     padding-bottom: 14px;
-    font-size: 14px;
+    font-size: var(--k-fs-meta);
     font-weight: 600;
     letter-spacing: -0.005em;
     color: var(--k-ink);
@@ -2053,7 +2051,7 @@
 
   .app-review-card h3 {
     margin-top: 0 !important;
-    font-size: clamp(22px, 2.2vw, 28px);
+    font-size: var(--k-fs-title);
     letter-spacing: -0.03em;
     line-height: 1.15;
   }
@@ -2087,13 +2085,13 @@
 
   .legal-highlight-content p {
     margin: 0;
-    font-size: 17px;
+    font-size: var(--k-fs-body);
     line-height: 1.6;
   }
 
   .legal-highlight-content strong.k-highlight-title {
     display: block;
-    font-size: 20px;
+    font-size: var(--k-fs-title-sm);
     letter-spacing: -0.02em;
     margin-bottom: 4px;
   }
@@ -2115,7 +2113,7 @@
     border-radius: 18px;
     background: var(--k-surface);
     border: 1px solid var(--k-line);
-    font-size: 15px;
+    font-size: var(--k-fs-card);
     line-height: 1.55;
     display: flex;
     flex-direction: column;
@@ -2139,7 +2137,7 @@
 
   .legal-glance li strong {
     display: block;
-    font-size: 16px;
+    font-size: var(--k-fs-card);
     margin-bottom: 4px;
   }
 
@@ -2166,7 +2164,7 @@
   }
 
   .legal-table th {
-    font-size: 13px;
+    font-size: var(--k-fs-meta);
     font-weight: 600;
     color: var(--k-ink);
     background: var(--k-bg-quiet);
@@ -2201,7 +2199,7 @@
   }
 
   .press-fact-item dd {
-    font-size: 16px;
+    font-size: var(--k-fs-card);
     font-weight: 600;
     color: var(--k-ink);
     line-height: 1.4;
@@ -2224,7 +2222,7 @@
 
   .press-copy-card p {
     margin: 0;
-    font-size: 17px;
+    font-size: var(--k-fs-body);
     line-height: 1.65;
     color: var(--k-ink);
   }
@@ -2395,10 +2393,7 @@
   @media (max-width: 640px) {
     :root {
       --k-nav-h: 64px;
-    }
-
-    body {
-      font-size: 17px;
+      --k-fs-body: 17px;
     }
 
     .nav-logo img {
@@ -2491,16 +2486,12 @@
     }
 
     .k-faq-list summary {
-      font-size: 17px;
+      font-size: 18px;
       padding: 20px 0;
     }
 
     .k-faq-list .k-faq-a {
       padding-right: 0;
-    }
-
-    .k-prose {
-      font-size: 17px;
     }
 
     .legal-highlight {

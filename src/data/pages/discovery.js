@@ -95,7 +95,7 @@ module.exports = {
       },
       {
         q: 'Can I share my purchase across my family\'s devices (iOS and Android)?',
-        aHtml: 'On <strong>iOS and iPadOS</strong>, your purchase is shared automatically across your family\'s devices via <strong>Apple Family Sharing</strong>. On <strong>Android</strong>, however, Google Play does not allow in-app purchases to be shared through Google Play Family Library. The same applies to sharing between <strong>Apple and Android</strong> devices, as Apple and Google manage store purchases separately (and for your privacy, we never ask you to create a Kidamame user account or store personal data on external servers). In either case, whether you want to share your purchase across multiple Android devices or between Apple and Android, just write to us at <a href="mailto:support@kidamame.com" style="color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">support@kidamame.com</a> and Marco will gladly help you unlock it for free on your other devices!'
+        aHtml: 'On <strong>iOS and iPadOS</strong>, your purchase is shared automatically across your family\'s devices via <strong>Apple Family Sharing</strong>. On <strong>Android</strong>, however, Google Play does not allow in-app purchases to be shared through Google Play Family Library. The same applies to sharing between <strong>Apple and Android</strong> devices, as Apple and Google manage store purchases separately (and for your privacy, we never ask you to create a Kidamame user account or store personal data on external servers). In either case, whether you want to share your purchase across multiple Android devices or between Apple and Android, just write to us at <a href="mailto:support@kidamame.com">support@kidamame.com</a> and Marco will gladly help you unlock it for free on your other devices!'
       },
       {
         q: 'Is the app completely offline?',
@@ -111,7 +111,7 @@ module.exports = {
       },
       {
         q: 'Do you plan to add more biomes or scenes?',
-        aHtml: 'We might add one or two scenes, but it\'s not guaranteed. Because our app is completely offline and all content is included in your download, we have strict storage limits to keep the app size manageable. It\'s possible we will release new biomes as separate "chapters" in new apps. Subscribe to our <a href="https://kidamame.substack.com/subscribe" target="_blank" rel="noopener noreferrer" style="color: var(--blue); font-weight: 700;">newsletter</a> to stay updated on future releases!'
+        aHtml: 'We might add one or two scenes, but it\'s not guaranteed. Because our app is completely offline and all content is included in your download, we have strict storage limits to keep the app size manageable. It\'s possible we will release new biomes as separate "chapters" in new apps. Subscribe to our <a href="https://kidamame.substack.com/subscribe" target="_blank" rel="noopener noreferrer">newsletter</a> to stay updated on future releases!'
       },
       {
         q: 'What is the recommended age for the app?',
@@ -234,7 +234,7 @@ module.exports = {
       },
       {
         q: 'Posso condividere l\'acquisto sui dispositivi della mia famiglia (iOS e Android)?',
-        aHtml: 'Su <strong>iOS e iPadOS</strong> l\'acquisto viene condiviso automaticamente con la famiglia tramite <strong>In famiglia di Apple</strong>. Su <strong>Android</strong>, invece, Google Play non consente la condivisione degli acquisti in-app tramite Raccolta di famiglia, e lo stesso vale tra dispositivi Apple e Android (perché gli store sono separati e non ti chiediamo un account Kidamame). In entrambi i casi scrivici a <a href="mailto:support@kidamame.com" style="color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">support@kidamame.com</a> e Marco ti aiuterà volentieri a sbloccarla gratis sugli altri dispositivi di famiglia!'
+        aHtml: 'Su <strong>iOS e iPadOS</strong> l\'acquisto viene condiviso automaticamente con la famiglia tramite <strong>In famiglia di Apple</strong>. Su <strong>Android</strong>, invece, Google Play non consente la condivisione degli acquisti in-app tramite Raccolta di famiglia, e lo stesso vale tra dispositivi Apple e Android (perché gli store sono separati e non ti chiediamo un account Kidamame). In entrambi i casi scrivici a <a href="mailto:support@kidamame.com">support@kidamame.com</a> e Marco ti aiuterà volentieri a sbloccarla gratis sugli altri dispositivi di famiglia!'
       },
       {
         q: 'L\'app funziona completamente offline?',
@@ -250,7 +250,7 @@ module.exports = {
       },
       {
         q: 'Aggiungerete altri biomi o scene in futuro?',
-        aHtml: 'Potremmo aggiungere una o due scene, ma non è garantito: proprio perché l\'app è 100% offline e contiene già tutti i contenuti al download, dobbiamo contenere lo spazio occupato sul dispositivo. È più probabile che futuri biomi diventino nuovi capitoli dedicati. Iscriviti alla nostra <a href="https://kidamame.substack.com/subscribe" target="_blank" rel="noopener noreferrer" style="color: var(--blue); font-weight: 700;">newsletter</a> per restare aggiornato!'
+        aHtml: 'Potremmo aggiungere una o due scene, ma non è garantito: proprio perché l\'app è 100% offline e contiene già tutti i contenuti al download, dobbiamo contenere lo spazio occupato sul dispositivo. È più probabile che futuri biomi diventino nuovi capitoli dedicati. Iscriviti alla nostra <a href="https://kidamame.substack.com/subscribe" target="_blank" rel="noopener noreferrer">newsletter</a> per restare aggiornato!'
       },
       {
         q: 'Qual è l\'età consigliata per l\'app?',

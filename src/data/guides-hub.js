@@ -9,7 +9,7 @@ module.exports = {
     homeLabel: 'Home',
     breadcrumbLabel: 'Guides',
     h1Html: 'Thoughtful guides to <em>calm, quality</em> screen time',
-    leadHtml: 'Finding digital spaces you can genuinely trust is hard. As the parents and independent creators behind <strong><a href="/discovery/" style="color: var(--blue); text-decoration: underline; text-underline-offset: 3px;">Kidamame Discovery</a></strong>, we created these guides to help families navigate children\'s apps, focusing on Montessori principles, nature discovery, travel-ready offline play, privacy, and fair pricing without subscription fatigue.',
+    leadHtml: 'Finding digital spaces you can genuinely trust is hard. As the parents and independent creators behind <strong><a href="/discovery/">Kidamame Discovery</a></strong>, we created these guides to help families navigate children\'s apps, focusing on Montessori principles, nature discovery, travel-ready offline play, privacy, and fair pricing without subscription fatigue.',
     heroImage: '/images/guides/australia_empty.jpeg',
     heroAlt: 'Panoramic view of the Australian Outback biome in Kidamame Discovery with red rock landscapes and native wildlife.',
     groups: [
@@ -26,7 +26,7 @@ module.exports = {
     homeLabel: 'Home',
     breadcrumbLabel: 'Guide',
     h1Html: 'Guide pratiche per un uso <em>sereno e di qualità</em> dello schermo',
-    leadHtml: 'Trovare app di cui fidarsi davvero non è facile. Da genitori e creatori indipendenti di <strong><a href="/it/discovery/" style="color: var(--blue); text-decoration: underline; text-underline-offset: 3px;">Kidamame Discovery</a></strong>, abbiamo raccolto qui le nostre guide per aiutarti a orientarti tra le app per bambini, puntando su metodo Montessori, scoperta della natura, gioco offline in viaggio, calma e niente pubblicità né abbonamenti.',
+    leadHtml: 'Trovare app di cui fidarsi davvero non è facile. Da genitori e creatori indipendenti di <strong><a href="/it/discovery/">Kidamame Discovery</a></strong>, abbiamo raccolto qui le nostre guide per aiutarti a orientarti tra le app per bambini, puntando su metodo Montessori, scoperta della natura, gioco offline in viaggio, calma e niente pubblicità né abbonamenti.',
     heroImage: '/images/guides/australia_empty.jpeg',
     heroAlt: 'Vista panoramica dell\'Outback Australiano in Kidamame Discovery con rocce rosse e fauna selvatica.',
     groups: [
@@ -43,7 +43,7 @@ module.exports = {
     homeLabel: 'Accueil',
     breadcrumbLabel: 'Guides',
     h1Html: 'Guides pratiques pour un temps d\'écran <em>calme et de qualité</em>',
-    leadHtml: 'Trouver des espaces numériques dignes de confiance est difficile. En tant que parents et créateurs indépendants de <strong><a href="/fr/discovery/" style="color: var(--blue); text-decoration: underline; text-underline-offset: 3px;">Kidamame Discovery</a></strong>, nous avons rédigé ces guides axés sur l\'esprit Montessori, la nature, le mode hors ligne en voyage et la vie privée sans abonnement.',
+    leadHtml: 'Trouver des espaces numériques dignes de confiance est difficile. En tant que parents et créateurs indépendants de <strong><a href="/fr/discovery/">Kidamame Discovery</a></strong>, nous avons rédigé ces guides axés sur l\'esprit Montessori, la nature, le mode hors ligne en voyage et la vie privée sans abonnement.',
     heroImage: '/images/guides/australia_empty.jpeg',
     heroAlt: 'Vue panoramique de l\'Outback australien dans Kidamame Discovery avec paysages rouges et faune locale.',
     groups: [
@@ -60,7 +60,7 @@ module.exports = {
     homeLabel: 'Startseite',
     breadcrumbLabel: 'Ratgeber',
     h1Html: 'Praxisnahe Ratgeber für <em>ruhige, sinnvolle</em> Bildschirmzeit',
-    leadHtml: 'Vertrauenswürdige digitale Räume für Kinder zu finden ist schwer. Als Eltern und unabhängiges Studio hinter <strong><a href="/de/discovery/" style="color: var(--blue); text-decoration: underline; text-underline-offset: 3px;">Kidamame Discovery</a></strong> teilen wir hier ehrliche Empfehlungen rund um Montessori, Naturwissen, Offline-Reisen, Datenschutz und faire Einmalkäufe.',
+    leadHtml: 'Vertrauenswürdige digitale Räume für Kinder zu finden ist schwer. Als Eltern und unabhängiges Studio hinter <strong><a href="/de/discovery/">Kidamame Discovery</a></strong> teilen wir hier ehrliche Empfehlungen rund um Montessori, Naturwissen, Offline-Reisen, Datenschutz und faire Einmalkäufe.',
     heroImage: '/images/guides/australia_empty.jpeg',
     heroAlt: 'Panoramablick auf das Australische Outback in Kidamame Discovery mit roten Felsen und Wildtieren.',
     groups: [
@@ -77,7 +77,7 @@ module.exports = {
     homeLabel: 'Inicio',
     breadcrumbLabel: 'Guías',
     h1Html: 'Guías prácticas para pantallas <em>tranquilas y de calidad</em>',
-    leadHtml: 'Encontrar espacios digitales fiables no es fácil. Como padres y creadores independientes de <strong><a href="/es/discovery/" style="color: var(--blue); text-decoration: underline; text-underline-offset: 3px;">Kidamame Discovery</a></strong>, reunimos estas guías enfocadas en Montessori, naturaleza real, viajes offline, privacidad y pagos únicos sin suscripciones.',
+    leadHtml: 'Encontrar espacios digitales fiables no es fácil. Como padres y creadores independientes de <strong><a href="/es/discovery/">Kidamame Discovery</a></strong>, reunimos estas guías enfocadas en Montessori, naturaleza real, viajes offline, privacidad y pagos únicos sin suscripciones.',
     heroImage: '/images/guides/australia_empty.jpeg',
     heroAlt: 'Vista panorámica del Outback australiano en Kidamame Discovery con paisajes rojos y fauna.',
     groups: [
@@ -94,7 +94,7 @@ module.exports = {
     homeLabel: 'Início',
     breadcrumbLabel: 'Guias',
     h1Html: 'Guias práticos para telas <em>calmas e de qualidade</em>',
-    leadHtml: 'Encontrar espaços digitais confiáveis é difícil. Como pais e criadores independentes do <strong><a href="/pt/discovery/" style="color: var(--blue); text-decoration: underline; text-underline-offset: 3px;">Kidamame Discovery</a></strong>, criamos estes guias focados em Montessori, natureza real, viagens offline, privacidade e compra única sem assinaturas.',
+    leadHtml: 'Encontrar espaços digitais confiáveis é difícil. Como pais e criadores independentes do <strong><a href="/pt/discovery/">Kidamame Discovery</a></strong>, criamos estes guias focados em Montessori, natureza real, viagens offline, privacidade e compra única sem assinaturas.',
     heroImage: '/images/guides/australia_empty.jpeg',
     heroAlt: 'Vista panorâmica do Outback australiano no Kidamame Discovery com fauna nativa.',
     groups: [

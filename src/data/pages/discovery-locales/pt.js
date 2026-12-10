@@ -83,7 +83,7 @@ module.exports = {
     { q: 'O Kidamame Discovery tem anúncios?', aHtml: 'Não. É 100% livre de anúncios para oferecer calma e concentração total às crianças.' },
     { q: 'Precisa de assinatura e o que vem no teste grátis?', aHtml: 'Sem assinaturas, nunca. O primeiro bioma inteiro (Alpes) é gratuito e uma única compra libera os 6 biomas e ~400 fatos para sempre.' },
     { q: 'Como funcionam a proteção de compras e a privacidade?', aHtml: 'A compra única fica atrás de um Controle dos Pais. Não pedimos conta, não coletamos dados pessoais e não há rastreadores.' },
-    { q: 'Posso compartilhar nos aparelhos da família (iOS e Android)?', aHtml: 'No iOS/iPadOS a Apple compartilha automaticamente em família. No Android ou entre Apple e Android escreva para <a href="mailto:support@kidamame.com" style="color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">support@kidamame.com</a> e o Marco ajuda grátis.' },
+    { q: 'Posso compartilhar nos aparelhos da família (iOS e Android)?', aHtml: 'No iOS/iPadOS a Apple compartilha automaticamente em família. No Android ou entre Apple e Android escreva para <a href="mailto:support@kidamame.com">support@kidamame.com</a> e o Marco ajuda grátis.' },
     { q: 'O aplicativo funciona totalmente offline?', aHtml: 'Sim! Internet só é necessária para baixar ou desbloquear; depois tudo roda 100% offline em modo avião.' },
     { q: 'Quantas horas de exploração oferece?', aHtml: 'Cerca de 30 minutos calmos por bioma (cerca de 3 horas no total lendo tudo), além de infinitas revisitas livres.' },
     { q: 'Existem quebra-cabeças com tempo ou fases travadas?', aHtml: 'Não. Exploração aberta estilo Montessori sem relógios nem placares.' },
