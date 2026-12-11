@@ -12,8 +12,8 @@ module.exports = {
     googleAlt: 'Disponible sur Google Play'
   },
   hero: {
-    h1Html: 'Des espaces calmes et&nbsp;sûrs <br class="k-br">qui invitent les enfants <br class="k-br">à&nbsp;<span>explorer</span> le monde <br class="k-br"><span>au-delà de l’écran.</span>',
-    desc: 'Des applications calmes et joliment illustrées, créées par des parents pour éveiller l\'amour de la nature et des sciences.',
+    h1Html: 'Des espaces calmes <br class="k-br">et sûrs pour&nbsp;<span>explorer</span> <br class="k-br">et&nbsp;<span>apprendre.</span>',
+    desc: 'Des applications calmes et joliment illustrées qui éveillent l\'amour de la nature et des sciences, et donnent envie aux enfants de découvrir le monde au-delà de l\'écran.',
     videoFallback: 'Votre navigateur ne prend pas en charge la lecture vidéo.',
     soundToggleLabel: 'Activer ou couper le son',
     unmuteLabel: 'Activer le son',

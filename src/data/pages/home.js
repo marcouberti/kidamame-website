@@ -13,8 +13,8 @@ module.exports = {
       googleAlt: 'Get it on Google Play'
     },
     hero: {
-      h1Html: 'Safe, quiet spaces <br class="k-br">that inspire kids to&nbsp;<span>explore</span> <br class="k-br">the world <span>beyond the&nbsp;screen.</span>',
-      desc: 'Calm, beautifully illustrated apps made by parents to spark a love for nature and science.',
+      h1Html: 'Safe, quiet spaces <br class="k-br">for&nbsp;kids to&nbsp;<span>explore</span> <br class="k-br">and&nbsp;<span>learn.</span>',
+      desc: 'Calm, beautifully illustrated apps that spark a love for nature and science, and inspire kids to discover the world beyond the screen.',
       videoFallback: 'Your browser does not support the video tag.',
       soundToggleLabel: 'Toggle sound',
       unmuteLabel: 'Unmute sound',
@@ -87,8 +87,8 @@ module.exports = {
       googleAlt: 'Disponibile su Google Play'
     },
     hero: {
-      h1Html: 'Spazi sicuri e&nbsp;sereni <br class="k-br">che ispirano i&nbsp;bambini <br class="k-br">a&nbsp;<span>esplorare</span> il mondo <br class="k-br"><span>oltre lo&nbsp;schermo.</span>',
-      desc: 'App tranquille e splendidamente illustrate, create da genitori per far nascere l\'amore per la natura e la scienza.',
+      h1Html: 'Spazi sicuri e&nbsp;sereni <br class="k-br">dove&nbsp;i&nbsp;bambini <br class="k-br"><span>esplorano</span> e&nbsp;<span>imparano.</span>',
+      desc: 'App tranquille e splendidamente illustrate che fanno nascere l\'amore per la natura e la scienza, e ispirano i bambini a scoprire il mondo oltre lo schermo.',
       videoFallback: 'Il tuo browser non supporta il tag video.',
       soundToggleLabel: 'Attiva o disattiva audio',
       unmuteLabel: 'Attiva audio',
