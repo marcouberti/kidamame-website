@@ -1069,7 +1069,7 @@
    * Full-bleed hero: the HD illustration runs edge to edge under the nav.
    * Desktop: copy is centred low, over the open meadow between the bear (left) and the fox (right);
    * only a warm fade at the bottom, so the sky, mountains and animals keep their colours.
-   * Tablet/phone (see the 860px and 640px blocks): picture on top, copy below on the meadow colour.
+   * Tablet/phone: the same full-screen layout, with a taller fade behind the copy (860px and 640px blocks).
    */
   /* The hero starts at the very top of the page: the transparent nav floats over the sky */
   .k-hero {
@@ -1097,6 +1097,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    /* Always centred; narrow screens crop both sides evenly */
     object-position: 50% 62%;
     transform-origin: 50% 62%;
     animation: k-drift 30s ease-in-out infinite alternate;
@@ -1166,39 +1167,20 @@
     color: rgba(255, 255, 255, 0.8);
   }
 
-  /* Tablets and phones: stack the picture above the copy instead of covering the animals */
+  /* Tablets and phones: same full-screen picture as desktop; a taller fade keeps the longer copy readable */
   @media (max-width: 860px) {
     .k-hero-stage {
-      display: block;
-      height: auto;
-      min-height: 0;
-      max-height: none;
-      background: linear-gradient(to bottom, #B05A58, #9A4856);
-    }
-
-    .k-hero-art {
-      position: relative;
-      inset: auto;
-      display: block;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      /* Melt the bottom of the picture into the meadow colour behind the copy */
-      -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent);
-      mask-image: linear-gradient(to bottom, #000 78%, transparent);
+      min-height: 600px;
     }
 
     .k-hero-scrim {
-      display: none;
+      background: linear-gradient(to top, rgba(70, 22, 30, 0.8) 0%, rgba(70, 22, 30, 0.5) 40%, rgba(70, 22, 30, 0) 66%);
     }
 
     .k-hero-content {
       max-width: 640px;
       margin: 0 auto;
-      padding: 8px var(--k-gutter) 48px;
-    }
-
-    .k-hero .k-h1 {
-      text-shadow: none;
+      padding-bottom: 40px;
     }
   }
 
@@ -2757,14 +2739,8 @@
       font-size: 19px;
     }
 
-    /* Phone: a taller crop keeps the bear and the fox at the edges of the picture */
-    .k-hero-art {
-      aspect-ratio: 4 / 3;
-      object-position: 50% 62%;
-    }
-
     .k-hero-content {
-      padding: 4px 20px 40px;
+      padding: 0 20px 32px;
     }
 
     .k-hero .k-h1 {
