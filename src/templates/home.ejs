@@ -12,18 +12,14 @@
 %>
 
   <body>
-    <%- include('../partials/new-nav') %>
+    <%- include('../partials/new-nav', { overHero: true }) %>
 
       <main>
         <!-- HERO -->
         <section class="k-hero">
           <div class="k-hero-stage">
-            <video id="hero-video" autoplay muted loop playsinline preload="auto"
-              poster="/images/video_poster_frame.jpeg">
-              <source src="https://github.com/user-attachments/assets/3d27c22c-c841-4b2d-a2e1-ff8b2be3f9f3"
-                type="video/mp4">
-              <%= home.hero.videoFallback %>
-            </video>
+            <img class="k-hero-art" src="/images/alps_HD.webp" alt="" width="4096" height="2304"
+              fetchpriority="high" decoding="async" />
             <div class="k-hero-scrim" aria-hidden="true"></div>
 
             <div class="k-hero-content">
@@ -41,10 +37,6 @@
               <p class="k-note"><%- home.cta.note %></p>
             </div>
 
-            <button type="button" class="k-sound" id="hero-sound-btn"
-              aria-label="<%= home.hero.unmuteLabel %>" title="<%= home.hero.unmuteLabel %>">
-              <i class="fa-solid fa-volume-xmark" aria-hidden="true"></i>
-            </button>
           </div>
         </section>
 
@@ -72,8 +64,8 @@
                 </div>
               </div>
               <div class="k-media reveal d1">
-                <img src="/images/gallery/thumbs/08.webp" alt="<%= home.mission.galleryAlt %>" loading="lazy"
-                  width="2048" height="1152" />
+                <img src="/images/guides/australia_empty.jpeg" alt="<%= home.mission.galleryAlt %>" loading="lazy"
+                  width="1920" height="1080" />
               </div>
             </div>
 

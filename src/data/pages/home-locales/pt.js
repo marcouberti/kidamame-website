@@ -30,7 +30,7 @@ module.exports = {
     label: 'Nossa missão',
     titleHtml: 'Um tempo de tela <em>que realmente vale a pena</em>',
     bodyHtml: '<strong>Somos um pequeno estúdio independente, de pais para pais</strong>. Criamos aplicativos calmos, offline e sem anúncios pensados para <strong>crianças de 4 a 10 anos</strong> e suas famílias. Nosso objetivo é simples: desacelerar e redescobrir juntos a alegria da curiosidade pela natureza e pela ciência.',
-    galleryAlt: 'Vista panorâmica do bioma dos Alpes no Kidamame Discovery com fauna de montanha e pinheiros.',
+    galleryAlt: 'O bioma do Outback australiano no Kidamame Discovery ao pôr do sol, com um canguru, uma equidna e Uluru ao fundo.',
     founderTitle: 'Por que criamos o Kidamame',
     founderSub: 'Uma nota pessoal de um pai para outros pais',
     founderQuote: 'Como pai, eu ficava frustrado procurando espaços digitais em que pudesse realmente confiar: apps que não hiperestimulassem meu filho com prêmios piscantes, não interrompessem a brincadeira com anúncios e não cobrassem assinaturas mensais caras. Criei o Kidamame para construir a janela ilustrada e calma para a natureza que eu queria para minha própria família: 100% offline, privada e inspiradora para sair e explorar o mundo lá fora.',

@@ -89,7 +89,9 @@
 <script>
   const nav = document.getElementById('nav');
   if (nav && !nav.classList.contains('always-scrolled')) {
-    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60));
+    const syncNav = () => nav.classList.toggle('scrolled', window.scrollY > 60);
+    syncNav();
+    window.addEventListener('scroll', syncNav, { passive: true });
   }
 
   // Mobile / tablet menu
@@ -100,7 +102,7 @@
     const setOpen = open => {
       panel.hidden = !open;
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.textContent = open ? toggle.dataset.labelClose : toggle.dataset.labelOpen;
+      toggle.setAttribute('aria-label', open ? toggle.dataset.labelClose : toggle.dataset.labelOpen);
       nav.classList.toggle('menu-open', open);
       document.documentElement.classList.toggle('nav-locked', open);
     };

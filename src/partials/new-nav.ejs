@@ -22,7 +22,7 @@
   const langLinks = hasTranslations ? allLangs.filter(function(item) { return switchUrls[item.code]; }) : [];
   const newsletterUrl = 'https://kidamame.substack.com';
 %>
-<nav id="nav" class="<% if (locals.alwaysScrolled) { %>always-scrolled scrolled<% } %>">
+<nav id="nav" class="<% if (locals.alwaysScrolled) { %>always-scrolled scrolled<% } %><% if (locals.overHero) { %> over-hero<% } %>">
   <a href="<%= lc.homePath %>" class="nav-logo">
     <img src="/images/k.png" alt="Kidamame logo" />
     <span class="nav-logo-text">Kidamame<sup>&reg;</sup></span>
@@ -56,7 +56,9 @@
 
     <!-- Mobile / tablet menu (shown below 1025px) -->
     <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-panel"
-      data-label-open="<%= ui.nav.menu %>" data-label-close="<%= ui.nav.closeMenu %>"><%= ui.nav.menu %></button>
+      aria-label="<%= ui.nav.menu %>" data-label-open="<%= ui.nav.menu %>" data-label-close="<%= ui.nav.closeMenu %>">
+      <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span></span>
+    </button>
     <div class="nav-panel" id="nav-panel" hidden>
       <ul class="nav-panel-links">
         <% navItems.forEach(function(item) { %>

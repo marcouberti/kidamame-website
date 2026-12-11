@@ -30,7 +30,7 @@ module.exports = {
     label: 'Unsere Mission',
     titleHtml: 'Sinnvolle <em>Bildschirmzeit</em> für Familien',
     bodyHtml: '<strong>Wir sind ein kleines unabhängiges Studio von Eltern für Eltern</strong>. Wir entwickeln ruhige, werbefreie und 100% offline nutzbare <strong>Apps für Kinder von 4 bis 10 Jahren</strong>. Unser Ziel ist einfach: gemeinsam innehalten und Neugier an Natur und Forschung ohne Reizüberflutung wecken.',
-    galleryAlt: 'Panoramablick auf das Alpen-Biom in Kidamame Discovery mit Bergtieren, Kiefern und kleinem Entdecker.',
+    galleryAlt: 'Das australische Outback-Biom in Kidamame Discovery im Sonnenuntergang, mit Känguru, Ameisenigel und dem Uluru in der Ferne.',
     founderTitle: 'Warum wir Kidamame gegründet haben',
     founderSub: 'Eine persönliche Nachricht von einem Vater an Eltern',
     founderQuote: 'Als Vater war ich zunehmend frustriert bei der Suche nach digitalen Räumen, denen ich wirklich vertrauen konnte: Apps ohne grelle Belohnungsschleifen, ohne Werbeunterbrechungen und ohne teure Monatsabos. Ich habe Kidamame gegründet, um das ruhige, liebevoll illustrierte Naturfenster zu bauen, das ich mir für meine eigene Familie gewünscht habe: 100% offline, datensparsam und eine Einladung, draußen gemeinsam weiterzuentdecken.',
