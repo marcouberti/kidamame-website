@@ -523,6 +523,50 @@
     background: transparent;
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
+    border-bottom-color: transparent;
+  }
+
+  /* Over the hero the nav turns white, on a soft warm veil that fades out below the bar.
+     Scrolling or opening the menu brings back the cream bar with ink text (and the ink X). */
+  #nav.over-hero:not(.scrolled):not(.menu-open)::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 -90px 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(to bottom, rgba(70, 22, 30, 0.30), rgba(70, 22, 30, 0.12) 45%, rgba(70, 22, 30, 0));
+  }
+
+  #nav.over-hero:not(.scrolled):not(.menu-open) .nav-logo-text,
+  #nav.over-hero:not(.scrolled):not(.menu-open) .nav-links a,
+  #nav.over-hero:not(.scrolled):not(.menu-open) .lang-menu summary,
+  #nav.over-hero:not(.scrolled):not(.menu-open) .nav-toggle {
+    color: #fff;
+  }
+
+  #nav.over-hero:not(.scrolled):not(.menu-open) .nav-links a:hover,
+  #nav.over-hero:not(.scrolled):not(.menu-open) .lang-menu summary:hover {
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  #nav.over-hero:not(.scrolled):not(.menu-open) .nav-cta {
+    background: #fff;
+    color: var(--k-ink);
+  }
+
+  #nav.over-hero:not(.scrolled):not(.menu-open) .nav-cta:hover {
+    background: rgba(255, 255, 255, 0.86);
+  }
+
+  #nav.over-hero:not(.scrolled):not(.menu-open) .lang-menu summary:focus-visible,
+  #nav.over-hero:not(.scrolled):not(.menu-open) .nav-toggle:focus-visible {
+    outline-color: #fff;
+  }
+
+  @media (hover: hover) {
+    #nav.over-hero:not(.scrolled):not(.menu-open) .nav-toggle:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
   }
 
 
@@ -548,6 +592,7 @@
     font-weight: 700;
     letter-spacing: -0.02em;
     color: var(--k-ink);
+    transition: color .3s;
   }
 
   .nav-logo-text sup {
@@ -712,7 +757,7 @@
     background: transparent;
     color: var(--k-ink);
     cursor: pointer;
-    transition: background .15s;
+    transition: background .15s, color .3s;
   }
 
   @media (hover: hover) {
