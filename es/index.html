@@ -1521,16 +1521,19 @@
   }
 
   /* CTA card (home, discovery) */
+  /* The blue sits on the text half only: with it on the card, the anti-aliased rounded edge
+     next to the picture let a 1px blue line show through */
   .k-cta-card {
     display: grid;
     grid-template-columns: 1.05fr 1fr;
-    background: var(--k-accent);
     color: var(--k-ink);
     border-radius: 28px;
     overflow: hidden;
+    isolation: isolate;
   }
 
   .k-cta-text {
+    background: var(--k-accent);
     padding: clamp(36px, 5.5vw, 80px);
     display: flex;
     flex-direction: column;
@@ -2938,8 +2941,8 @@
                 </div>
               </div>
               <div class="k-media reveal d1">
-                <img src="/images/guides/australia_empty.jpeg" alt="El bioma del Outback australiano en Kidamame Discovery al atardecer, con un canguro, un equidna y Uluru al fondo." loading="lazy"
-                  width="1920" height="1080" />
+                <img src="/images/gallery/thumbs/zebra.jpg" alt="Una mamá cebra y su potro caminan juntos por la sabana africana de Kidamame Discovery." loading="lazy"
+                  width="1024" height="1024" style="object-position: 50% 30%" />
               </div>
             </div>
 
@@ -3109,8 +3112,8 @@
                 <p class="k-note">Prueba gratis &middot; Compra única</p>
               </div>
               <div class="k-cta-media">
-                <img src="/images/kidamame_discovery_hero.webp" alt="Kidamame Discovery" loading="lazy" width="1920"
-                  height="1080" />
+                <img src="/images/alps_empty_HD.webp" alt="Kidamame Discovery" loading="lazy" width="2048"
+                  height="1148" />
               </div>
             </div>
           </div>

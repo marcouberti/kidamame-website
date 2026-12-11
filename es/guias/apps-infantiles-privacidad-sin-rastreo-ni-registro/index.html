@@ -1521,16 +1521,19 @@
   }
 
   /* CTA card (home, discovery) */
+  /* The blue sits on the text half only: with it on the card, the anti-aliased rounded edge
+     next to the picture let a 1px blue line show through */
   .k-cta-card {
     display: grid;
     grid-template-columns: 1.05fr 1fr;
-    background: var(--k-accent);
     color: var(--k-ink);
     border-radius: 28px;
     overflow: hidden;
+    isolation: isolate;
   }
 
   .k-cta-text {
+    background: var(--k-accent);
     padding: clamp(36px, 5.5vw, 80px);
     display: flex;
     flex-direction: column;
