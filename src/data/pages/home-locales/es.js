@@ -12,8 +12,8 @@ module.exports = {
     googleAlt: 'Disponible en Google Play'
   },
   hero: {
-    h1Html: 'Espacios seguros <br class="k-br">y tranquilos <br class="k-br">para&nbsp;<span>explorar</span> y&nbsp;<span>aprender.</span>',
-    desc: 'Apps tranquilas y bellamente ilustradas que despiertan el amor por la naturaleza y la ciencia. Creadas por padres, pensadas para que los niños no se queden pegados a la pantalla.',
+    h1Html: 'Espacios seguros y&nbsp;tranquilos <br class="k-br">que inspiran a&nbsp;los niños <br class="k-br">a&nbsp;<span>explorar</span> el mundo <br class="k-br"><span>más allá de la&nbsp;pantalla.</span>',
+    desc: 'Apps tranquilas y bellamente ilustradas, creadas por padres para despertar el amor por la naturaleza y la ciencia.',
     videoFallback: 'Tu navegador no soporta la etiqueta de vídeo.',
     soundToggleLabel: 'Activar o silenciar sonido',
     unmuteLabel: 'Activar sonido',
