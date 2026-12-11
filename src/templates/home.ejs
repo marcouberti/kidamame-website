@@ -90,9 +90,11 @@
         <!-- PRODUCT -->
         <section class="k-sec k-sec--quiet" id="apps">
           <div class="k-wrap">
-            <div class="k-center reveal">
-              <p class="k-eyebrow"><%= home.product.label %></p>
-              <h2 class="k-h2"><%- home.product.titleHtml %></h2>
+            <div class="k-apps-head reveal">
+              <div>
+                <p class="k-eyebrow"><%= home.product.label %></p>
+                <h2 class="k-h2"><%- home.product.titleHtml %></h2>
+              </div>
               <div class="k-body">
                 <p><%- home.product.bodyHtml %></p>
               </div>
@@ -196,84 +198,6 @@
       <%- include('../partials/new-footer') %>
 
         <script>
-          (function () {
-            const video = document.getElementById('hero-video');
-            const soundBtn = document.getElementById('hero-sound-btn');
-            const unmuteLabel = <%- JSON.stringify(home.hero.unmuteLabel) %>;
-            const muteLabel = <%- JSON.stringify(home.hero.muteLabel) %>;
-            if (video && soundBtn) {
-              soundBtn.addEventListener('click', function (e) {
-                e.stopPropagation();
-                video.muted = !video.muted;
-                const icon = soundBtn.querySelector('i');
-                const label = video.muted ? unmuteLabel : muteLabel;
-                if (icon) icon.className = video.muted ? 'fa-solid fa-volume-xmark' : 'fa-solid fa-volume-high';
-                soundBtn.setAttribute('aria-label', label);
-                soundBtn.setAttribute('title', label);
-              });
-
-              let userPaused = false;
-              video.addEventListener('click', function () {
-                if (video.paused) {
-                  userPaused = false;
-                  video.play();
-                } else {
-                  userPaused = true;
-                  video.pause();
-                }
-              });
-
-              /*
-               * The video is a GitHub attachment: GitHub redirects it to a signed
-               * S3 link that expires after ~5 minutes. When the browser later asks
-               * for more bytes (buffering, looping) the expired link answers 403 and
-               * the video freezes. Recover by requesting the GitHub URL again, which
-               * issues a fresh link, and resume from the same point.
-               */
-              const sourceEl = video.querySelector('source');
-              const videoUrl = sourceEl ? sourceEl.src : video.currentSrc;
-              let retries = 0;
-              let reloading = false;
-              let stallTimer = null;
-
-              function reloadVideo() {
-                if (reloading || !videoUrl || retries >= 5) return;
-                reloading = true;
-                retries += 1;
-                const resumeAt = video.currentTime || 0;
-                video.addEventListener('loadedmetadata', function onMeta() {
-                  video.removeEventListener('loadedmetadata', onMeta);
-                  if (resumeAt && resumeAt < video.duration) video.currentTime = resumeAt;
-                  reloading = false;
-                  if (!userPaused) video.play().catch(function () {});
-                });
-                video.src = videoUrl;
-                video.load();
-              }
-
-              function clearStallTimer() {
-                if (stallTimer) { clearTimeout(stallTimer); stallTimer = null; }
-              }
-
-              // A failed request surfaces as an error on the video, or on <source> for the first load
-              video.addEventListener('error', function () { setTimeout(reloadVideo, 1000 * retries); });
-              if (sourceEl) sourceEl.addEventListener('error', function () { setTimeout(reloadVideo, 1000 * retries); });
-
-              // Some browsers just wait forever instead of erroring: reload if stuck for 8s
-              ['waiting', 'stalled'].forEach(function (evt) {
-                video.addEventListener(evt, function () {
-                  if (userPaused || stallTimer) return;
-                  stallTimer = setTimeout(function () {
-                    stallTimer = null;
-                    if (!userPaused && video.readyState < 3) reloadVideo();
-                  }, 8000);
-                });
-              });
-              video.addEventListener('playing', function () { clearStallTimer(); retries = 0; });
-              video.addEventListener('timeupdate', clearStallTimer);
-            }
-          })();
-
           // Screenshot strip: arrow buttons + click-and-drag with a mouse (touch and trackpads scroll natively)
           (function () {
             const strip = document.getElementById('k-shots');

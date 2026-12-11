@@ -1,16 +1,14 @@
 {
   "name": "kidamame-website",
   "version": "1.0.0",
-  "description": "Website with SASS compilation",
+  "description": "Kidamame website: static multilingual site generated with EJS",
   "scripts": {
-    "sass": "sass assets/sass/main.scss assets/css/main.css",
-    "sass:watch": "sass --watch assets/sass/main.scss:assets/css/main.css",
-    "sass:compressed": "sass assets/sass/main.scss assets/css/main.css --style compressed",
-    "build": "node build.js"
+    "build": "node build.js",
+    "start": "npx -y serve -l 3456 ."
   },
   "devDependencies": {
     "ejs": "^3.1.10",
-    "fs-extra": "^11.3.3",
-    "sass": "^1.89.2"
-  }
+    "fs-extra": "^11.3.3"
+  },
+  "private": true
 }

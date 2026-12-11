@@ -236,6 +236,84 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.kidamame.com/press-kit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kidamame.com/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.kidamame.com/it/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.kidamame.com/fr/kit-presse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.kidamame.com/de/pressemappe/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kidamame.com/es/kit-de-prensa/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.kidamame.com/pt/kit-de-imprensa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kidamame.com/press-kit/" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kidamame.com/it/press-kit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kidamame.com/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.kidamame.com/it/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.kidamame.com/fr/kit-presse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.kidamame.com/de/pressemappe/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kidamame.com/es/kit-de-prensa/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.kidamame.com/pt/kit-de-imprensa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kidamame.com/press-kit/" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kidamame.com/fr/kit-presse/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kidamame.com/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.kidamame.com/it/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.kidamame.com/fr/kit-presse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.kidamame.com/de/pressemappe/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kidamame.com/es/kit-de-prensa/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.kidamame.com/pt/kit-de-imprensa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kidamame.com/press-kit/" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kidamame.com/de/pressemappe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kidamame.com/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.kidamame.com/it/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.kidamame.com/fr/kit-presse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.kidamame.com/de/pressemappe/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kidamame.com/es/kit-de-prensa/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.kidamame.com/pt/kit-de-imprensa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kidamame.com/press-kit/" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kidamame.com/es/kit-de-prensa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kidamame.com/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.kidamame.com/it/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.kidamame.com/fr/kit-presse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.kidamame.com/de/pressemappe/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kidamame.com/es/kit-de-prensa/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.kidamame.com/pt/kit-de-imprensa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kidamame.com/press-kit/" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.kidamame.com/pt/kit-de-imprensa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.kidamame.com/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.kidamame.com/it/press-kit/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.kidamame.com/fr/kit-presse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.kidamame.com/de/pressemappe/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.kidamame.com/es/kit-de-prensa/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.kidamame.com/pt/kit-de-imprensa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kidamame.com/press-kit/" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.kidamame.com/guides/best-offline-kids-apps-for-travel/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.kidamame.com/guides/best-offline-kids-apps-for-travel/" />
     <xhtml:link rel="alternate" hreflang="it" href="https://www.kidamame.com/it/guide/migliori-app-bambini-offline-viaggio/" />
@@ -1716,11 +1794,5 @@
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.kidamame.com/press-kit/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>

@@ -13,11 +13,7 @@ module.exports = {
   },
   hero: {
     h1Html: 'Sichere, ruhige Welten <br class="k-br">zum&nbsp;<span>Entdecken</span> <br class="k-br">und&nbsp;<span>Staunen.</span>',
-    desc: 'Ruhige, liebevoll illustrierte Apps, die Freude an Natur und Wissenschaft wecken und Kinder einladen, die Welt jenseits des Bildschirms zu erkunden.',
-    videoFallback: 'Dein Browser unterstützt das Video-Tag nicht.',
-    soundToggleLabel: 'Ton ein- oder ausschalten',
-    unmuteLabel: 'Ton einschalten',
-    muteLabel: 'Ton ausschalten'
+    desc: 'Ruhige, liebevoll illustrierte Apps, die Freude an Natur und Wissenschaft wecken und Kinder einladen, die Welt jenseits des Bildschirms zu erkunden.'
   },
   trustItems: [
     { icon: 'fa-solid fa-ban', text: 'Keine Werbung & Tracking' },

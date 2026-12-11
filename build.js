@@ -3,6 +3,7 @@ const fs = require('fs-extra');
 const path = require('path');
 const homeCopy = require('./src/data/pages/home');
 const discoveryCopy = require('./src/data/pages/discovery');
+const pressKitCopy = require('./src/data/pages/press-kit');
 const guidesHubCopy = require('./src/data/guides-hub');
 const { SUPPORTED_LANGS, GUIDES, getGuidesMeta, resolveGuideViewModel } = require('./src/data/guides');
 const { SITE_URL, LANG_CONFIG, TRANSLATION_GROUPS, getPageI18n } = require('./src/data/i18n');
@@ -68,16 +69,15 @@ async function generateSitemap(publicPages) {
         }
     }
 
-    // Emit remaining public pages (e.g. EN-only guides and press-kit)
+    // Emit remaining public pages (any page without translations)
     const remaining = publicPages
         .filter((p) => !emitted.has(p.relPath))
         .sort((a, b) => a.relPath.localeCompare(b.relPath));
 
     for (const item of remaining) {
-        const isPressKit = item.relPath === '/press-kit/';
         orderedUrls.push({
             relPath: item.relPath,
-            priority: isPressKit ? '0.8' : '0.6',
+            priority: '0.6',
             changefreq: 'monthly',
             alternates: item.alternates
         });
@@ -170,11 +170,12 @@ async function build() {
             }
         }
 
-        // Data-driven single-template rendering for Home, Discovery, Guides Hub, and all 19 SEO Guides
+        // Data-driven single-template rendering for Home, Discovery, Press Kit, Guides Hub, and all 19 SEO Guides
         const homeTemplate = path.join(templatesDir, 'home.ejs');
         const discoveryTemplate = path.join(templatesDir, 'discovery.ejs');
         const hubTemplate = path.join(templatesDir, 'guides-hub.ejs');
         const guideTemplate = path.join(templatesDir, 'guide.ejs');
+        const pressKitTemplate = path.join(templatesDir, 'press-kit.ejs');
 
         async function renderLocalizedTemplate(templateFile, relPath, extraData, targetPublicPages) {
             const pageI18n = getPageI18n(relPath);
@@ -216,6 +217,11 @@ async function build() {
             await renderLocalizedTemplate(discoveryTemplate, lc.discoveryPath, {
                 guides: guidesForLang,
                 page: discoveryCopy[lang]
+            }, publicPages);
+
+            await renderLocalizedTemplate(pressKitTemplate, lc.pressKitPath, {
+                guides: guidesForLang,
+                page: pressKitCopy[lang]
             }, publicPages);
 
             const hubI18n = await renderLocalizedTemplate(hubTemplate, lc.guidesPath, {

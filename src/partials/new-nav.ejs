@@ -9,14 +9,12 @@
     ? [
         { href: lc.homePath, label: ui.nav.home },
         { href: lc.discoveryPath, label: ui.nav.apps },
-        { href: lc.guidesPath, label: ui.guideBottom.guidesLabel },
         { href: '#footer', label: ui.nav.contacts }
       ]
     : [
         { href: '#mission', label: ui.nav.mission },
         { href: lc.discoveryPath, label: ui.nav.apps },
         { href: '#values', label: ui.nav.values },
-        { href: lc.guidesPath, label: ui.guideBottom.guidesLabel },
         { href: '#footer', label: ui.nav.contacts }
       ];
   const langLinks = hasTranslations ? allLangs.filter(function(item) { return switchUrls[item.code]; }) : [];

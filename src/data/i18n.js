@@ -9,6 +9,7 @@ const LANG_CONFIG = {
     homePath: '/',
     discoveryPath: '/discovery/',
     guidesPath: '/guides/',
+    pressKitPath: '/press-kit/',
     label: 'EN',
     nativeName: 'English'
   },
@@ -19,6 +20,7 @@ const LANG_CONFIG = {
     homePath: '/it/',
     discoveryPath: '/it/discovery/',
     guidesPath: '/it/guide/',
+    pressKitPath: '/it/press-kit/',
     label: 'IT',
     nativeName: 'Italiano'
   },
@@ -29,6 +31,7 @@ const LANG_CONFIG = {
     homePath: '/fr/',
     discoveryPath: '/fr/discovery/',
     guidesPath: '/fr/guides/',
+    pressKitPath: '/fr/kit-presse/',
     label: 'FR',
     nativeName: 'Français'
   },
@@ -39,6 +42,7 @@ const LANG_CONFIG = {
     homePath: '/de/',
     discoveryPath: '/de/discovery/',
     guidesPath: '/de/ratgeber/',
+    pressKitPath: '/de/pressemappe/',
     label: 'DE',
     nativeName: 'Deutsch'
   },
@@ -49,6 +53,7 @@ const LANG_CONFIG = {
     homePath: '/es/',
     discoveryPath: '/es/discovery/',
     guidesPath: '/es/guias/',
+    pressKitPath: '/es/kit-de-prensa/',
     label: 'ES',
     nativeName: 'Español'
   },
@@ -59,6 +64,7 @@ const LANG_CONFIG = {
     homePath: '/pt/',
     discoveryPath: '/pt/discovery/',
     guidesPath: '/pt/guias/',
+    pressKitPath: '/pt/kit-de-imprensa/',
     label: 'PT',
     nativeName: 'Português'
   }
@@ -102,6 +108,19 @@ const TRANSLATION_GROUPS = [
       de: '/de/ratgeber/',
       es: '/es/guias/',
       pt: '/pt/guias/'
+    }
+  },
+  {
+    id: 'press-kit',
+    priority: '0.8',
+    changefreq: 'monthly',
+    urls: {
+      en: '/press-kit/',
+      it: '/it/press-kit/',
+      fr: '/fr/kit-presse/',
+      de: '/de/pressemappe/',
+      es: '/es/kit-de-prensa/',
+      pt: '/pt/kit-de-imprensa/'
     }
   },
   ...getGuideTranslationGroups()

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<%
+  const pressEmail = 'info@kidamame.com';
+  const pressKitZip = 'https://github.com/marcouberti/kidamame-website/releases/download/1.4/Kidamame_PressKit.zip';
+  const youtubeUrl = 'https://youtube.com/@Kidamame';
+  // Placeholders in the copy: {discoveryPath}, {email}, {youtube}…{/youtube}
+  const fill = function (html) {
+    return html
+      .replace(/\{discoveryPath\}/g, langConfig.discoveryPath)
+      .replace(/\{email\}/g, '<a href="mailto:' + pressEmail + '">' + pressEmail + '</a>')
+      .replace(/\{youtube\}/g, '<a href="' + youtubeUrl + '" target="_blank" rel="noopener noreferrer">')
+      .replace(/\{\/youtube\}/g, '</a>');
+  };
+%>
+<%- include('../partials/new-head', {
+  title: page.head.title,
+  description: page.head.description,
+  keywords: page.head.keywords,
+  url: canonicalUrl
+}) %>
+
+  <body>
+    <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
+
+      <main>
+        <!-- PAGE HEAD -->
+        <section class="k-page-head">
+          <div class="k-wrap">
+            <%- include('../partials/crumbs', { items: [
+              { label: ui.nav.home, href: langConfig.homePath },
+              { label: page.breadcrumb }
+            ] }) %>
+            <h1 class="k-h1 k-h1--page reveal d1"><%= page.h1 %></h1>
+            <p class="k-lead reveal d2"><%= page.lead %></p>
+          </div>
+        </section>
+
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap k-doc">
+            <article class="k-prose legal-container">
+
+              <div class="legal-highlight k-press-download">
+                <div class="legal-highlight-icon" aria-hidden="true">
+                  <i class="fa-solid fa-file-zipper"></i>
+                </div>
+                <div class="legal-highlight-content">
+                  <strong class="k-highlight-title"><%= page.download.title %></strong>
+                  <p><%= page.download.desc %></p>
+                  <a href="<%= pressKitZip %>" class="k-btn">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                    <%= page.download.button %>
+                  </a>
+                </div>
+              </div>
+
+              <h2><%- page.inside.titleHtml %></h2>
+              <p><%- fill(page.inside.introHtml) %></p>
+
+              <ul class="legal-glance legal-glance-2x2" role="list">
+                <% page.inside.items.forEach(function(item) { %>
+                  <li>
+                    <i class="<%= item.icon %>"></i>
+                    <span>
+                      <strong><%- item.titleHtml %></strong>
+                      <%- fill(item.textHtml) %>
+                    </span>
+                  </li>
+                <% }); %>
+              </ul>
+
+              <h2><%- page.facts.titleHtml %></h2>
+              <p><%- fill(page.facts.introHtml) %></p>
+
+              <dl class="press-facts-dl">
+                <% page.facts.items.forEach(function(item) { %>
+                  <div class="press-fact-item">
+                    <dt><%- item.label %></dt>
+                    <dd><%- item.value %></dd>
+                  </div>
+                <% }); %>
+              </dl>
+
+              <h2><%- page.pitch.titleHtml %></h2>
+              <p><%= page.pitch.intro %></p>
+
+              <% page.pitch.cards.forEach(function(card) { %>
+                <div class="press-copy-card">
+                  <strong><%= card.title %></strong>
+                  <p><%= card.text %></p>
+                </div>
+              <% }); %>
+
+              <h2><%- page.brand.titleHtml %></h2>
+              <ul>
+                <% page.brand.itemsHtml.forEach(function(item) { %>
+                  <li><%- item %></li>
+                <% }); %>
+              </ul>
+
+              <h2><%- page.contact.titleHtml %></h2>
+              <p><%- fill(page.contact.textHtml) %></p>
+            </article>
+            <%- include('../partials/toc') %>
+          </div>
+        </section>
+      </main>
+
+      <%- include('../partials/new-footer') %>
+  </body>
+
+</html>

@@ -1,6 +1,6 @@
 <%
   const langCode = locals.lang || 'en';
-  const lc = locals.langConfig || { discoveryPath: '/discovery/', guidesPath: '/guides/' };
+  const lc = locals.langConfig || { discoveryPath: '/discovery/', guidesPath: '/guides/', pressKitPath: '/press-kit/' };
   const ui = locals.ui || require('../data/ui-strings')[langCode];
   const allLangs = locals.allLangs || Object.values(require('../data/i18n').LANG_CONFIG);
   const switchUrls = locals.switchUrls || { en: '/' };
@@ -11,7 +11,8 @@
       langRouteMap[item.code] = {
         '/': item.homePath,
         '/discovery/': item.discoveryPath,
-        '/guides/': item.guidesPath
+        '/guides/': item.guidesPath,
+        '/press-kit/': item.pressKitPath
       };
     }
   });
@@ -48,7 +49,7 @@
     <div class="footer-col">
       <h5><%= ui.footer.contactsMedia %></h5>
       <a href="mailto:info@kidamame.com"><i class="fa-regular fa-envelope"></i>info@kidamame.com</a>
-      <a href="/press-kit/"><i class="fa-regular fa-folder-open"></i>Press Kit</a>
+      <a href="<%= lc.pressKitPath %>"><i class="fa-regular fa-folder-open"></i><%= ui.footer.pressKit %></a>
     </div>
     <div class="footer-col">
       <h5><%= ui.footer.legal %></h5>

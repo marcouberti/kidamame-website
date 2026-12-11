@@ -13,11 +13,7 @@ module.exports = {
   },
   hero: {
     h1Html: 'Des espaces calmes <br class="k-br">et sûrs pour&nbsp;<span>explorer</span> <br class="k-br">et&nbsp;<span>apprendre.</span>',
-    desc: 'Des applications calmes et joliment illustrées qui éveillent l\'amour de la nature et des sciences, et donnent envie aux enfants de découvrir le monde au-delà de l\'écran.',
-    videoFallback: 'Votre navigateur ne prend pas en charge la lecture vidéo.',
-    soundToggleLabel: 'Activer ou couper le son',
-    unmuteLabel: 'Activer le son',
-    muteLabel: 'Couper le son'
+    desc: 'Des applications calmes et joliment illustrées qui éveillent l\'amour de la nature et des sciences, et donnent envie aux enfants de découvrir le monde au-delà de l\'écran.'
   },
   trustItems: [
     { icon: 'fa-solid fa-ban', text: 'Sans pub ni suivi' },

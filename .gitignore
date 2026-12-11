@@ -1,0 +1,16 @@
+# Dependencies (restore with `npm install`)
+node_modules/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local-only settings and secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# Logs
+npm-debug.log*

@@ -13,11 +13,7 @@ module.exports = {
   },
   hero: {
     h1Html: 'Espaços seguros <br class="k-br">e tranquilos <br class="k-br">para&nbsp;<span>explorar</span> e&nbsp;<span>aprender.</span>',
-    desc: 'Apps tranquilos e lindamente ilustrados que despertam o amor pela natureza e pela ciência, e inspiram as crianças a descobrir o mundo além da tela.',
-    videoFallback: 'Seu navegador não suporta a tag de vídeo.',
-    soundToggleLabel: 'Ativar ou silenciar som',
-    unmuteLabel: 'Ativar som',
-    muteLabel: 'Silenciar som'
+    desc: 'Apps tranquilos e lindamente ilustrados que despertam o amor pela natureza e pela ciência, e inspiram as crianças a descobrir o mundo além da tela.'
   },
   trustItems: [
     { icon: 'fa-solid fa-ban', text: 'Sem anúncios nem rastreio' },
