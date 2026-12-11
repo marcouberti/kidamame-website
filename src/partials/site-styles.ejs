@@ -1,8 +1,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<!-- Figtree & Instrument Serif: SIL Open Font License 1.1 (free for commercial use) -->
+<!-- Nunito & Instrument Serif: SIL Open Font License 1.1 (free for commercial use) -->
 <link
-  href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+  href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap"
   rel="stylesheet" />
 <!-- Font Awesome Free: icons CC BY 4.0, fonts SIL OFL 1.1, code MIT -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
@@ -34,7 +34,7 @@
     --k-on-dark: #FBF8F1;
     --k-on-dark-muted: rgba(251, 248, 241, 0.68);
     --k-line-dark: rgba(251, 248, 241, 0.14);
-    --k-font: 'Figtree', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --k-font: 'Nunito', 'Helvetica Neue', Helvetica, Arial, sans-serif;
     --k-serif: 'Instrument Serif', Georgia, serif;
     --k-ease: cubic-bezier(.2, 0, 0, 1);
     --k-container: 1200px;
@@ -170,26 +170,26 @@
   .k-h1 {
     font-size: clamp(44px, 10vw, 96px);
     line-height: 0.98;
-    letter-spacing: -0.045em;
+    letter-spacing: -0.03em;
   }
 
   .k-h1--page {
     font-size: clamp(40px, 5.8vw, 76px);
     line-height: 1;
-    letter-spacing: -0.04em;
+    letter-spacing: -0.025em;
     max-width: 18ch;
   }
 
   .k-h2 {
     font-size: clamp(36px, 4.8vw, 64px);
     line-height: 1.02;
-    letter-spacing: -0.04em;
+    letter-spacing: -0.025em;
   }
 
   .k-h3 {
     font-size: var(--k-fs-sub);
     line-height: 1.08;
-    letter-spacing: -0.035em;
+    letter-spacing: -0.02em;
   }
 
   .k-h1 span,
@@ -390,7 +390,7 @@
   .nav-logo-text {
     font-size: 21px;
     font-weight: 700;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.02em;
     color: var(--k-ink);
   }
 
@@ -777,15 +777,62 @@
   }
 
   /* ═════════════ HOME ═════════════ */
+  /* Immersive hero: the illustrated video fills the first screen, copy sits on a soft dark fade */
   .k-hero {
-    padding: calc(var(--k-sec) + 24px) var(--k-gutter) 0;
-    text-align: center;
+    padding: calc(var(--k-nav-h) + 8px) var(--k-gutter) 0;
+  }
+
+  .k-hero-stage {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    max-width: var(--k-container);
+    margin: 0 auto;
+    height: calc(100svh - var(--k-nav-h) - 24px);
+    min-height: 560px;
+    max-height: 960px;
+    border-radius: var(--k-radius);
+    overflow: hidden;
+    background: #2A2420 url('/images/video_poster_frame.jpeg') center / cover no-repeat;
+    color: #fff;
+  }
+
+  .k-hero-stage video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+  }
+
+  .k-hero-scrim {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(to top, rgba(12, 18, 26, 0.8) 0%, rgba(12, 18, 26, 0.5) 40%, rgba(12, 18, 26, 0) 72%),
+      linear-gradient(to right, rgba(12, 18, 26, 0.5) 0%, rgba(12, 18, 26, 0.2) 40%, rgba(12, 18, 26, 0) 62%);
+  }
+
+  .k-hero-content {
+    position: relative;
+    width: 100%;
+    padding: clamp(28px, 5vw, 72px);
+    /* Let clicks through to the video (play/pause) except on links */
+    pointer-events: none;
+  }
+
+  .k-hero-content a {
+    pointer-events: auto;
   }
 
   .k-hero .k-h1 {
-    max-width: 19ch;
-    margin: 0 auto;
+    max-width: 14ch;
+    font-size: clamp(44px, 7vw, 88px);
     font-weight: 700;
+    color: #fff;
+    text-shadow: 0 2px 24px rgba(0, 0, 0, 0.18);
   }
 
   /* Hand-set line breaks in the copy: used on desktop only, so the headline is a compact 3-line block */
@@ -804,43 +851,27 @@
   }
 
   .k-hero .k-lead {
-    max-width: 640px;
-    margin: 32px auto 0;
-    font-size: clamp(18px, 1.6vw, 22px);
-    color: rgba(15, 27, 38, 0.78);
+    max-width: 560px;
+    margin: 24px 0 0;
+    font-size: clamp(17px, 1.4vw, 20px);
+    color: rgba(255, 255, 255, 0.9);
   }
 
   .k-hero .k-stores {
-    justify-content: center;
-    margin-top: 40px;
+    justify-content: flex-start;
+    margin-top: 32px;
   }
 
   .k-hero .k-note {
-    margin-top: 16px;
-  }
-
-  .k-hero-media {
-    position: relative;
-    max-width: var(--k-container);
-    margin: clamp(48px, 7vw, 88px) auto 0;
-    aspect-ratio: 16 / 9;
-    border-radius: var(--k-radius);
-    overflow: hidden;
-    background: #E9DCCB;
-  }
-
-  .k-hero-media video {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    cursor: pointer;
+    margin-top: 14px;
+    color: rgba(255, 255, 255, 0.75);
   }
 
   .k-sound {
     position: absolute;
     right: 20px;
     bottom: 20px;
+    z-index: 1;
     width: 46px;
     height: 46px;
     border: 0;
@@ -928,7 +959,7 @@
   .k-founder-title {
     font-size: var(--k-fs-title-sm);
     font-weight: 600;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
     line-height: 1.2;
   }
 
@@ -1011,16 +1042,78 @@
   }
 
   .k-shots {
-    --k-edge: max(var(--k-gutter), calc((100vw - var(--k-container)) / 2));
     display: flex;
     gap: 16px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
-    scroll-padding-inline: var(--k-edge);
-    padding: 8px var(--k-edge) 24px;
-    margin: clamp(48px, 6vw, 80px) calc(-1 * var(--k-gutter)) 0;
-    scrollbar-width: thin;
-    scrollbar-color: var(--k-line) transparent;
+    /* First image lines up with the content column. 100vw would include the page scrollbar, so use %:
+       padding % is relative to the parent's content box (section minus gutters), scroll-padding % to the strip itself */
+    scroll-padding-inline: max(var(--k-gutter), calc((100% - var(--k-container)) / 2));
+    padding: 8px max(var(--k-gutter), calc((100% + 2 * var(--k-gutter) - var(--k-container)) / 2)) 24px;
+    margin: 16px calc(-1 * var(--k-gutter)) 0;
+    /* Scrollbar hidden: the arrows above and drag/swipe do the scrolling */
+    scrollbar-width: none;
+  }
+
+  .k-shots::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Native snap is paused while dragging or during the scripted glide, so the two never fight */
+  .k-shots.is-gliding {
+    scroll-snap-type: none;
+  }
+
+  .k-shots.is-dragging {
+    cursor: grabbing;
+    user-select: none;
+  }
+
+  .k-shots.is-dragging img {
+    cursor: grabbing;
+  }
+
+  .k-shots-nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: clamp(40px, 5vw, 64px);
+  }
+
+  .k-shots-btn {
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--k-line);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--k-ink);
+    font-size: 14px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: background .2s var(--k-ease), border-color .2s var(--k-ease), opacity .2s var(--k-ease);
+  }
+
+  .k-shots-btn:hover:not(:disabled) {
+    background: var(--k-ink);
+    border-color: var(--k-ink);
+    color: var(--k-bg);
+  }
+
+  .k-shots-btn:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+
+  /* Touch devices swipe: no arrows needed */
+  @media (hover: none) and (pointer: coarse) {
+    .k-shots-nav {
+      display: none;
+    }
+
+    .k-shots {
+      margin-top: clamp(40px, 5vw, 64px);
+    }
   }
 
   .k-shots img {
@@ -1047,7 +1140,7 @@
   .k-download h3 {
     font-size: var(--k-fs-title);
     font-weight: 600;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.02em;
     line-height: 1.15;
     margin-bottom: 8px;
   }
@@ -1117,7 +1210,7 @@
   .k-value h3 {
     font-size: var(--k-fs-title-sm);
     font-weight: 600;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
     line-height: 1.2;
     margin-bottom: 12px;
   }
@@ -1503,7 +1596,7 @@
   .k-dl-card h3 {
     font-size: var(--k-fs-title) !important;
     font-weight: 600;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.02em;
     line-height: 1.15;
     margin: 0 0 8px !important;
     color: var(--k-ink) !important;
@@ -1544,7 +1637,7 @@
   .k-group-head h2 {
     font-size: var(--k-fs-sub);
     font-weight: 600;
-    letter-spacing: -0.035em;
+    letter-spacing: -0.02em;
     line-height: 1.1;
   }
 
@@ -1588,7 +1681,7 @@
   .k-guide-card h3 {
     font-size: var(--k-fs-title-sm);
     font-weight: 600;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
     line-height: 1.25;
     margin-bottom: 10px;
   }
@@ -1644,7 +1737,7 @@
   .k-prose h2 {
     font-size: var(--k-fs-sub);
     font-weight: 600;
-    letter-spacing: -0.035em;
+    letter-spacing: -0.02em;
     line-height: 1.1;
     color: var(--k-ink);
     margin-top: clamp(56px, 7vw, 80px);
@@ -1657,7 +1750,7 @@
     scroll-margin-top: calc(var(--k-nav-h) + 96px);
     font-size: var(--k-fs-title-sm);
     font-weight: 600;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
     line-height: 1.25;
     color: var(--k-ink);
     margin-top: 40px;
@@ -1925,7 +2018,7 @@
   .app-review-card h3 {
     margin-top: 0 !important;
     font-size: var(--k-fs-title);
-    letter-spacing: -0.03em;
+    letter-spacing: -0.02em;
     line-height: 1.15;
   }
 
@@ -1965,7 +2058,7 @@
   .legal-highlight-content strong.k-highlight-title {
     display: block;
     font-size: var(--k-fs-title-sm);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
     margin-bottom: 4px;
   }
 
@@ -2271,17 +2364,44 @@
     }
 
     .k-hero {
-      padding-top: 112px;
+      padding: calc(var(--k-nav-h) + 4px) 12px 0;
     }
 
-    /* Phone: let the headline fill the width, it is the first thing people see */
+    .k-hero-stage {
+      height: calc(100svh - var(--k-nav-h) - 16px);
+      min-height: 600px;
+    }
+
+    .k-hero-content {
+      padding: 24px 20px 28px;
+    }
+
+    /* On phones the copy climbs higher up the frame: extend the fade */
+    .k-hero-scrim {
+      background: linear-gradient(to top, rgba(12, 18, 26, 0.82) 0%, rgba(12, 18, 26, 0.55) 45%, rgba(12, 18, 26, 0) 80%);
+    }
+
     .k-hero .k-h1 {
-      font-size: clamp(40px, 13.5vw, 64px);
-      line-height: 0.96;
-      letter-spacing: -0.05em;
+      font-size: clamp(38px, 11.5vw, 56px);
+      line-height: 0.98;
+      letter-spacing: -0.03em;
     }
 
-    .k-hero-media,
+    .k-hero .k-lead {
+      margin-top: 16px;
+    }
+
+    .k-hero .k-stores {
+      margin-top: 24px;
+    }
+
+    /* Phone: copy spans the full width at the bottom, so the sound toggle moves to the top corner */
+    .k-hero .k-sound {
+      top: 12px;
+      bottom: auto;
+    }
+
+    .k-hero-stage,
     .k-figure {
       border-radius: 18px;
     }

@@ -27,6 +27,10 @@ module.exports = {
       imagePreviewAria: 'Image preview',
       closeLightboxAria: 'Close enlarged view'
     },
+    gallery: {
+      prev: 'Previous image',
+      next: 'Next image'
+    },
     head: {
       orgDescription: 'Independent family studio creating calm, ad-free, Montessori-inspired educational apps for kids ages 4-10. No subscriptions, no ads, no tracking, 100% offline.',
       mobileAppDescription: 'Calm, Montessori-inspired nature and science exploration app for kids ages 4-10. 100% offline, no ads, no tracking, and no subscriptions.'
@@ -78,6 +82,10 @@ module.exports = {
       vatLabel: 'P.IVA',
       imagePreviewAria: 'Anteprima immagine',
       closeLightboxAria: 'Chiudi visualizzazione ingrandita'
+    },
+    gallery: {
+      prev: 'Immagine precedente',
+      next: 'Immagine successiva'
     },
     head: {
       orgDescription: 'Studio indipendente fondato da genitori: creiamo app educative tranquille, senza pubblicità e ispirate al metodo Montessori per bambini dai 4 ai 10 anni. Niente abbonamenti, zero tracciamento, 100% offline.',
@@ -131,6 +139,10 @@ module.exports = {
       imagePreviewAria: 'Aperçu de l\'image',
       closeLightboxAria: 'Fermer l\'aperçu agrandi'
     },
+    gallery: {
+      prev: 'Image précédente',
+      next: 'Image suivante'
+    },
     head: {
       orgDescription: 'Studio familial indépendant créant des applications éducatives calmes, sans publicité et inspirées de Montessori pour les enfants de 4 à 10 ans. Sans abonnement, sans pub, sans suivi, 100% hors ligne.',
       mobileAppDescription: 'Application calme d\'éveil à la nature et aux sciences inspirée de Montessori pour les enfants de 4 à 10 ans. 100% hors ligne, sans publicité, sans suivi et sans abonnement.'
@@ -182,6 +194,10 @@ module.exports = {
       vatLabel: 'USt-IdNr.',
       imagePreviewAria: 'Bildvorschau',
       closeLightboxAria: 'Vergrößerte Ansicht schließen'
+    },
+    gallery: {
+      prev: 'Vorheriges Bild',
+      next: 'Nächstes Bild'
     },
     head: {
       orgDescription: 'Unabhängiges Familienstudio für ruhige, werbefreie Montessori-Lernapps für Kinder von 4 bis 10 Jahren. Ohne Abo, ohne Werbung, ohne Tracking, 100% offline.',
@@ -235,6 +251,10 @@ module.exports = {
       imagePreviewAria: 'Vista previa de imagen',
       closeLightboxAria: 'Cerrar vista ampliada'
     },
+    gallery: {
+      prev: 'Imagen anterior',
+      next: 'Imagen siguiente'
+    },
     head: {
       orgDescription: 'Estudio familiar independiente que crea apps educativas tranquilas, sin anuncios e inspiradas en Montessori para niños de 4 a 10 años. Sin suscripciones, sin anuncios, sin rastreo, 100% sin conexión.',
       mobileAppDescription: 'App educativa tranquila sobre naturaleza y ciencia inspirada en Montessori para niños de 4 a 10 años. 100% offline, sin anuncios, sin rastreo y sin suscripciones.'
@@ -286,6 +306,10 @@ module.exports = {
       vatLabel: 'NIF/IVA',
       imagePreviewAria: 'Pré-visualização da imagem',
       closeLightboxAria: 'Fechar visualização ampliada'
+    },
+    gallery: {
+      prev: 'Imagem anterior',
+      next: 'Próxima imagem'
     },
     head: {
       orgDescription: 'Estúdio familiar independente que cria apps educativos calmos, sem anúncios e inspirados em Montessori para crianças de 4 a 10 anos. Sem assinaturas, sem anúncios, sem rastreamento, 100% offline.',

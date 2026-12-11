@@ -17,26 +17,30 @@
       <main>
         <!-- HERO -->
         <section class="k-hero">
-          <h1 class="k-h1"><%- home.hero.h1Html %></h1>
-          <p class="k-lead"><%= home.hero.desc %></p>
-
-          <div class="k-stores">
-            <a href="<%= appStoreUrl %>" target="_blank" rel="noopener noreferrer">
-              <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="156" height="52" />
-            </a>
-            <a href="<%= playStoreUrl %>" target="_blank" rel="noopener noreferrer">
-              <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="156" height="52" />
-            </a>
-          </div>
-          <p class="k-note"><%- home.cta.note %></p>
-
-          <div class="k-hero-media">
+          <div class="k-hero-stage">
             <video id="hero-video" autoplay muted loop playsinline preload="auto"
               poster="/images/video_poster_frame.jpeg">
               <source src="https://github.com/user-attachments/assets/3d27c22c-c841-4b2d-a2e1-ff8b2be3f9f3"
                 type="video/mp4">
               <%= home.hero.videoFallback %>
             </video>
+            <div class="k-hero-scrim" aria-hidden="true"></div>
+
+            <div class="k-hero-content">
+              <h1 class="k-h1"><%- home.hero.h1Html %></h1>
+              <p class="k-lead"><%= home.hero.desc %></p>
+
+              <div class="k-stores">
+                <a href="<%= appStoreUrl %>" target="_blank" rel="noopener noreferrer">
+                  <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="156" height="52" />
+                </a>
+                <a href="<%= playStoreUrl %>" target="_blank" rel="noopener noreferrer">
+                  <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="156" height="52" />
+                </a>
+              </div>
+              <p class="k-note"><%- home.cta.note %></p>
+            </div>
+
             <button type="button" class="k-sound" id="hero-sound-btn"
               aria-label="<%= home.hero.unmuteLabel %>" title="<%= home.hero.unmuteLabel %>">
               <i class="fa-solid fa-volume-xmark" aria-hidden="true"></i>
@@ -103,7 +107,16 @@
             </div>
           </div>
 
-          <div class="k-shots" aria-label="<%= home.product.label %>">
+          <div class="k-wrap k-shots-nav">
+            <button type="button" class="k-shots-btn" data-dir="-1" aria-controls="k-shots" aria-label="<%= ui.gallery.prev %>" disabled>
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="k-shots-btn" data-dir="1" aria-controls="k-shots" aria-label="<%= ui.gallery.next %>">
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="k-shots" id="k-shots" aria-label="<%= home.product.label %>">
             <% home.product.screenshots.forEach(function(shot) { %>
               <img src="<%= shot.src %>" alt="<%= shot.alt %>" loading="lazy" width="1280" height="574" />
             <% }); %>
@@ -207,14 +220,198 @@
                 soundBtn.setAttribute('title', label);
               });
 
+              let userPaused = false;
               video.addEventListener('click', function () {
                 if (video.paused) {
+                  userPaused = false;
                   video.play();
                 } else {
+                  userPaused = true;
                   video.pause();
                 }
               });
+
+              /*
+               * The video is a GitHub attachment: GitHub redirects it to a signed
+               * S3 link that expires after ~5 minutes. When the browser later asks
+               * for more bytes (buffering, looping) the expired link answers 403 and
+               * the video freezes. Recover by requesting the GitHub URL again, which
+               * issues a fresh link, and resume from the same point.
+               */
+              const sourceEl = video.querySelector('source');
+              const videoUrl = sourceEl ? sourceEl.src : video.currentSrc;
+              let retries = 0;
+              let reloading = false;
+              let stallTimer = null;
+
+              function reloadVideo() {
+                if (reloading || !videoUrl || retries >= 5) return;
+                reloading = true;
+                retries += 1;
+                const resumeAt = video.currentTime || 0;
+                video.addEventListener('loadedmetadata', function onMeta() {
+                  video.removeEventListener('loadedmetadata', onMeta);
+                  if (resumeAt && resumeAt < video.duration) video.currentTime = resumeAt;
+                  reloading = false;
+                  if (!userPaused) video.play().catch(function () {});
+                });
+                video.src = videoUrl;
+                video.load();
+              }
+
+              function clearStallTimer() {
+                if (stallTimer) { clearTimeout(stallTimer); stallTimer = null; }
+              }
+
+              // A failed request surfaces as an error on the video, or on <source> for the first load
+              video.addEventListener('error', function () { setTimeout(reloadVideo, 1000 * retries); });
+              if (sourceEl) sourceEl.addEventListener('error', function () { setTimeout(reloadVideo, 1000 * retries); });
+
+              // Some browsers just wait forever instead of erroring: reload if stuck for 8s
+              ['waiting', 'stalled'].forEach(function (evt) {
+                video.addEventListener(evt, function () {
+                  if (userPaused || stallTimer) return;
+                  stallTimer = setTimeout(function () {
+                    stallTimer = null;
+                    if (!userPaused && video.readyState < 3) reloadVideo();
+                  }, 8000);
+                });
+              });
+              video.addEventListener('playing', function () { clearStallTimer(); retries = 0; });
+              video.addEventListener('timeupdate', clearStallTimer);
             }
+          })();
+
+          // Screenshot strip: arrow buttons + click-and-drag with a mouse (touch and trackpads scroll natively)
+          (function () {
+            const strip = document.getElementById('k-shots');
+            if (!strip) return;
+            const buttons = document.querySelectorAll('.k-shots-btn');
+            function updateButtons() {
+              const max = strip.scrollWidth - strip.clientWidth - 1;
+              buttons.forEach(function (btn) {
+                btn.disabled = btn.dataset.dir === '-1' ? strip.scrollLeft <= 1 : strip.scrollLeft >= max;
+              });
+            }
+
+            buttons.forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                const pts = snapPoints();
+                const pos = anim ? glideTarget : strip.scrollLeft;
+                const target = btn.dataset.dir === '1'
+                  ? (pts.find(function (p) { return p > pos + 1; }) ?? pts[pts.length - 1])
+                  : ([...pts].reverse().find(function (p) { return p < pos - 1; }) ?? 0);
+                glideTo(target);
+              });
+            });
+            strip.addEventListener('scroll', updateButtons, { passive: true });
+            window.addEventListener('resize', updateButtons);
+            updateButtons();
+
+            let startX = 0;
+            let startScroll = 0;
+            let dragging = false;
+            let moved = false;
+            let samples = [];
+            let anim = null;
+            let glideTarget = 0;
+
+            // Exact resting positions: one per screenshot, clamped to the end of the strip
+            function snapPoints() {
+              const imgs = strip.querySelectorAll('img');
+              const max = strip.scrollWidth - strip.clientWidth;
+              // Measure with getBoundingClientRect: fractional, unlike offsetLeft, so we land on the exact snap point
+              const origin = imgs[0] ? imgs[0].getBoundingClientRect().left + strip.scrollLeft : 0;
+              const pts = Array.from(imgs, function (img) {
+                return Math.min(img.getBoundingClientRect().left + strip.scrollLeft - origin, max);
+              });
+              return pts.filter(function (p, i) { return i === 0 || p > pts[i - 1]; });
+            }
+
+            function stopAnim() {
+              if (anim) { cancelAnimationFrame(anim); anim = null; }
+            }
+
+            // Our own ease-out glide, so the browser's snap never fights it; native snap comes back once we land
+            function glideTo(target) {
+              stopAnim();
+              glideTarget = target;
+              strip.classList.add('is-gliding');
+              const from = strip.scrollLeft;
+              const dist = target - from;
+              const duration = Math.min(520, Math.max(260, Math.abs(dist) * 0.6));
+              const t0 = performance.now();
+              function frame(now) {
+                const p = Math.min(1, (now - t0) / duration);
+                const eased = 1 - Math.pow(1 - p, 3);
+                strip.scrollLeft = from + dist * eased;
+                if (p < 1) {
+                  anim = requestAnimationFrame(frame);
+                } else {
+                  anim = null;
+                  strip.classList.remove('is-gliding');
+                }
+              }
+              anim = requestAnimationFrame(frame);
+            }
+
+            strip.addEventListener('pointerdown', function (e) {
+              if (e.pointerType !== 'mouse' || e.button !== 0) return;
+              stopAnim();
+              dragging = true;
+              moved = false;
+              startX = e.clientX;
+              startScroll = strip.scrollLeft;
+              samples = [{ x: e.clientX, t: performance.now() }];
+            });
+
+            strip.addEventListener('pointermove', function (e) {
+              if (!dragging) return;
+              const dx = e.clientX - startX;
+              if (!moved && Math.abs(dx) > 5) {
+                moved = true;
+                strip.setPointerCapture(e.pointerId);
+                strip.classList.add('is-dragging', 'is-gliding');
+              }
+              if (!moved) return;
+              strip.scrollLeft = startScroll - dx;
+              samples.push({ x: e.clientX, t: performance.now() });
+              if (samples.length > 6) samples.shift();
+            });
+
+            function endDrag() {
+              if (!dragging) return;
+              dragging = false;
+              if (!moved) return;
+              strip.classList.remove('is-dragging');
+
+              // Release speed over the last few moves (px/ms; negative = flung left = move forward)
+              const a = samples[0];
+              const b = samples[samples.length - 1];
+              const dt = b.t - a.t;
+              const velocity = dt > 0 && performance.now() - b.t < 100 ? (b.x - a.x) / dt : 0;
+
+              const pts = snapPoints();
+              const pos = strip.scrollLeft;
+              let target;
+              if (Math.abs(velocity) > 0.35) {
+                // A flick moves to the next/previous screenshot in the throw direction
+                target = velocity < 0
+                  ? (pts.find(function (p) { return p > pos + 1; }) ?? pts[pts.length - 1])
+                  : ([...pts].reverse().find(function (p) { return p < pos - 1; }) ?? 0);
+              } else {
+                target = pts.reduce(function (best, p) { return Math.abs(p - pos) < Math.abs(best - pos) ? p : best; }, pts[0]);
+              }
+              glideTo(target);
+            }
+            strip.addEventListener('pointerup', endDrag);
+            strip.addEventListener('pointercancel', endDrag);
+
+            // A drag must not open the lightbox on release
+            strip.addEventListener('click', function (e) {
+              if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; }
+            }, true);
+            strip.addEventListener('dragstart', function (e) { e.preventDefault(); });
           })();
         </script>
   </body>
