@@ -1482,6 +1482,29 @@
     flex-shrink: 0;
   }
 
+  /* App icon: iOS-style rounded square with a soft lift (the source image has square corners) */
+  .k-app-icon {
+    display: block;
+    width: 88px;
+    height: 88px;
+    border-radius: 22.5%;
+    box-shadow: 0 0 0 1px rgba(15, 27, 38, 0.06), 0 12px 28px -12px rgba(15, 27, 38, 0.4);
+    margin-bottom: 28px;
+  }
+
+  .k-app-icon--sm {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .k-download-app {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+
   .k-values-head {
     grid-template-columns: 1fr 1fr;
     margin-bottom: clamp(48px, 6vw, 80px);
@@ -2703,6 +2726,23 @@
   }
 
   @media (max-width: 640px) {
+    .k-app-icon {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 22px;
+    }
+
+    .k-app-icon--sm {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 0;
+    }
+
+    .k-download-app {
+      align-items: flex-start;
+      gap: 16px;
+    }
+
     :root {
       --k-nav-h: 64px;
       --k-fs-body: 17px;
