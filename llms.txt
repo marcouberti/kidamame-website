@@ -51,6 +51,7 @@
 - [Kidamame Italia (Home)](https://www.kidamame.com/it/): Presentazione dello studio indipendente Kidamame fondato in Italia, missione e valori per le famiglie.
 - [Kidamame Discovery (Italiano)](https://www.kidamame.com/it/discovery/): Panoramica completa dell'app educativa 100% offline con 6 biomi, 120+ elementi e ~400 curiosità sulla natura in italiano.
 - [Guide per Genitori (/it/guide/)](https://www.kidamame.com/it/guide/): Indice delle guide pratiche in italiano su app calme, Montessori, tablet e viaggi offline.
+- [Press Kit (Italiano)](https://www.kidamame.com/it/press-kit/): Scheda informativa, descrizioni dell'app, linee guida del brand e materiali per la stampa.
 - [7 Migliori App da Installare sul Tablet dei Bambini](https://www.kidamame.com/it/guide/app-da-installare-tablet-bambini/): Selezione iniziale di app sicure e senza pubblicità per iPad e tablet Android.
 - [7 Migliori App 100% Offline per Bambini in Aereo, Treno e Auto](https://www.kidamame.com/it/guide/migliori-app-bambini-offline-viaggio/): App educative pronte in modalità aereo senza Wi-Fi né abbonamenti.
 - [7 Migliori App Calme per Bambini in Vacanza e al Ristorante](https://www.kidamame.com/it/guide/app-calme-bambini-vacanze-ristorante/): Giochi tranquilli, discreti e offline per ferie, attese al tavolo e giornate di pioggia.
@@ -76,6 +77,7 @@
 - [Kidamame France (Accueil)](https://www.kidamame.com/fr/): Présentation du studio indépendant Kidamame, mission et valeurs pour les familles.
 - [Kidamame Discovery (Français)](https://www.kidamame.com/fr/discovery/): Présentation complète de l'app éducative 100 % hors ligne avec 6 biomes, 120+ éléments et ~400 anecdotes nature en français.
 - [Guides pour Parents (/fr/guides/)](https://www.kidamame.com/fr/guides/): Index des guides pratiques en français sur les apps calmes, Montessori, tablette et voyages hors ligne.
+- [Kit presse (Français)](https://www.kidamame.com/fr/kit-presse/): Fiche d'information, descriptions de l'application, charte de marque et supports pour la presse.
 - [7 Meilleures Apps Hors Ligne pour Voyager](https://www.kidamame.com/fr/guides/meilleures-applications-enfants-hors-ligne-voyage/)
 - [7 Premières Apps à Installer sur une Tablette Enfant](https://www.kidamame.com/fr/guides/premieres-applications-installer-tablette-enfant/)
 - [7 Meilleures Apps Calmes pour Vacances et Restaurant](https://www.kidamame.com/fr/guides/applications-calmes-enfants-vacances-restaurant/)
@@ -101,6 +103,7 @@
 - [Kidamame Deutschland (Startseite)](https://www.kidamame.com/de/): Vorstellung des unabhängigen Eltern-Studios Kidamame, Mission und Werte für Familien.
 - [Kidamame Discovery (Deutsch)](https://www.kidamame.com/de/discovery/): Vollständige Übersicht zur 100 % Offline-Lern-App mit 6 Biomen, 120+ Elementen und ~400 Naturfakten auf Deutsch.
 - [Eltern-Ratgeber (/de/ratgeber/)](https://www.kidamame.com/de/ratgeber/): Alle deutschen Ratgeber zu ruhigen Kinder-Apps, Montessori, Tablet-Start und Offline-Reisen.
+- [Pressemappe (Deutsch)](https://www.kidamame.com/de/pressemappe/): Faktenblatt, App-Beschreibungen, Markenrichtlinien und Pressematerial.
 - [7 Beste 100 % Offline-Apps für Kinder auf Reisen](https://www.kidamame.com/de/ratgeber/beste-offline-apps-kinder-reisen-flug/)
 - [7 Beste Erste Apps für ein Kinder-Tablet](https://www.kidamame.com/de/ratgeber/erste-apps-kinder-tablet-installieren/)
 - [7 Beste Ruhige Apps für Urlaub & Restaurant](https://www.kidamame.com/de/ratgeber/ruhige-apps-kinder-urlaub-restaurant-regentage/)
@@ -126,6 +129,7 @@
 - [Kidamame Español (Inicio)](https://www.kidamame.com/es/): Presentación del estudio independiente Kidamame, misión y valores para familias.
 - [Kidamame Discovery (Español)](https://www.kidamame.com/es/discovery/): Descripción completa de la app educativa 100 % sin conexión con 6 biomas, 120+ elementos y ~400 curiosidades en español.
 - [Guías para Familias (/es/guias/)](https://www.kidamame.com/es/guias/): Índice completo en español sobre apps tranquilas, Montessori, tablet y viajes sin conexión.
+- [Kit de prensa (Español)](https://www.kidamame.com/es/kit-de-prensa/): Ficha técnica, descripciones de la app, guía de marca y materiales para prensa.
 - [7 Mejores Apps 100 % Sin Conexión para Viajar](https://www.kidamame.com/es/guias/mejores-apps-infantiles-sin-conexion-viajes/)
 - [7 Primeras Apps para Instalar en una Tablet Infantil](https://www.kidamame.com/es/guias/primeras-apps-instalar-tablet-ninos/)
 - [7 Mejores Apps Tranquilas para Vacaciones y Restaurantes](https://www.kidamame.com/es/guias/apps-tranquilas-ninos-vacaciones-restaurantes-lluvia/)
@@ -151,6 +155,7 @@
 - [Kidamame Português (Início)](https://www.kidamame.com/pt/): Apresentação do estúdio independente Kidamame, missão e valores para famílias.
 - [Kidamame Discovery (Português)](https://www.kidamame.com/pt/discovery/): Visão completa do app educativo 100% offline com 6 biomas, 120+ elementos e ~400 curiosidades em português.
 - [Guias para Famílias (/pt/guias/)](https://www.kidamame.com/pt/guias/): Índice completo em português sobre apps calmos, Montessori, tablet e viagens offline.
+- [Kit de imprensa (Português)](https://www.kidamame.com/pt/kit-de-imprensa/): Ficha técnica, descrições do app, diretrizes da marca e materiais para imprensa.
 - [7 Melhores Apps 100% Offline para Viajar](https://www.kidamame.com/pt/guias/melhores-apps-infantis-offline-viagens-voos/)
 - [7 Primeiros Apps para Instalar no Tablet Infantil](https://www.kidamame.com/pt/guias/primeiros-apps-instalar-tablet-criancas/)
 - [7 Melhores Apps Calmos para Férias e Restaurantes](https://www.kidamame.com/pt/guias/apps-calmos-criancas-ferias-restaurantes-chuva/)

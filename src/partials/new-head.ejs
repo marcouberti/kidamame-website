@@ -1,4 +1,15 @@
 <head>
+<%
+  const headSite = 'https://www.kidamame.com';
+  const headLc = locals.langConfig || { homePath: '/', discoveryPath: '/discovery/', pressKitPath: '/press-kit/' };
+  const headNavUi = (locals.ui && locals.ui.nav) || {};
+  const headNav = [
+    { name: 'Kidamame Discovery', path: headLc.discoveryPath },
+    { name: headNavUi.mission || 'Our Mission', path: headLc.homePath + '#mission' },
+    { name: headNavUi.values || 'Our Values', path: headLc.homePath + '#values' },
+    { name: (locals.ui && locals.ui.footer && locals.ui.footer.pressKit) || 'Press Kit', path: headLc.pressKitPath || '/press-kit/' }
+  ];
+%>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes, viewport-fit=cover" />
   <% if (locals.noindex) { %>
@@ -20,10 +31,10 @@
       <meta property="og:title" content="<%= locals.title || 'Kidamame | Calm, Safe & Offline Apps for Kids' %>" />
       <meta property="og:description"
         content="<%= locals.description || 'Calm, ad-free apps for kids 4-10. No subscription. No ads. No tracking. We inspire kids to explore the world beyond the screen through art and nature. 100% offline. Start the adventure!' %>" />
-      <meta property="og:image" content="<%= locals.ogImage || 'https://www.kidamame.com/images/hero_image.webp' %>" />
-      <meta property="og:image:width" content="2048" />
-      <meta property="og:image:height" content="1684" />
-      <meta property="og:image:alt" content="Kidamame Discovery - A calm, interactive world designed for families" />
+      <meta property="og:image" content="<%= locals.ogImage || 'https://www.kidamame.com/images/og_kidamame.jpg' %>" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content="<%= locals.title || 'Kidamame' %>" />
       <meta property="og:site_name" content="Kidamame" />
 
       <!-- Twitter -->
@@ -32,8 +43,8 @@
       <meta name="twitter:title" content="<%= locals.title || 'Kidamame | Calm, Safe & Offline Apps for Kids' %>" />
       <meta name="twitter:description"
         content="<%= locals.description || 'Calm, ad-free apps for kids 4-10. No subscription. No ads. No tracking. We inspire kids to explore the world beyond the screen through art and nature. 100% offline. Start the adventure!' %>" />
-      <meta name="twitter:image" content="<%= locals.ogImage || 'https://www.kidamame.com/images/hero_image.webp' %>" />
-      <meta name="twitter:image:alt" content="Kidamame Discovery - A calm, interactive world designed for families" />
+      <meta name="twitter:image" content="<%= locals.ogImage || 'https://www.kidamame.com/images/og_kidamame.jpg' %>" />
+      <meta name="twitter:image:alt" content="<%= locals.title || 'Kidamame' %>" />
 
       <!-- Canonical URL & Hreflang -->
       <link rel="canonical" href="<%= locals.url || 'https://www.kidamame.com/' %>">
@@ -88,32 +99,22 @@
         }
       },
       {
+        "@type": "WebSite",
+        "name": "Kidamame",
+        "url": "<%= headSite + headLc.homePath %>",
+        "inLanguage": "<%= locals.lang || 'en' %>",
+        "publisher": { "@type": "Organization", "name": "Kidamame" }
+      },
+      {
         "@type": "ItemList",
         "itemListElement": [
-          {
+          <% headNav.forEach(function(n, i) { %>{
             "@type": "SiteNavigationElement",
-            "position": 1,
-            "name": "Kidamame Discovery",
-            "url": "https://www.kidamame.com/discovery/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "position": 2,
-            "name": "Our Mission",
-            "url": "https://www.kidamame.com/#mission"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "position": 3,
-            "name": "Our Values",
-            "url": "https://www.kidamame.com/#values"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "position": 4,
-            "name": "Press Kit",
-            "url": "https://www.kidamame.com/press-kit/"
-          }
+            "position": <%= i + 1 %>,
+            "name": <%- JSON.stringify(n.name) %>,
+            "url": <%- JSON.stringify(headSite + n.path) %>
+          }<%= i < headNav.length - 1 ? ',' : '' %>
+          <% }); %>
         ]
       }
     ]

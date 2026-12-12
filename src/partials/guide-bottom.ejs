@@ -39,29 +39,6 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": <%- JSON.stringify(homeUrl) %>
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": <%- JSON.stringify(guidesLabel) %>,
-          "item": <%- JSON.stringify(guidesIndexUrl) %>
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": <%- JSON.stringify(currentGuide.shortTitle) %>,
-          "item": <%- JSON.stringify(guidesIndexUrl + currentGuide.slug + '/') %>
-        }
-      ]
-    },
-    {
       "@type": "Article",
       "headline": <%- JSON.stringify(currentGuide.title) %>,
       "description": <%- JSON.stringify(currentGuide.description) %>,
@@ -80,7 +57,7 @@
         }
       },
       "mainEntityOfPage": <%- JSON.stringify(guidesIndexUrl + currentGuide.slug + '/') %>,
-      "image": "https://www.kidamame.com/images/hero_image.webp"
+      "image": "https://www.kidamame.com/images/og_kidamame.jpg"
     }
   ]
 }

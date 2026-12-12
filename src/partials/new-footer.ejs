@@ -22,7 +22,7 @@
   <div class="footer-grid">
 
     <div class="footer-col">
-      <h5><%= ui.footer.followUs %></h5>
+      <h2><%= ui.footer.followUs %></h2>
       <a href="https://www.instagram.com/kidamame.official" target="_blank" rel="noopener noreferrer"><i
           class="fa-brands fa-instagram"></i> Instagram</a>
       <a href="https://pinterest.com/kidamame/" target="_blank" rel="noopener noreferrer"><i
@@ -41,24 +41,24 @@
           class="fa-regular fa-envelope"></i> Newsletter</a>
     </div>
     <div class="footer-col">
-      <h5><%= ui.footer.ourApps %></h5>
+      <h2><%= ui.footer.ourApps %></h2>
       <a href="<%= lc.discoveryPath %>"><i class="fa-solid fa-mobile-screen"></i>Kidamame Discovery</a>
-      <h5 class="footer-h5-spaced"><%= ui.footer.resources %></h5>
+      <h2 class="footer-h5-spaced"><%= ui.footer.resources %></h2>
       <a href="<%= lc.guidesPath %>"><i class="fa-solid fa-book-open"></i><%= ui.footer.parentingGuides %></a>
     </div>
     <div class="footer-col">
-      <h5><%= ui.footer.contactsMedia %></h5>
+      <h2><%= ui.footer.contactsMedia %></h2>
       <a href="mailto:info@kidamame.com"><i class="fa-regular fa-envelope"></i>info@kidamame.com</a>
       <a href="<%= lc.pressKitPath %>"><i class="fa-regular fa-folder-open"></i><%= ui.footer.pressKit %></a>
     </div>
     <div class="footer-col">
-      <h5><%= ui.footer.legal %></h5>
+      <h2><%= ui.footer.legal %></h2>
       <a href="/privacy/">Privacy
         Policy</a>
       <a href="/terms/">Terms of
         Service</a>
       <% if (hasTranslations) { %>
-      <h5 class="footer-h5-spaced"><%= ui.footer.language %></h5>
+      <h2 class="footer-h5-spaced"><%= ui.footer.language %></h2>
       <div class="footer-lang-grid">
         <% allLangs.forEach(function(item) { if (switchUrls[item.code]) { %>
           <a href="<%= switchUrls[item.code] %>" hreflang="<%= item.code %>"><i class="fa-solid fa-globe"></i><%= item.nativeName %></a>

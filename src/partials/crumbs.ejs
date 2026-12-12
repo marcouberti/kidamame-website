@@ -1,6 +1,25 @@
+<%
+  // Visible breadcrumb + matching BreadcrumbList structured data (same labels, absolute URLs).
+  // The current page (last item, no href) links to the canonical URL when the page provides one.
+  const crumbSite = 'https://www.kidamame.com';
+  const crumbAbs = function (href) { return /^https?:/.test(href) ? href : crumbSite + href; };
+  const crumbStrip = function (s) { return String(s).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim(); };
+  const crumbCurrent = locals.canonicalUrl || locals.crumbUrl;
+  const crumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map(function (item, i) {
+      const el = { '@type': 'ListItem', position: i + 1, name: crumbStrip(item.label) };
+      if (item.href) el.item = crumbAbs(item.href);
+      else if (crumbCurrent) el.item = crumbCurrent;
+      return el;
+    })
+  };
+%>
 <nav class="k-crumbs reveal" aria-label="Breadcrumb">
   <% items.forEach(function(item, i) { %>
     <% if (i > 0) { %><span class="k-crumbs-sep" aria-hidden="true">/</span><% } %>
     <% if (item.href) { %><a class="k-crumb" href="<%= item.href %>"><%- item.label %></a><% } else { %><span aria-current="page"><%- item.label %></span><% } %>
   <% }); %>
 </nav>
+<script type="application/ld+json"><%- JSON.stringify(crumbSchema) %></script>
