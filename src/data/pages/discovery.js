@@ -4,7 +4,7 @@
 module.exports = {
   en: {
     head: {
-      title: 'Kidamame Discovery | Calm, Offline Montessori Nature App for Kids',
+      title: 'Kidamame Discovery | Offline Montessori Nature App for Kids',
       description: 'Explore 6 interactive biomes, 120+ animals & plants, and 400 nature facts. Calm, Montessori-inspired app for kids 4-10. 100% offline, no ads, no subscriptions.',
       keywords: 'Kidamame Discovery, Montessori nature app for kids, offline kids app for flights, low stimulation apps for kids 4-10, no subscription kids apps, animal and biome app for kids, calm educational apps'
     },
@@ -143,7 +143,7 @@ module.exports = {
 
   it: {
     head: {
-      title: 'Kidamame Discovery | App natura e Montessori 100% offline per bambini',
+      title: 'Kidamame Discovery | App natura offline e Montessori',
       description: 'Esplora 6 biomi interattivi, oltre 120 animali e piante e circa 400 curiosità sulla natura. App educativa calma ispirata al metodo Montessori per bambini dai 4 ai 10 anni. 100% offline, senza pubblicità né abbonamenti.',
       keywords: 'Kidamame Discovery, app Montessori bambini, app natura e animali bambini, app offline per viaggi in aereo bambini, app bassa stimolazione bambini 4-10 anni, app senza abbonamento bambini'
     },

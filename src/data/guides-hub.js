@@ -20,7 +20,7 @@ module.exports = {
     readGuideLabel: 'Read guide'
   },
   it: {
-    headTitle: 'Guide per genitori su app educative, viaggi e tablet sicuri | Kidamame',
+    headTitle: 'Guide per genitori: app calme, offline e sicure | Kidamame',
     description: 'Guide pratiche scritte dai genitori che hanno creato Kidamame per scegliere le migliori app calme, Montessori, offline e senza pubblicità per bambini dai 4 ai 10 anni.',
     keywords: 'guide app bambini, migliori app tablet bambini, app offline bambini viaggi, app montessori bambini, app calme bassa stimolazione, app bambini senza pubblicità',
     homeLabel: 'Home',
@@ -37,7 +37,7 @@ module.exports = {
     readGuideLabel: 'Leggi la guida'
   },
   fr: {
-    headTitle: 'Guides pour Parents : Applications Éducatives Calmes & Hors Ligne | Kidamame',
+    headTitle: 'Guides parents : applis calmes et hors ligne | Kidamame',
     description: 'Guides pratiques rédigés par les parents derrière Kidamame pour choisir les meilleures applications calmes, Montessori, hors ligne et sans publicité pour les enfants de 4 à 10 ans.',
     keywords: 'guides applications enfants, meilleures applis tablette enfants, applis hors ligne voyage avion, applis montessori enfants, applis calmes sans publicité',
     homeLabel: 'Accueil',
@@ -54,7 +54,7 @@ module.exports = {
     readGuideLabel: 'Lire le guide'
   },
   de: {
-    headTitle: 'Eltern-Ratgeber für Ruhige, Werbefreie & Offline Lern-Apps | Kidamame',
+    headTitle: 'Eltern-Ratgeber: ruhige, werbefreie Kinder-Apps | Kidamame',
     description: 'Praktische Ratgeber von den Eltern hinter Kidamame zur Auswahl der besten ruhigen, Montessori-nahen, werbefreien und offline nutzbaren Kinder-Apps (4-10 Jahre).',
     keywords: 'ratgeber kinder apps, beste tablet apps kinder, offline apps reise flugzeug kinder, montessori apps kinder, werbefreie lernapps',
     homeLabel: 'Startseite',
@@ -71,7 +71,7 @@ module.exports = {
     readGuideLabel: 'Ratgeber lesen'
   },
   es: {
-    headTitle: 'Guías para Familias sobre Apps Educativas Calmas y Offline | Kidamame',
+    headTitle: 'Guías para familias: apps tranquilas y offline | Kidamame',
     description: 'Guías prácticas escritas por los padres detrás de Kidamame para elegir las mejores apps tranquilas, Montessori, sin anuncios y offline para niños de 4 a 10 años.',
     keywords: 'guias apps niños, mejores apps tablet infantil, juegos offline niños viaje avion, apps montessori niños, apps sin publicidad',
     homeLabel: 'Inicio',
@@ -88,7 +88,7 @@ module.exports = {
     readGuideLabel: 'Leer guía'
   },
   pt: {
-    headTitle: 'Guias para Famílias sobre Apps Educativos Calmos e Offline | Kidamame',
+    headTitle: 'Guias para famílias: apps calmos e offline | Kidamame',
     description: 'Guias práticos escritos pelos pais por trás do Kidamame para escolher os melhores apps calmos, Montessori, sem anúncios e offline para crianças de 4 a 10 anos.',
     keywords: 'guias apps crianças, melhores apps tablet infantil, jogos offline viagens aviao crianças, apps montessori infantis, apps sem anuncios',
     homeLabel: 'Início',

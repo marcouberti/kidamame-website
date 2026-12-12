@@ -3,7 +3,7 @@
 
 module.exports = {
   head: {
-    title: 'Kidamame | Apps Montessori tranquilas, sin anuncios y 100% offline para niños 4-10 años',
+    title: 'Kidamame | Apps infantiles tranquilas, offline, sin anuncios',
     description: 'Estudio independiente creado por padres. Desarrollamos apps educativas tranquilas de naturaleza y ciencia para niños de 4 a 10 años. 100% sin conexión, sin anuncios ni suscripciones.',
     keywords: 'apps educativas niños, apps sin anuncios niños, juegos offline niños viajes avión, apps Montessori 4-10 años, apps sin suscripción niños, Kidamame Discovery'
   },

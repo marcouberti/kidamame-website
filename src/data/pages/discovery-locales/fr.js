@@ -3,7 +3,7 @@
 
 module.exports = {
   head: {
-    title: 'Kidamame Discovery | Application Nature & Montessori 100% hors ligne pour enfants',
+    title: 'Kidamame Discovery | Appli nature Montessori hors ligne',
     description: 'Explorez 6 biomes interactifs, plus de 120 animaux et plantes et ~400 anecdotes scientifiques. Application calme inspirée de Montessori pour les 4-10 ans. 100% hors ligne, sans pub ni abonnement.',
     keywords: 'Kidamame Discovery, application Montessori enfants, appli nature animaux enfants, appli avion hors ligne enfants, jeux calmes 4-10 ans, sans abonnement enfants'
   },

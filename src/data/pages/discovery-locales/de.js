@@ -3,7 +3,7 @@
 
 module.exports = {
   head: {
-    title: 'Kidamame Discovery | Ruhige, 100% Offline Montessori-Naturapp für Kinder',
+    title: 'Kidamame Discovery | Ruhige Offline-Natur-App für Kinder',
     description: 'Entdeckt 6 interaktive Biome, über 120 Tiere & Pflanzen und ~400 Naturfakten. Ruhige Montessori-App für Kinder von 4 bis 10 Jahren. 100% offline, ohne Werbung und ohne Abo.',
     keywords: 'Kidamame Discovery, Montessori Natur App Kinder, Offline App Kinder Flugreise, ruhige Kinder App 4-10, Kinderapp ohne Abo'
   },
