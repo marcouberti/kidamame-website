@@ -8,6 +8,7 @@ const guidesHubCopy = require('./src/data/guides-hub');
 const { SUPPORTED_LANGS, GUIDES, getGuidesMeta, resolveGuideViewModel } = require('./src/data/guides');
 const { SITE_URL, LANG_CONFIG, TRANSLATION_GROUPS, getPageI18n } = require('./src/data/i18n');
 const UI_STRINGS = require('./src/data/ui-strings');
+const { getStoreBadges } = require('./src/data/store-badges');
 
 const srcDir = path.join(__dirname, 'src', 'pages');
 const templatesDir = path.join(__dirname, 'src', 'templates');
@@ -149,6 +150,7 @@ async function build() {
                 lang: i18n.lang,
                 langConfig: i18n.langConfig,
                 ui: UI_STRINGS[i18n.lang],
+                stores: getStoreBadges(i18n.lang),
                 allLangs: Object.values(LANG_CONFIG),
                 alternates: i18n.alternates,
                 switchUrls: i18n.switchUrls,
@@ -190,6 +192,7 @@ async function build() {
                 lang: pageI18n.lang,
                 langConfig: pageI18n.langConfig,
                 ui: UI_STRINGS[pageI18n.lang],
+                stores: getStoreBadges(pageI18n.lang),
                 allLangs: Object.values(LANG_CONFIG),
                 alternates: pageI18n.alternates,
                 switchUrls: pageI18n.switchUrls,

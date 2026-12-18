@@ -6,10 +6,6 @@
   keywords: home.head.keywords,
   url: canonicalUrl
 }) %>
-<%
-  const appStoreUrl = 'https://apps.apple.com/app/id6770446769';
-  const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.kidamame.discovery.app';
-%>
 
   <body>
     <%- include('../partials/new-nav', { overHero: true }) %>
@@ -26,14 +22,7 @@
               <h1 class="k-h1"><%- home.hero.h1Html %></h1>
               <p class="k-lead"><%= home.hero.desc %></p>
 
-              <div class="k-stores">
-                <a href="<%= appStoreUrl %>" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="156" height="52" />
-                </a>
-                <a href="<%= playStoreUrl %>" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="156" height="52" />
-                </a>
-              </div>
+              <%- include('../partials/store-badges', { appleAlt: home.storeBadges.appleAlt, googleAlt: home.storeBadges.googleAlt }) %>
               <p class="k-note"><%- home.cta.note %></p>
             </div>
 
@@ -125,16 +114,7 @@
                   <p><%= home.product.downloadDesc %></p>
                 </div>
               </div>
-              <div class="k-stores">
-                <a href="<%= appStoreUrl %>" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="156"
-                    height="52" loading="lazy" />
-                </a>
-                <a href="<%= playStoreUrl %>" target="_blank" rel="noopener noreferrer">
-                  <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="156"
-                    height="52" loading="lazy" />
-                </a>
-              </div>
+              <%- include('../partials/store-badges', { appleAlt: home.storeBadges.appleAlt, googleAlt: home.storeBadges.googleAlt, lazy: true }) %>
             </div>
           </div>
         </section>
@@ -177,16 +157,7 @@
                 <p class="k-eyebrow"><%= home.cta.label %></p>
                 <h2 class="k-h2"><%= home.cta.title %></h2>
                 <p class="k-lead"><%= home.cta.desc %></p>
-                <div class="k-stores">
-                  <a href="<%= appStoreUrl %>" target="_blank" rel="noopener noreferrer">
-                    <img src="/images/apple_store_badge.webp" alt="<%= home.storeBadges.appleAlt %>" width="156"
-                      height="52" loading="lazy" />
-                  </a>
-                  <a href="<%= playStoreUrl %>" target="_blank" rel="noopener noreferrer">
-                    <img src="/images/google_play_badge.webp" alt="<%= home.storeBadges.googleAlt %>" width="156"
-                      height="52" loading="lazy" />
-                  </a>
-                </div>
+                <%- include('../partials/store-badges', { appleAlt: home.storeBadges.appleAlt, googleAlt: home.storeBadges.googleAlt, lazy: true }) %>
                 <p class="k-note"><%- home.cta.note %></p>
               </div>
               <div class="k-cta-media">

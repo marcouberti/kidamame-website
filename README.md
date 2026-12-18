@@ -134,6 +134,7 @@ Before a release, update `lastmod` in `generateSitemap()` (`build.js`), which is
 
 - **Copy**: no em dashes in the guides (use commas, colons, parentheses or hyphens). Translations should be reviewed by a native speaker.
 - **Desktop line breaks** in headings use `<br class="k-br">`: they show only on wide screens, so smaller screens wrap naturally.
+- **Store badges**: official SVG artwork in `images/stores_badges/`, mapped per language in `src/data/store-badges.js` and rendered by `src/partials/store-badges.ejs`. Do not edit, recolour or animate it; keep it at least 40px high with clear space of 1/4 of its height. A new language needs its own pair of badges.
 - **Images**: keep them in `images/`, prefer `.webp`, give every content image an `alt` text in all languages, and avoid screenshots that show the game's interface (buttons, logo) where a clean illustration is wanted.
 - **Licensing**: only use assets we own or that are under a permissive license (the fonts are SIL OFL).
 - **Secrets**: never commit API keys, tokens, private IDs or `.env` files (they are listed in `.gitignore`).

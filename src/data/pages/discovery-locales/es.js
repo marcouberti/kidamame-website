@@ -9,7 +9,7 @@ module.exports = {
   },
   storeBadges: {
     appleAlt: 'Consíguelo en el App Store',
-    googleAlt: 'Disponible en Google Play'
+    googleAlt: 'Descargar en Google Play'
   },
   breadcrumbApps: 'Apps',
   h1Html: 'Kidamame <em>Discovery</em>',

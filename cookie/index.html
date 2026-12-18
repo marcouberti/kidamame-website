@@ -431,21 +431,17 @@
     transform: translateX(3px);
   }
 
+  /* Official badges: no hover motion, and the gap keeps the 1/4-height clear space both stores ask for */
   .k-stores {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 14px;
     align-items: center;
   }
 
   .k-stores a {
     display: block;
-    border-radius: 12px;
-    transition: transform .2s var(--k-ease);
-  }
-
-  .k-stores a:hover {
-    transform: translateY(-2px);
+    border-radius: 8px;
   }
 
   .k-stores img {
@@ -950,6 +946,10 @@
 
   .footer-bottom a {
     color: inherit;
+  }
+
+  .footer-bottom .store-credits {
+    margin-top: 12px;
   }
 
   /* ── LIGHTBOX ── */
@@ -3021,6 +3021,7 @@
       Via Casarola 13, 24032 Torre de' Busi (BG), Italy. VAT number
       04896640168 | REA BG 498984.
     </p>
+    <p class="store-credits">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
   </div>
 </footer>
 

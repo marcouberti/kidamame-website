@@ -453,21 +453,17 @@
     transform: translateX(3px);
   }
 
+  /* Official badges: no hover motion, and the gap keeps the 1/4-height clear space both stores ask for */
   .k-stores {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 14px;
     align-items: center;
   }
 
   .k-stores a {
     display: block;
-    border-radius: 12px;
-    transition: transform .2s var(--k-ease);
-  }
-
-  .k-stores a:hover {
-    transform: translateY(-2px);
+    border-radius: 8px;
   }
 
   .k-stores img {
@@ -972,6 +968,10 @@
 
   .footer-bottom a {
     color: inherit;
+  }
+
+  .footer-bottom .store-credits {
+    margin-top: 12px;
   }
 
   /* ── LIGHTBOX ── */
@@ -3171,12 +3171,13 @@
     <h3>Inizia a esplorare</h3>
     <p>Scarica gratis l&#39;app e prova il primo bioma con tuo figlio. Se vi piace, sblocchi tutti e 6 i biomi per sempre con un solo acquisto. Zero pubblicità, nessun abbonamento.</p>
   </div>
-  <div class="k-stores">
+  
+<div class="k-stores">
   <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
-    <img src="/images/apple_store_badge.webp" alt="Scarica su App Store" width="156" height="52" loading="lazy" />
+    <img src="/images/stores_badges/apple/IT/Download_on_App_Store/Black_lockup/SVG/Download_on_the_App_Store_Badge_IT_RGB_blk_100317.svg" alt="Scarica su App Store" width="156" height="52" loading="lazy" />
   </a>
   <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank" rel="noopener noreferrer">
-    <img src="/images/google_play_badge.webp" alt="Disponibile su Google Play" width="156" height="52" loading="lazy" />
+    <img src="/images/stores_badges/google/Badge_GetItOnGP_itit_Digital_Fullcolor_GooglePlay.svg" alt="Disponibile su Google Play" width="175" height="52" loading="lazy" />
   </a>
 </div>
 
@@ -3431,6 +3432,7 @@
       Via Casarola 13, 24032 Torre de' Busi (BG), Italy. P.IVA
       04896640168 | REA BG 498984.
     </p>
+    <p class="store-credits">Apple e il logo Apple sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi e aree geografiche. App Store è un marchio di servizio di Apple Inc. Google Play e il logo di Google Play sono marchi di Google LLC.</p>
   </div>
 </footer>
 

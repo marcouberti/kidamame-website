@@ -454,21 +454,17 @@
     transform: translateX(3px);
   }
 
+  /* Official badges: no hover motion, and the gap keeps the 1/4-height clear space both stores ask for */
   .k-stores {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 14px;
     align-items: center;
   }
 
   .k-stores a {
     display: block;
-    border-radius: 12px;
-    transition: transform .2s var(--k-ease);
-  }
-
-  .k-stores a:hover {
-    transform: translateY(-2px);
+    border-radius: 8px;
   }
 
   .k-stores img {
@@ -973,6 +969,10 @@
 
   .footer-bottom a {
     color: inherit;
+  }
+
+  .footer-bottom .store-credits {
+    margin-top: 12px;
   }
 
   /* ── LIGHTBOX ── */
@@ -3226,6 +3226,7 @@
       Via Casarola 13, 24032 Torre de' Busi (BG), Italy. USt-IdNr.
       04896640168 | REA BG 498984.
     </p>
+    <p class="store-credits">Apple und das Apple-Logo sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind. App Store ist eine Dienstleistungsmarke der Apple Inc. Google Play und das Google Play-Logo sind Marken von Google LLC.</p>
   </div>
 </footer>
 

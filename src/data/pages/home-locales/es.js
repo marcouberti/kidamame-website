@@ -9,7 +9,7 @@ module.exports = {
   },
   storeBadges: {
     appleAlt: 'Consíguelo en el App Store',
-    googleAlt: 'Disponible en Google Play'
+    googleAlt: 'Descargar en Google Play'
   },
   hero: {
     h1Html: 'Espacios seguros <br class="k-br">y tranquilos <br class="k-br">para&nbsp;<span>explorar</span> y&nbsp;<span>aprender.</span>',
