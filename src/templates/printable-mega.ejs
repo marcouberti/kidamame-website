@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<%
+  // Classroom bingo with the pictures of every biome. Data: src/data/pages/printables.js (buildMegaPage)
+  const siteBase = 'https://www.kidamame.com';
+  const data = page.mega;
+  const megabytes = function (bytes) {
+    return (bytes / 1e6).toLocaleString(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' MB';
+  };
+%>
+<%- include('../partials/new-head', {
+  title: page.head.title,
+  description: page.head.description,
+  keywords: page.head.keywords,
+  url: canonicalUrl,
+  ogImage: page.ogImage
+}) %>
+
+  <body>
+    <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
+
+      <main>
+        <!-- PAGE HEAD -->
+        <section class="k-page-head">
+          <div class="k-wrap">
+            <%- include('../partials/crumbs', { items: [
+              { label: ui.nav.home, href: langConfig.homePath },
+              { label: printables.index.crumb, href: printables.index.path },
+              { label: page.name }
+            ] }) %>
+            <h1 class="k-h1 k-h1--page reveal d1"><%- page.h1Html %></h1>
+            <p class="k-lead reveal d2"><%- page.leadHtml %></p>
+            <a href="#download" class="k-btn k-kit-jump reveal d3"><%= page.download.title %> <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+          </div>
+        </section>
+
+        <div class="k-pad">
+          <div class="k-wrap">
+            <figure class="k-figure k-figure--hero reveal">
+              <img src="<%= page.heroImage %>" alt="<%= page.heroAlt %>" fetchpriority="high" width="1920" height="960" />
+            </figure>
+          </div>
+        </div>
+
+        <!-- DOWNLOAD -->
+        <section class="k-sec k-sec--tight k-kit-downloads" id="download">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.download.title %></h2>
+            </div>
+            <article class="k-kit-card k-kit-card--wide reveal">
+              <div class="k-kit-preview k-kit-preview--pair">
+                <% page.previews.forEach(function(preview) { %>
+                  <img src="<%= preview.src %>" alt="<%= preview.alt %>" width="<%= preview.width %>" height="<%= preview.height %>" loading="lazy" />
+                <% }); %>
+              </div>
+              <h3><%= page.name %></h3>
+              <p><%= page.download.text %></p>
+              <p class="k-kit-meta"><%= page.download.age %> · <%= data.pdf.pages %> <%= page.download.pages %> A4 · <%= megabytes(data.pdf.bytes) %></p>
+              <a href="<%= page.pdfHref %>" class="k-btn" aria-label="<%= page.download.button %>: <%= page.name %>"><i class="fa-solid fa-download" aria-hidden="true"></i> <%= page.download.button %></a>
+            </article>
+            <p class="k-note k-kit-license"><%= page.download.license %></p>
+          </div>
+        </section>
+
+        <!-- WHAT IS IN THE PDF -->
+        <section class="k-sec k-sec--tight k-sec--quiet">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.insideTitle %></h2>
+            </div>
+            <ul class="k-kit-about" role="list">
+              <% page.inside.forEach(function(item) { %>
+                <li class="reveal">
+                  <h3><%= item[0] %></h3>
+                  <p><%= item[1] %></p>
+                </li>
+              <% }); %>
+            </ul>
+          </div>
+        </section>
+
+        <!-- HOW TO -->
+        <section class="k-sec k-sec--tight">
+          <div class="k-wrap k-kit-howto">
+            <div class="k-prose reveal">
+              <h2><%= page.howTo.title %></h2>
+              <ol>
+                <% data.steps.forEach(function(step) { %>
+                  <li><strong><%= step[0] %>.</strong> <%= step[1] %></li>
+                <% }); %>
+              </ol>
+              <h2><%= page.howTo.printTitle %></h2>
+              <ul>
+                <% data.print.forEach(function(item) { %>
+                  <li><%= item %></li>
+                <% }); %>
+              </ul>
+            </div>
+            <div class="k-prose reveal d1">
+              <h2><%= page.howTo.variantsTitle %></h2>
+              <ul>
+                <% data.variants.forEach(function(item) { %>
+                  <li><strong><%= item[0] %>.</strong> <%= item[1] %></li>
+                <% }); %>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- PICTURES -->
+        <section class="k-sec k-sec--tight k-sec--quiet">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.picturesTitle %></h2>
+              <p class="k-kit-intro"><%= page.picturesText %></p>
+            </div>
+            <div class="k-biomes">
+              <% page.biomes.forEach(function(biome) { %>
+                <section class="k-biome reveal" style="--biome: <%= biome.color %>">
+                  <header>
+                    <h3><%= biome.name %></h3>
+                    <a href="<%= biome.href %>"><%= page.kitLink %> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                  </header>
+                  <ul role="list">
+                    <% biome.pictures.forEach(function(picture) { %>
+                      <li><img src="<%= picture.image %>" alt="" width="480" height="480" loading="lazy" /><span><%= picture.name %></span></li>
+                    <% }); %>
+                  </ul>
+                </section>
+              <% }); %>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="k-sec">
+          <div class="k-wrap">
+            <div class="k-faq">
+              <div class="k-faq-head reveal">
+                <h2 class="k-h2"><%= page.faqTitle %></h2>
+              </div>
+              <div class="k-faq-list reveal d1">
+                <% page.faqs.forEach(function(item) { %>
+                  <details name="printable-faq">
+                    <summary><%= item.q %></summary>
+                    <p class="k-faq-a"><%- item.aHtml %></p>
+                  </details>
+                <% }); %>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- KITS -->
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.otherTitle %></h2>
+            </div>
+            <%- include('../partials/kit-cards', { kits: printables.kits, activities: printables.index.activities }) %>
+          </div>
+        </section>
+
+        <!-- STRUCTURED DATA: LEARNING RESOURCE & FAQ -->
+        <%
+          const stripHtml = (s) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+          const organization = { '@type': 'Organization', name: 'Kidamame', url: siteBase + langConfig.homePath };
+          const schemaGraph = {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'LearningResource',
+                name: page.name,
+                description: page.download.text,
+                learningResourceType: 'Game',
+                educationalUse: 'group work',
+                inLanguage: lang,
+                typicalAgeRange: '5-',
+                isAccessibleForFree: true,
+                datePublished: page.published,
+                url: canonicalUrl,
+                image: page.ogImage,
+                author: organization,
+                publisher: organization,
+                encoding: {
+                  '@type': 'MediaObject',
+                  contentUrl: page.pdfHref,
+                  encodingFormat: 'application/pdf',
+                  contentSize: String(data.pdf.bytes)
+                }
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: page.faqs.map(function(f) {
+                  return { '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: stripHtml(f.aHtml) } };
+                })
+              }
+            ]
+          };
+        %>
+        <script type="application/ld+json">
+          <%- JSON.stringify(schemaGraph, null, 2) %>
+        </script>
+
+        <!-- APP -->
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap">
+            <%- include('../partials/cta-card', {
+              eyebrow: null,
+              title: page.cta.title,
+              desc: page.cta.desc,
+              note: null,
+              appleAlt: ui.downloadCard.appleAlt,
+              googleAlt: ui.downloadCard.googleAlt,
+              image: '/images/alps_empty_HD.webp',
+              imageAlt: ''
+            }) %>
+          </div>
+        </section>
+      </main>
+
+      <%- include('../partials/new-footer') %>
+  </body>
+
+</html>

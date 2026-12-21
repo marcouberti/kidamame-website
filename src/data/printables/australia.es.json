@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js australia es --web",
+  "cards": {
+    "file": "animales-de-australia-tarjetas-de-tres-partes.pdf",
+    "bytes": 1414425,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animales-de-australia-bingo.pdf",
+    "bytes": 822670,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Canguro rojo",
+      "fact": "El canguro rojo salta empleando los tendones de sus patas como si fueran resortes elásticos. Así consigue dar saltos de hasta 9 metros y desplazarse durante kilómetros sin cansarse.",
+      "image": "/images/printables/australia/kangaroo.webp"
+    },
+    {
+      "name": "Emú",
+      "fact": "El padre emú es un ejemplo de dedicación: cuando la madre pone los grandes huevos verde oscuro, él los incuba en solitario durante dos meses y cría a los polluelos con esmero.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "Equidna",
+      "fact": "El equidna es un mamífero asombroso llamado monotrema: ¡pone huevos en lugar de dar a luz a crías vivas!",
+      "image": "/images/printables/australia/echidna.webp"
+    },
+    {
+      "name": "Dingo",
+      "fact": "El dingo es el perro salvaje de Australia. A diferencia de los perros domésticos, casi nunca ladra: para comunicarse con la manada aúlla, sobre todo al atardecer y por la noche, exactamente como los lobos.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "Cacatúa galah",
+      "fact": "Las cacatúas galah eligen una pareja para toda la vida. A menudo se las ve volar en pareja dentro de la bandada.",
+      "image": "/images/printables/australia/galah.webp"
+    },
+    {
+      "name": "Diablo espinoso",
+      "fact": "¡El diablo espinoso puede beber agua con las patas! Al pisar arena húmeda, la humedad asciende por capilaridad a través de finísimos canales entre sus escamas hasta llegar directamente a su boca.",
+      "image": "/images/printables/australia/thorny-devil.webp"
+    },
+    {
+      "name": "Dragón barbudo",
+      "fact": "Cuando se siente amenazado, infla la piel espinosa que tiene bajo la barbilla para parecer más grande y fiero, ¡como si tuviera barba!",
+      "image": "/images/printables/australia/bearded-dragon.webp"
+    },
+    {
+      "name": "Águila audaz",
+      "fact": "El águila audaz es la rapaz más grande de Australia. Posee una imponente envergadura alar de hasta 2,8 metros.",
+      "image": "/images/printables/australia/wedge-tailed-eagle.webp"
+    },
+    {
+      "name": "Varano perentie",
+      "fact": "El varano perentie es el lagarto más grande de Australia: ¡puede alcanzar hasta dos metros y medio de longitud!",
+      "image": "/images/printables/australia/perentie.webp"
+    },
+    {
+      "name": "Dromedario australiano",
+      "fact": "Sus jorobas no almacenan agua, sino grasa. Esta extraordinaria reserva de energía les permite aguantar semanas enteras en el desierto sin comer.",
+      "image": "/images/printables/australia/dromedary.webp"
+    },
+    {
+      "name": "Ratón saltarín de spinifex",
+      "fact": "Sus enormes orejas le sirven para detectar depredadores y disipar el calor corporal. Durante las horas más calurosas se refugia en su profunda madriguera junto a toda su familia.",
+      "image": "/images/printables/australia/hopping-mouse.webp"
+    },
+    {
+      "name": "Topo marsupial",
+      "fact": "Aunque parece un topo común, es un marsupial emparentado con los canguros. Su bolsa de cría tiene una ingeniosa adaptación: se abre hacia atrás para que no le entre arena mientras excava.",
+      "image": "/images/printables/australia/marsupial-mole.webp"
+    },
+    {
+      "name": "Wallaby",
+      "fact": "Los wallabies parecen canguros pequeños, pero son todavía más ágiles. El wallaby de las rocas, por ejemplo, salta de roca en roca por paredes tan verticales que parecen imposibles de escalar.",
+      "image": "/images/printables/australia/wallaby.webp"
+    },
+    {
+      "name": "Bumerán",
+      "fact": "El bumerán es una herramienta con muchísimos usos: los pueblos aborígenes australianos lo utilizaban para cazar, pero también para cavar y cortar. Además, aún hoy hacen chocar dos bumeranes para marcar el ritmo de sus cantos.",
+      "image": "/images/printables/australia/boomerang.webp"
+    },
+    {
+      "name": "Uluru",
+      "fact": "Uluru cambia de color a lo largo del día y, al atardecer, se ilumina con un rojo intenso, como si ardiera. Esto se debe al hierro oxidado de la roca, que refleja la cálida luz de la tarde.",
+      "image": "/images/printables/australia/uluru.webp"
+    },
+    {
+      "name": "Eucalipto fantasma",
+      "fact": "Este árbol luce una corteza blanca y lisa que resalta con fuerza frente a las rocas rojas y el cielo azul. ¡De noche parece un auténtico fantasma en medio del desierto!",
+      "image": "/images/printables/australia/ghost-gum.webp"
+    },
+    {
+      "name": "Hormiga de la miel",
+      "fact": "Las hormigas de la miel tienen un método asombroso para almacenar reservas: ¡algunas obreras se transforman en auténticas despensas vivientes!",
+      "image": "/images/printables/australia/honey-ant.webp"
+    },
+    {
+      "name": "Escorpión fluorescente",
+      "fact": "Los escorpiones esconden un secreto fascinante: si los iluminas en la oscuridad con luz ultravioleta, brillan con un intenso tono verde azulado. Los científicos usan este truco para hallarlos de noche, aunque todavía no saben para qué les sirve ese brillo.",
+      "image": "/images/printables/australia/glowing-scorpion.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Equidna",
+    "Diablo espinoso",
+    "Dingo",
+    "Canguro rojo",
+    "Emú",
+    "Cacatúa galah"
+  ],
+  "demo": [
+    {
+      "name": "EMÚ",
+      "fact": "El padre emú es un ejemplo de dedicación: cuando la madre pone los grandes huevos verde oscuro, él los incuba en solitario durante dos meses y cría a los polluelos con esmero.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "DINGO",
+      "fact": "El dingo es el perro salvaje de Australia. A diferencia de los perros domésticos, casi nunca ladra: para comunicarse con la manada aúlla, sobre todo al atardecer y por la noche, exactamente como los lobos.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "EQUIDNA",
+      "fact": "El equidna es un mamífero asombroso llamado monotrema: ¡pone huevos en lugar de dar a luz a crías vivas!",
+      "image": "/images/printables/australia/echidna.webp"
+    }
+  ]
+}

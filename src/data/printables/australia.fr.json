@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js australia fr --web",
+  "cards": {
+    "file": "animaux-d-australie-cartes-de-nomenclature.pdf",
+    "bytes": 1415186,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animaux-d-australie-loto.pdf",
+    "bytes": 823172,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Kangourou roux",
+      "fact": "Le kangourou roux se sert des tendons de ses pattes comme de ressorts. Grâce à eux, il peut faire des bonds de 9 mètres et sauter pendant des kilomètres sans se fatiguer !",
+      "image": "/images/printables/australia/kangaroo.webp"
+    },
+    {
+      "name": "Émeu",
+      "fact": "Le papa émeu est un parent extraordinaire : après que la maman a pondu ses gros œufs vert foncé, il les couve tout seul pendant deux mois, puis s’occupe des poussins jusqu’à ce qu’ils soient grands.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "Échidné",
+      "fact": "L’échidné est un mammifère vraiment pas comme les autres : il pond des œufs, au lieu de mettre au monde des bébés !",
+      "image": "/images/printables/australia/echidna.webp"
+    },
+    {
+      "name": "Dingo",
+      "fact": "Le dingo est le chien sauvage d’Australie. Contrairement aux chiens de la maison, il n’aboie presque jamais : pour appeler sa meute, il hurle, surtout au coucher du soleil et la nuit, comme les loups !",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "Cacatoès rosalbin",
+      "fact": "Les cacatoès rosalbins restent avec le même partenaire toute leur vie. Dans le groupe, on les voit souvent voler par deux.",
+      "image": "/images/printables/australia/galah.webp"
+    },
+    {
+      "name": "Diable épineux",
+      "fact": "Le diable épineux peut même boire avec ses pattes ! Quand il marche sur du sable mouillé, l’eau monte toute seule dans de tout petits canaux cachés entre ses écailles, jusqu’à sa bouche.",
+      "image": "/images/printables/australia/thorny-devil.webp"
+    },
+    {
+      "name": "Dragon barbu",
+      "fact": "Lorsqu’il se sent menacé, il gonfle la peau épineuse sous son menton pour paraître plus grand et plus effrayant, comme s’il avait une barbe !",
+      "image": "/images/printables/australia/bearded-dragon.webp"
+    },
+    {
+      "name": "Aigle d’Australie",
+      "fact": "L’aigle d’Australie est le plus grand rapace du continent. Son envergure peut atteindre 2,8 mètres !",
+      "image": "/images/printables/australia/wedge-tailed-eagle.webp"
+    },
+    {
+      "name": "Varan perentie",
+      "fact": "Le varan perentie est le plus grand lézard d’Australie : il peut mesurer jusqu’à 2,5 mètres de long !",
+      "image": "/images/printables/australia/perentie.webp"
+    },
+    {
+      "name": "Dromadaire d’Australie",
+      "fact": "Leur bosse n’est pas remplie d’eau, mais de graisse. C’est leur réserve d’énergie : grâce à elle, ils peuvent rester des semaines dans le désert sans manger !",
+      "image": "/images/printables/australia/dromedary.webp"
+    },
+    {
+      "name": "Souris sauteuse du spinifex",
+      "fact": "Ses grandes oreilles l’aident à entendre les prédateurs et à se rafraîchir. Aux heures les plus chaudes, elle se cache au fond de son terrier, où elle vit avec toute sa famille.",
+      "image": "/images/printables/australia/hopping-mouse.webp"
+    },
+    {
+      "name": "Taupe marsupiale",
+      "fact": "Elle ressemble à une taupe, mais c’est en fait un marsupial, tout comme le kangourou ! Elle a donc une poche sur le ventre, mais la sienne s’ouvre vers l’arrière : ainsi, le sable n’y entre pas pendant qu’elle creuse.",
+      "image": "/images/printables/australia/marsupial-mole.webp"
+    },
+    {
+      "name": "Wallaby",
+      "fact": "Les wallabies ressemblent à de petits kangourous, mais ils sont encore plus agiles ! Le wallaby des rochers, par exemple, bondit de rocher en rocher sur des falaises si raides qu’elles semblent impossibles à escalader.",
+      "image": "/images/printables/australia/wallaby.webp"
+    },
+    {
+      "name": "Boomerang",
+      "fact": "Le boomerang sert à plein de choses ! Les peuples aborigènes d’Australie l’utilisaient pour chasser, mais aussi pour creuser ou couper. Et aujourd’hui encore, ils tapent deux boomerangs l’un contre l’autre pour suivre le rythme de leurs chants.",
+      "image": "/images/printables/australia/boomerang.webp"
+    },
+    {
+      "name": "Uluru",
+      "fact": "Uluru change de couleur au fil de la journée. Au coucher du soleil, il devient tout rouge, comme s’il était en feu ! C’est grâce au fer rouillé dans la roche, qui renvoie la lumière chaude du soir.",
+      "image": "/images/printables/australia/uluru.webp"
+    },
+    {
+      "name": "Gommier fantôme",
+      "fact": "Cet arbre a une écorce blanche et lisse qui ressort sur la roche rouge et le ciel bleu. La nuit, on dirait un fantôme !",
+      "image": "/images/printables/australia/ghost-gum.webp"
+    },
+    {
+      "name": "Fourmi pot-de-miel",
+      "fact": "Les fourmis pot-de-miel ont une drôle de façon de garder leur nourriture : certaines d’entre elles deviennent de vrais garde-manger vivants !",
+      "image": "/images/printables/australia/honey-ant.webp"
+    },
+    {
+      "name": "Scorpion fluorescent",
+      "fact": "Les scorpions cachent un secret : si on les éclaire avec une lampe à ultraviolets dans le noir, ils brillent d’un bleu-vert éclatant ! Les scientifiques utilisent cette astuce pour les trouver la nuit, mais ils ne savent toujours pas à quoi sert cette lueur.",
+      "image": "/images/printables/australia/glowing-scorpion.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Échidné",
+    "Diable épineux",
+    "Dingo",
+    "Kangourou roux",
+    "Émeu",
+    "Cacatoès rosalbin"
+  ],
+  "demo": [
+    {
+      "name": "ÉMEU",
+      "fact": "Le papa émeu est un parent extraordinaire : après que la maman a pondu ses gros œufs vert foncé, il les couve tout seul pendant deux mois, puis s’occupe des poussins jusqu’à ce qu’ils soient grands.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "DINGO",
+      "fact": "Le dingo est le chien sauvage d’Australie. Contrairement aux chiens de la maison, il n’aboie presque jamais : pour appeler sa meute, il hurle, surtout au coucher du soleil et la nuit, comme les loups !",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "ÉCHIDNÉ",
+      "fact": "L’échidné est un mammifère vraiment pas comme les autres : il pond des œufs, au lieu de mettre au monde des bébés !",
+      "image": "/images/printables/australia/echidna.webp"
+    }
+  ]
+}

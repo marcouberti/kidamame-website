@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js sonoran fr --web",
+  "cards": {
+    "file": "animaux-du-desert-de-sonora-cartes-de-nomenclature.pdf",
+    "bytes": 1584066,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animaux-du-desert-de-sonora-loto.pdf",
+    "bytes": 1136147,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Coyote",
+      "fact": "Les coyotes adorent chanter ! La nuit, ils discutent avec leur famille en donnant de magnifiques concerts de hurlements qui résonnent à travers le désert.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "Géocoucou",
+      "fact": "Le géocoucou vole très peu, et pas de bon cœur. Mais il court jusqu’à 30 km/h ! Il tient sa longue queue bien droite derrière lui, comme un gouvernail, pour tourner d’un coup.",
+      "image": "/images/printables/sonoran/roadrunner.webp"
+    },
+    {
+      "name": "Serpent à sonnette",
+      "fact": "Chaque fois qu’il mue, un nouvel anneau s’ajoute à sa sonnette. Comme cela arrive plusieurs fois par an et que les plus vieux anneaux se brisent parfois, les compter ne permet pas de connaître son âge !",
+      "image": "/images/printables/sonoran/rattlesnake.webp"
+    },
+    {
+      "name": "Tortue du désert",
+      "fact": "Les tortues du désert vivent très, très longtemps, bien plus que presque tous leurs voisins ! Elles peuvent dépasser cinquante ans, et certaines arrivent même à quatre-vingts : ce sont les vraies mamies du désert.",
+      "image": "/images/printables/sonoran/desert-tortoise.webp"
+    },
+    {
+      "name": "Monstre de Gila",
+      "fact": "Il a une queue bien grosse et ronde, où il garde des réserves de graisse. Grâce à cette astuce, il peut tenir des mois quand il ne trouve pas à manger.",
+      "image": "/images/printables/sonoran/gila-monster.webp"
+    },
+    {
+      "name": "Lynx roux",
+      "fact": "Le lynx roux a une toute petite queue, d’à peine quinze centimètres, comme si on l’avait coupée. C’est de là que vient son nom anglais, « bobcat » : le chat à la queue courte.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    },
+    {
+      "name": "Puma",
+      "fact": "Le puma ne rugit jamais. Il ronronne, miaule et feule comme un chat de salon, et appelle ses petits par un sifflement aigu.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "Pécari",
+      "fact": "Le pécari ne dort jamais seul. Quand vient la nuit froide du désert, toute la bande se serre bien fort pour avoir chaud.",
+      "image": "/images/printables/sonoran/javelina.webp"
+    },
+    {
+      "name": "Coati",
+      "fact": "Les coatis sont des cousins des ratons laveurs. Quand ils marchent, ils lèvent leur longue queue rayée bien droite, comme un drapeau. Grâce à ça, personne ne se perd !",
+      "image": "/images/printables/sonoran/coati.webp"
+    },
+    {
+      "name": "Mouflon du désert",
+      "fact": "Quand deux béliers s’affrontent, ils foncent l’un sur l’autre et se cognent les cornes à plus de 30 km/h. Le choc est si fort qu’on l’entend à plus d’un kilomètre !",
+      "image": "/images/printables/sonoran/bighorn-sheep.webp"
+    },
+    {
+      "name": "Grand-duc d’Amérique",
+      "fact": "Le grand-duc d’Amérique a sur la tête deux grandes touffes de plumes qui ressemblent à des oreilles de chat. Mais ses vraies oreilles, ce sont deux fentes bien cachées sur les côtés !",
+      "image": "/images/printables/sonoran/great-horned-owl.webp"
+    },
+    {
+      "name": "Cerf-mulet",
+      "fact": "On l’appelle cerf-mulet à cause de ses immenses oreilles, comme celles d’un mulet. Il peut les tourner chacune de son côté pour écouter dans deux directions à la fois !",
+      "image": "/images/printables/sonoran/mule-deer.webp"
+    },
+    {
+      "name": "Pygargue à tête blanche",
+      "fact": "Le pygargue ne naît pas avec la tête blanche : quand il est jeune, il est tout marron ! C’est seulement vers cinq ans que les plumes de sa tête et de sa queue deviennent d’un blanc éclatant.",
+      "image": "/images/printables/sonoran/bald-eagle.webp"
+    },
+    {
+      "name": "Cactus saguaro",
+      "fact": "Le saguaro est le plus grand cactus des États-Unis et peut dépasser 12 mètres de haut. Il vit plus de 150 ans, mais pousse très lentement : son premier bras n’apparaît que vers 50 ans !",
+      "image": "/images/printables/sonoran/saguaro.webp"
+    },
+    {
+      "name": "Mygale du désert",
+      "fact": "Quand elle devient trop grande, elle sort de sa vieille peau, comme d’un costume trop petit. Elle laisse derrière elle une copie parfaite et vide, qui ressemble à une araignée fantôme !",
+      "image": "/images/printables/sonoran/desert-tarantula.webp"
+    },
+    {
+      "name": "Buse de Harris",
+      "fact": "Parfois, une buse de Harris grimpe sur le dos d’une autre, tout en haut d’un cactus, pour voir plus loin !",
+      "image": "/images/printables/sonoran/harriss-hawk.webp"
+    },
+    {
+      "name": "Antilocapre",
+      "fact": "Ses yeux sont presque aussi gros que ceux d’un éléphant ! Grâce à eux, il voit si loin qu’il peut repérer un coyote qui bouge à des kilomètres.",
+      "image": "/images/printables/sonoran/pronghorn.webp"
+    },
+    {
+      "name": "Virevoltant",
+      "fact": "À la fin de l’été, le virevoltant sèche, se détache de ses racines et se met à rouler, poussé par le vent.",
+      "image": "/images/printables/sonoran/tumbleweed.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Tortue du désert",
+    "Serpent à sonnette",
+    "Géocoucou",
+    "Coyote",
+    "Puma",
+    "Lynx roux"
+  ],
+  "demo": [
+    {
+      "name": "PUMA",
+      "fact": "Le puma ne rugit jamais. Il ronronne, miaule et feule comme un chat de salon, et appelle ses petits par un sifflement aigu.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "COYOTE",
+      "fact": "Les coyotes adorent chanter ! La nuit, ils discutent avec leur famille en donnant de magnifiques concerts de hurlements qui résonnent à travers le désert.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "GÉOCOUCOU",
+      "fact": "Le géocoucou vole très peu, et pas de bon cœur. Mais il court jusqu’à 30 km/h ! Il tient sa longue queue bien droite derrière lui, comme un gouvernail, pour tourner d’un coup.",
+      "image": "/images/printables/sonoran/roadrunner.webp"
+    }
+  ]
+}

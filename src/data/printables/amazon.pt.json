@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js amazon pt --web",
+  "cards": {
+    "file": "animais-da-amazonia-cartoes-de-3-partes.pdf",
+    "bytes": 1790038,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animais-da-amazonia-bingo.pdf",
+    "bytes": 1079932,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Onça-pintada",
+      "fact": "Diferente de quase todos os outros felinos, a onça-pintada adora água! Ela nada super bem e costuma caçar nos rios da floresta, onde captura peixes, tartarugas e até jacarés pequenos.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "Bicho-preguiça",
+      "fact": "Eles passam quase a vida inteira protegidos no alto dos galhos e só descem até o chão uma vez por semana para fazer cocô!",
+      "image": "/images/printables/amazon/sloth.webp"
+    },
+    {
+      "name": "Tucano",
+      "fact": "O bico do tucano funciona como um ar-condicionado natural! Ao bombear sangue para o bico, a ave consegue liberar calor do corpo para se refrescar nos dias mais quentes da floresta.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "Capivara",
+      "fact": "Elas são famosas por serem animais muito mansos e tranquilos. Os passarinhos vivem pousando nas costas delas numa boa para descansar ou para bicar insetos!",
+      "image": "/images/printables/amazon/capybara.webp"
+    },
+    {
+      "name": "Tamanduá-bandeira",
+      "fact": "O tamanduá-bandeira tem um truque para comer em paz: quando enfia o focinho dentro de um formigueiro, ele fecha bem as narinas. Desse jeito, nem formigas nem terra conseguem entrar no nariz dele.",
+      "image": "/images/printables/amazon/anteater.webp"
+    },
+    {
+      "name": "Arara-azul",
+      "fact": "A arara-azul tem um bico curvo e fortíssimo, capaz de quebrar coquinhos de palmeira tão duros que nós precisaríamos de um martelo para abrir.",
+      "image": "/images/printables/amazon/hyacinth-macaw.webp"
+    },
+    {
+      "name": "Sapo-ponta-de-flecha",
+      "fact": "Na floresta tropical, a maioria dos animais tenta não ser vista. Mas os sapinhos-ponta-de-flecha fazem o oposto: eles têm cores superchamativas porque são venenosos, avisando os predadores para ficarem bem longe!",
+      "image": "/images/printables/amazon/dart-frog.webp"
+    },
+    {
+      "name": "Ariranha",
+      "fact": "As ariranhas são muito tagarelas! Elas conversam o tempo todo com a família usando guinchos engraçados, bufadas e roncos.",
+      "image": "/images/printables/amazon/giant-otter.webp"
+    },
+    {
+      "name": "Bugio",
+      "fact": "Eles têm uma cauda preênsil fortíssima que funciona como uma quinta mão. Usam a cauda para segurar galhos e ficar pendurados de cabeça para baixo com total segurança.",
+      "image": "/images/printables/amazon/howler-monkey.webp"
+    },
+    {
+      "name": "Jacaré",
+      "fact": "Os jacarés são parentes dos crocodilos e vivem nos rios da Amazônia. Um deles é o jacaré-tinga, também chamado de jacaré-de-óculos porque tem uma saliência de osso entre os olhos que parece uma armação de óculos.",
+      "image": "/images/printables/amazon/caiman.webp"
+    },
+    {
+      "name": "Borboleta-morfo",
+      "fact": "As borboletas-morfo sentem o gosto das coisas com as patinhas! Elas têm sensores de paladar nas pernas: assim que pousam numa fruta, já sabem na hora se ela está boa para comer.",
+      "image": "/images/printables/amazon/morpho-butterfly.webp"
+    },
+    {
+      "name": "Boto-cor-de-rosa",
+      "fact": "Esses botos simpáticos são cor-de-rosa de verdade! Quando ficam animados ou brincam bastante, ganham um tom de rosa ainda mais forte, igualzinho a nós quando ficamos corados.",
+      "image": "/images/printables/amazon/pink-dolphin.webp"
+    },
+    {
+      "name": "Sucuri",
+      "fact": "A sucuri-verde é a cobra mais pesada do mundo. Um exemplar grandalhão pode passar de 5 metros de comprimento e pesar mais de 100 quilos!",
+      "image": "/images/printables/amazon/anaconda.webp"
+    },
+    {
+      "name": "Piranha",
+      "fact": "As piranhas têm dentes triangulares superafiados que se encaixam perfeitamente como um zíper quando fecham a boca.",
+      "image": "/images/printables/amazon/piranha.webp"
+    },
+    {
+      "name": "Jaguatirica",
+      "fact": "Embora pareça um gatinho fofo, ela é uma caçadora silvestre incrível. Caça principalmente no chão, mas também é ótima para subir em árvores e nadar.",
+      "image": "/images/printables/amazon/ocelot.webp"
+    },
+    {
+      "name": "Formiga-cortadeira",
+      "fact": "As formigas-cortadeiras não comem as folhas que carregam. Elas levam as folhas para baixo da terra para cultivar um fungo branquinho e macio, que é o verdadeiro alimento delas.",
+      "image": "/images/printables/amazon/leafcutter-ant.webp"
+    },
+    {
+      "name": "Cogumelos",
+      "fact": "À noite, na Floresta Amazônica, alguns cogumelos brilham com uma luzinha verde, parecendo pequenas lanternas encantadas.",
+      "image": "/images/printables/amazon/fungi.webp"
+    },
+    {
+      "name": "Floresta amazônica",
+      "fact": "A Amazônia é a maior floresta tropical do mundo. Ela é chamada de floresta pluvial porque chove muito por aqui, quase todos os dias, e todo esse calor com tanta água cria uma mata verdinha e cheia de vida.",
+      "image": "/images/printables/amazon/rainforest.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Capivara",
+    "Sapo-ponta-de-flecha",
+    "Bicho-preguiça",
+    "Tucano",
+    "Onça-pintada",
+    "Tamanduá-bandeira"
+  ],
+  "demo": [
+    {
+      "name": "TUCANO",
+      "fact": "O bico do tucano funciona como um ar-condicionado natural! Ao bombear sangue para o bico, a ave consegue liberar calor do corpo para se refrescar nos dias mais quentes da floresta.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "CAPIVARA",
+      "fact": "Elas são famosas por serem animais muito mansos e tranquilos. Os passarinhos vivem pousando nas costas delas numa boa para descansar ou para bicar insetos!",
+      "image": "/images/printables/amazon/capybara.webp"
+    },
+    {
+      "name": "ONÇA-PINTADA",
+      "fact": "Diferente de quase todos os outros felinos, a onça-pintada adora água! Ela nada super bem e costuma caçar nos rios da floresta, onde captura peixes, tartarugas e até jacarés pequenos.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    }
+  ]
+}

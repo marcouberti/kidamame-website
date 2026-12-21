@@ -1,6 +1,6 @@
 <%
   const langCode = locals.lang || 'en';
-  const lc = locals.langConfig || { homePath: '/', discoveryPath: '/discovery/', guidesPath: '/guides/', label: 'EN' };
+  const lc = locals.langConfig || { homePath: '/', discoveryPath: '/discovery/', guidesPath: '/guides/', printablesPath: '/printables/', label: 'EN' };
   const ui = locals.ui || require('../data/ui-strings')[langCode];
   const allLangs = locals.allLangs || Object.values(require('../data/i18n').LANG_CONFIG);
   const switchUrls = locals.switchUrls || { en: '/' };
@@ -9,11 +9,13 @@
     ? [
         { href: lc.homePath, label: ui.nav.home },
         { href: lc.discoveryPath, label: ui.nav.apps },
+        { href: lc.printablesPath, label: ui.nav.printables },
         { href: '#footer', label: ui.nav.contacts }
       ]
     : [
         { href: '#mission', label: ui.nav.mission },
         { href: lc.discoveryPath, label: ui.nav.apps },
+        { href: lc.printablesPath, label: ui.nav.printables },
         { href: '#values', label: ui.nav.values },
         { href: '#footer', label: ui.nav.contacts }
       ];

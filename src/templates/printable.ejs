@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<%
+  const siteBase = 'https://www.kidamame.com';
+  const kit = page.kit;
+  const megabytes = function (bytes) {
+    return (bytes / 1e6).toLocaleString(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' MB';
+  };
+%>
+<%- include('../partials/new-head', {
+  title: page.head.title,
+  description: page.head.description,
+  keywords: page.head.keywords,
+  url: canonicalUrl,
+  ogImage: page.ogImage
+}) %>
+
+  <body>
+    <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
+
+      <main>
+        <!-- PAGE HEAD -->
+        <section class="k-page-head">
+          <div class="k-wrap">
+            <%- include('../partials/crumbs', { items: [
+              { label: ui.nav.home, href: langConfig.homePath },
+              { label: printables.index.crumb, href: printables.index.path },
+              { label: page.name }
+            ] }) %>
+            <h1 class="k-h1 k-h1--page reveal d1"><%- page.h1Html %></h1>
+            <p class="k-lead reveal d2"><%- page.leadHtml %></p>
+            <a href="#download" class="k-btn k-kit-jump reveal d3"><%= page.downloads.title %> <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+          </div>
+        </section>
+
+        <div class="k-pad">
+          <div class="k-wrap">
+            <figure class="k-figure k-figure--hero reveal">
+              <img src="<%= page.heroImage %>" alt="<%= page.heroAlt %>" fetchpriority="high" width="1920" height="960" />
+            </figure>
+          </div>
+        </div>
+
+        <!-- DOWNLOADS -->
+        <section class="k-sec k-sec--tight k-kit-downloads" id="download">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.downloads.title %></h2>
+            </div>
+            <div class="k-kit-grid">
+              <% page.downloads.items.forEach(function(item) { const pdf = kit[item.key]; %>
+                <article class="k-kit-card reveal">
+                  <div class="k-kit-preview">
+                    <img src="<%= item.preview.src %>" alt="<%= item.preview.alt %>" width="<%= item.preview.width %>" height="<%= item.preview.height %>" loading="lazy" />
+                  </div>
+                  <h3><%= item.title %></h3>
+                  <p><%= item.text %></p>
+                  <p class="k-kit-meta"><%= item.age %> · <%= pdf.pages %> <%= page.downloads.pages %> A4 · <%= megabytes(pdf.bytes) %></p>
+                  <a href="<%= item.href %>" class="k-btn" aria-label="<%= page.downloads.button %>: <%= item.title %>"><i class="fa-solid fa-download" aria-hidden="true"></i> <%= page.downloads.button %></a>
+                </article>
+              <% }); %>
+            </div>
+            <%- include('../partials/mega-bingo-card', { mega: printables.mega }) %>
+            <p class="k-note k-kit-license"><%= page.downloads.license %></p>
+          </div>
+        </section>
+
+        <%- include('../partials/card-guide', { guide: printables.cardGuide, demo: kit.demo }) %>
+
+        <!-- PICTURES -->
+        <section class="k-sec k-sec--tight">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.pictures.title %></h2>
+              <p class="k-kit-intro"><%= page.pictures.text %></p>
+            </div>
+            <ul class="k-animals" role="list">
+              <% kit.pictures.forEach(function(picture) { %>
+                <li class="reveal">
+                  <img src="<%= picture.image %>" alt="<%= picture.name %>" width="480" height="480" loading="lazy" />
+                  <div>
+                    <h3><%= picture.name %></h3>
+                    <p><%= picture.fact %></p>
+                  </div>
+                </li>
+              <% }); %>
+            </ul>
+          </div>
+        </section>
+
+        <!-- OTHER KITS -->
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.otherTitle %></h2>
+            </div>
+            <%- include('../partials/kit-cards', {
+              kits: printables.kits.filter(function(item) { return item.id !== page.id; }),
+              activities: printables.index.activities
+            }) %>
+          </div>
+        </section>
+
+        <!-- STRUCTURED DATA: LEARNING RESOURCES -->
+        <%
+          const organization = { '@type': 'Organization', name: 'Kidamame', url: siteBase + langConfig.homePath };
+          const schemaGraph = {
+            '@context': 'https://schema.org',
+            '@graph': page.downloads.items.map(function(item) {
+              return {
+                '@type': 'LearningResource',
+                name: page.name + ': ' + item.title,
+                description: item.text,
+                learningResourceType: item.type,
+                inLanguage: lang,
+                typicalAgeRange: item.age.replace(/\D/g, '') + '-',
+                isAccessibleForFree: true,
+                datePublished: page.published,
+                url: canonicalUrl + '#download',
+                image: siteBase + item.preview.src,
+                author: organization,
+                publisher: organization,
+                encoding: {
+                  '@type': 'MediaObject',
+                  contentUrl: item.href,
+                  encodingFormat: 'application/pdf',
+                  contentSize: String(kit[item.key].bytes)
+                }
+              };
+            })
+          };
+        %>
+        <script type="application/ld+json">
+          <%- JSON.stringify(schemaGraph, null, 2) %>
+        </script>
+
+        <!-- APP -->
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap">
+            <%- include('../partials/cta-card', {
+              eyebrow: null,
+              title: page.cta.title,
+              desc: page.cta.desc,
+              note: null,
+              appleAlt: ui.downloadCard.appleAlt,
+              googleAlt: ui.downloadCard.googleAlt,
+              image: '/images/alps_empty_HD.webp',
+              imageAlt: ''
+            }) %>
+          </div>
+        </section>
+      </main>
+
+      <%- include('../partials/new-footer') %>
+  </body>
+
+</html>

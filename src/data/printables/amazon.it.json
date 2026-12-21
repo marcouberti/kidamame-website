@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js amazon it --web",
+  "cards": {
+    "file": "animali-dell-amazzonia-carte-in-3-parti.pdf",
+    "bytes": 1784981,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animali-dell-amazzonia-tombola.pdf",
+    "bytes": 1078703,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Giaguaro",
+      "fact": "A differenza di quasi tutti gli altri felini, il giaguaro adora l’acqua. È un ottimo nuotatore e spesso caccia proprio nei fiumi della giungla, dove cattura pesci, tartarughe e perfino piccoli caimani.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "Bradipo",
+      "fact": "Passano quasi tutta la vita al sicuro tra i rami e scendono sul terreno solo una volta a settimana per andare in bagno!",
+      "image": "/images/printables/amazon/sloth.webp"
+    },
+    {
+      "name": "Tucano",
+      "fact": "Il becco del tucano funziona come un condizionatore. Mandando il sangue nel becco, l’uccello può rilasciare il calore corporeo per rinfrescarsi nelle calde giornate della giungla.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "Capibara",
+      "fact": "Sono famosi per essere animali tranquillissimi. Spesso gli uccelli si posano sulla loro schiena per riposare o per beccare gli insetti!",
+      "image": "/images/printables/amazon/capybara.webp"
+    },
+    {
+      "name": "Formichiere gigante",
+      "fact": "Il formichiere gigante ha un trucco per mangiare in pace: mentre infila il muso nei nidi, chiude bene le narici. Così né le formiche né la terra possono entrargli nel naso.",
+      "image": "/images/printables/amazon/anteater.webp"
+    },
+    {
+      "name": "Ara giacinto",
+      "fact": "L’ara giacinto ha un becco ricurvo e fortissimo, capace di rompere noci di palma così dure che a noi servirebbe un martello per aprirle.",
+      "image": "/images/printables/amazon/hyacinth-macaw.webp"
+    },
+    {
+      "name": "Rana freccia",
+      "fact": "Nella foresta, quasi tutti gli animali cercano di non farsi vedere. Le rane freccia invece fanno il contrario: hanno colori brillanti, perché sono velenose, e quei colori avvisano i predatori di stare alla larga.",
+      "image": "/images/printables/amazon/dart-frog.webp"
+    },
+    {
+      "name": "Lontra gigante",
+      "fact": "Le lontre giganti sono molto chiacchierone! Parlano continuamente con la loro famiglia usando squittii, sbuffi e brontolii.",
+      "image": "/images/printables/amazon/giant-otter.webp"
+    },
+    {
+      "name": "Scimmia urlatrice",
+      "fact": "Hanno una coda speciale e fortissima che funziona come una quinta mano. La usano per afferrare i rami e appendersi a testa in giù in totale sicurezza.",
+      "image": "/images/printables/amazon/howler-monkey.webp"
+    },
+    {
+      "name": "Caimano",
+      "fact": "I caimani sono cugini dei coccodrilli e vivono nei fiumi dell’Amazzonia. Uno di loro si chiama caimano dagli occhiali, perché tra gli occhi ha una piccola cresta ossea che gli dà proprio l’aria di portare gli occhiali.",
+      "image": "/images/printables/amazon/caiman.webp"
+    },
+    {
+      "name": "Farfalla Morpho",
+      "fact": "Le farfalle Morpho sentono il sapore con i piedi. Sulle zampe hanno dei minuscoli sensori del gusto, e appena si posano su un frutto capiscono subito se è buono da mangiare.",
+      "image": "/images/printables/amazon/morpho-butterfly.webp"
+    },
+    {
+      "name": "Delfino rosa",
+      "fact": "Questi amichevoli delfini sono davvero rosa! Quando si emozionano o giocano tanto, diventano di un rosa ancora più acceso, proprio come noi quando arrossiamo.",
+      "image": "/images/printables/amazon/pink-dolphin.webp"
+    },
+    {
+      "name": "Anaconda",
+      "fact": "L’anaconda verde è il serpente più pesante del mondo. Un esemplare grande può essere lungo più di cinque metri e pesare oltre cento chili.",
+      "image": "/images/printables/amazon/anaconda.webp"
+    },
+    {
+      "name": "Piranha",
+      "fact": "I piranha hanno denti triangolari e affilatissimi, che si incastrano perfettamente come una cerniera lampo quando chiudono la bocca.",
+      "image": "/images/printables/amazon/piranha.webp"
+    },
+    {
+      "name": "Ocelot",
+      "fact": "Anche se sembrano teneri gatti domestici, sono animali selvatici e grandi esploratori. Cacciano soprattutto a terra, ma sono anche bravi ad arrampicarsi e a nuotare.",
+      "image": "/images/printables/amazon/ocelot.webp"
+    },
+    {
+      "name": "Formica tagliafoglie",
+      "fact": "Le formiche tagliafoglie non mangiano le foglie che trasportano. Le portano sotto terra e le usano per coltivare un fungo morbido e bianco, che è il loro vero cibo.",
+      "image": "/images/printables/amazon/leafcutter-ant.webp"
+    },
+    {
+      "name": "Funghi",
+      "fact": "Di notte, nella foresta amazzonica, alcuni funghi brillano di una luce verde, come minuscole lanterne.",
+      "image": "/images/printables/amazon/fungi.webp"
+    },
+    {
+      "name": "Foresta pluviale amazzonica",
+      "fact": "L’Amazzonia è la foresta pluviale più grande del mondo. Si chiama pluviale perché qui piove tantissimo, quasi ogni giorno, e il caldo e l’acqua fanno crescere una foresta verdissima e piena di vita.",
+      "image": "/images/printables/amazon/rainforest.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Capibara",
+    "Rana freccia",
+    "Bradipo",
+    "Tucano",
+    "Giaguaro",
+    "Formichiere gigante"
+  ],
+  "demo": [
+    {
+      "name": "TUCANO",
+      "fact": "Il becco del tucano funziona come un condizionatore. Mandando il sangue nel becco, l’uccello può rilasciare il calore corporeo per rinfrescarsi nelle calde giornate della giungla.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "BRADIPO",
+      "fact": "Passano quasi tutta la vita al sicuro tra i rami e scendono sul terreno solo una volta a settimana per andare in bagno!",
+      "image": "/images/printables/amazon/sloth.webp"
+    },
+    {
+      "name": "CAPIBARA",
+      "fact": "Sono famosi per essere animali tranquillissimi. Spesso gli uccelli si posano sulla loro schiena per riposare o per beccare gli insetti!",
+      "image": "/images/printables/amazon/capybara.webp"
+    }
+  ]
+}

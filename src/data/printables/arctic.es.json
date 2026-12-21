@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js arctic es --web",
+  "cards": {
+    "file": "animales-del-artico-tarjetas-de-tres-partes.pdf",
+    "bytes": 1338154,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animales-del-artico-bingo.pdf",
+    "bytes": 949480,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Oso polar",
+      "fact": "Sus patas son gigantescas, como raquetas de nieve naturales. Le permiten caminar sobre el hielo fino sin romperlo y nadar con gran rapidez en el agua.",
+      "image": "/images/printables/arctic/polar-bear.webp"
+    },
+    {
+      "name": "Zorro ártico",
+      "fact": "El zorro ártico posee uno de los abrigos más cálidos de todo el reino animal. Cuando arrecia la tormenta, se hace un ovillo y se cubre el hocico con su larga y tupida cola.",
+      "image": "/images/printables/arctic/arctic-fox.webp"
+    },
+    {
+      "name": "Reno",
+      "fact": "¡Los ojos de los renos cambian de color con las estaciones! En verano son dorados y en invierno se vuelven azules: así logran captar más luz y ver mejor durante la larga noche polar.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "Morsa",
+      "fact": "¡Sus largos colmillos son en realidad dientes! Los usan como piolets para sacar su pesado cuerpo del agua y subirse al hielo.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "Narval",
+      "fact": "El narval es conocido como el unicornio del mar, pero su largo colmillo no es un cuerno: es un diente. Crece atravesando su labio, casi siempre en el lado izquierdo, y puede medir hasta 3 metros de largo.",
+      "image": "/images/printables/arctic/narwhal.webp"
+    },
+    {
+      "name": "Orca",
+      "fact": "Las orcas viven y cazan en grandes familias lideradas por las abuelas. Se comunican mediante silbidos y sonidos únicos, y cada familia tiene su propia forma de hablar, semejante a un dialecto.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "Frailecillo",
+      "fact": "El frailecillo es un pescador fantástico. Se sumerge, nada batiendo las alas y atrapa varios peces seguidos, sosteniéndolos todos atravesados en su pico.",
+      "image": "/images/printables/arctic/puffin.webp"
+    },
+    {
+      "name": "Búho nival",
+      "fact": "Las patas del búho nival están cubiertas de plumas densas y suaves hasta la punta de los dedos. Son como unas botas acolchadas y abrigadas para cuando se posa sobre el hielo o la nieve.",
+      "image": "/images/printables/arctic/snowy-owl.webp"
+    },
+    {
+      "name": "Foca de Groenlandia",
+      "fact": "Sobre el hielo, entre miles de focas que llaman a coro, cada madre reconoce a su propia cría. La localiza siguiendo su voz y luego la olfatea hocico con hocico para asegurarse de que es la suya.",
+      "image": "/images/printables/arctic/harp-seal.webp"
+    },
+    {
+      "name": "Buey almizclero",
+      "fact": "Los bueyes almizcleros son animales antiquísimos: ya pastaban por la tundra durante la Edad de Hielo, al lado de los mamuts.",
+      "image": "/images/printables/arctic/musk-ox.webp"
+    },
+    {
+      "name": "Liebre ártica",
+      "fact": "Cuando se asusta, la liebre ártica hace algo sorprendente: se alza sobre sus patas traseras y escapa dando saltos como un pequeño canguro. ¡Y puede correr hasta a 64 km/h!",
+      "image": "/images/printables/arctic/arctic-hare.webp"
+    },
+    {
+      "name": "Charrán ártico",
+      "fact": "El charrán ártico es el mayor viajero del reino animal. Cada año vuela del Ártico a la Antártida y de regreso, unos 70 000 kilómetros: ¡casi dos vueltas completas a la Tierra!",
+      "image": "/images/printables/arctic/arctic-tern.webp"
+    },
+    {
+      "name": "Ballena de Groenlandia",
+      "fact": "Mientras que la ballena azul es el animal más grande del planeta, la ballena de Groenlandia es el mamífero más longevo. Algunas pueden vivir más de 200 años.",
+      "image": "/images/printables/arctic/bowhead-whale.webp"
+    },
+    {
+      "name": "Lemming",
+      "fact": "El lemming de collar es uno de los poquísimos roedores que se vuelven blancos como la nieve en invierno. Y eso no es todo: en las patas delanteras le crecen unas garras enormes, casi el doble de grandes, perfectas para excavar en la nieve dura. En primavera se le caen y su pelaje vuelve a ser pardo.",
+      "image": "/images/printables/arctic/lemming.webp"
+    },
+    {
+      "name": "Iceberg",
+      "fact": "Lo que vemos de un iceberg es solo la cima: cerca del 90 % está oculto bajo el agua. Por eso, cuando algo es mucho mayor de lo que parece a simple vista, decimos que es «la punta del iceberg».",
+      "image": "/images/printables/arctic/iceberg.webp"
+    },
+    {
+      "name": "Aurora boreal",
+      "fact": "En las leyendas finlandesas se cuenta que un zorro mágico corre por la nieve, levantando chispas hacia el cielo con su cola.",
+      "image": "/images/printables/arctic/northern-lights.webp"
+    },
+    {
+      "name": "Mora de los pantanos",
+      "fact": "En el extremo norte, la mora de los pantanos es conocida como el oro del Ártico. Sus frutos se parecen a las frambuesas, pero al madurar se tiñen de un hermoso color naranja dorado, como el ámbar.",
+      "image": "/images/printables/arctic/cloudberry.webp"
+    },
+    {
+      "name": "Husky siberiano",
+      "fact": "Los huskies tienen dos capas de pelaje: una interior, suave y tupida, que los mantiene calentitos, y otra exterior que los resguarda de la nieve. Están tan bien abrigados que pueden dormir al aire libre incluso bajo una nevada.",
+      "image": "/images/printables/arctic/husky.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Morsa",
+    "Orca",
+    "Zorro ártico",
+    "Oso polar",
+    "Frailecillo",
+    "Reno"
+  ],
+  "demo": [
+    {
+      "name": "ORCA",
+      "fact": "Las orcas viven y cazan en grandes familias lideradas por las abuelas. Se comunican mediante silbidos y sonidos únicos, y cada familia tiene su propia forma de hablar, semejante a un dialecto.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "RENO",
+      "fact": "¡Los ojos de los renos cambian de color con las estaciones! En verano son dorados y en invierno se vuelven azules: así logran captar más luz y ver mejor durante la larga noche polar.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "MORSA",
+      "fact": "¡Sus largos colmillos son en realidad dientes! Los usan como piolets para sacar su pesado cuerpo del agua y subirse al hielo.",
+      "image": "/images/printables/arctic/walrus.webp"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js savannah es --web",
+  "cards": {
+    "file": "animales-de-la-sabana-tarjetas-de-tres-partes.pdf",
+    "bytes": 1552434,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animales-de-la-sabana-bingo.pdf",
+    "bytes": 988778,
+    "pages": 4,
+    "tiles": 22
+  },
+  "pictures": [
+    {
+      "name": "León",
+      "fact": "A diferencia de otros felinos solitarios, los leones viven en grandes grupos familiares llamados manadas. Se reconocen entre ellos por el rugido, que es tan único como la voz humana.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "Elefante africano",
+      "fact": "Sus enormes orejas no son solo para oír: ¡funcionan como un aire acondicionado natural! Al abanicarlas, enfrían los vasos sanguíneos y ayudan al elefante a mantenerse fresco bajo el calor abrasador.",
+      "image": "/images/printables/savannah/elephant.webp"
+    },
+    {
+      "name": "Jirafa",
+      "fact": "Aunque su cuello es extraordinariamente largo, las jirafas tienen exactamente el mismo número de vértebras en el cuello que las personas: siete. ¡Solo que cada una de ellas es gigante!",
+      "image": "/images/printables/savannah/giraffe.webp"
+    },
+    {
+      "name": "Cebra",
+      "fact": "El dibujo de las rayas de cada cebra es completamente único. Al igual que tus huellas dactilares, ¡no existen dos cebras en el mundo con el mismo patrón!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "Rinoceronte",
+      "fact": "A los rinocerontes les encanta el barro: se revuelcan en él para refrescarse y porque el lodo seco les sirve de escudo protector contra las picaduras de insectos.",
+      "image": "/images/printables/savannah/rhino.webp"
+    },
+    {
+      "name": "Hipopótamo",
+      "fact": "¡Los hipopótamos producen su propio protector solar! Su piel secreta un líquido rojizo y aceitoso que los protege del intenso sol africano y mantiene su piel hidratada.",
+      "image": "/images/printables/savannah/hippo.webp"
+    },
+    {
+      "name": "Guepardo",
+      "fact": "Cuando corre a máxima velocidad, el guepardo usa su larga cola como un timón. La mueve de un lado a otro para dar giros bruscos tras sus presas sin perder jamás el equilibrio.",
+      "image": "/images/printables/savannah/cheetah.webp"
+    },
+    {
+      "name": "Cocodrilo del Nilo",
+      "fact": "Las madres cocodrilo son muy cariñosas y protectoras. Cuando los huevos eclosionan, toman a sus crías con delicadeza en la boca y las llevan hasta el agua, donde están a salvo.",
+      "image": "/images/printables/savannah/crocodile.webp"
+    },
+    {
+      "name": "Avestruz",
+      "fact": "El avestruz es el ave más grande del mundo. No puede volar, pero corre a una velocidad pasmosa: con sus largas patas alcanza los 70 km/h, dando zancadas de más de tres metros.",
+      "image": "/images/printables/savannah/ostrich.webp"
+    },
+    {
+      "name": "Suricata",
+      "fact": "Las suricatas trabajan en equipo: mientras el grupo busca comida, una de ellas se sube a una roca o tronco para hacer de centinela, vigilando el cielo en busca de águilas.",
+      "image": "/images/printables/savannah/meerkat.webp"
+    },
+    {
+      "name": "Pangolín",
+      "fact": "El pangolín es el único mamífero del mundo cubierto de escamas duras. Están hechas de queratina, la misma sustancia que forma nuestras uñas.",
+      "image": "/images/printables/savannah/pangolin.webp"
+    },
+    {
+      "name": "Gacela",
+      "fact": "Para escapar de un guepardo, la gacela no solo corre a gran velocidad, sino que zigzaguea, y así al depredador le cuesta muchísimo alcanzarla.",
+      "image": "/images/printables/savannah/gazelle.webp"
+    },
+    {
+      "name": "Búfalo africano",
+      "fact": "¡Las manadas de búfalos toman decisiones votando! Cuando deciden hacia dónde marchar, las hembras adultas se levantan y miran en una dirección: la manada avanza hacia donde mire la mayoría.",
+      "image": "/images/printables/savannah/buffalo.webp"
+    },
+    {
+      "name": "Leopardo",
+      "fact": "Sus manchas se llaman rosetas porque recuerdan a pequeñas rosas. Cada leopardo luce un patrón exclusivo, tan único como la huella dactilar de una persona.",
+      "image": "/images/printables/savannah/leopard.webp"
+    },
+    {
+      "name": "Babuino",
+      "fact": "Los babuinos tienen dos cavidades dentro de las mejillas, llamadas abazones. Funcionan como bolsillos: las llenan de comida y se la comen más tarde, cuando se sienten seguros.",
+      "image": "/images/printables/savannah/baboon.webp"
+    },
+    {
+      "name": "Ñu",
+      "fact": "Los ñus y las cebras viajan a menudo juntos sin competir por el alimento: las cebras comen la hierba más alta y dura, mientras que los ñus prefieren los brotes tiernos y bajos que quedan debajo. ¡Así hay para todos!",
+      "image": "/images/printables/savannah/gnu.webp"
+    },
+    {
+      "name": "Baobab",
+      "fact": "Cuenta una leyenda que el baobab fue plantado del revés. Sus ramas permanecen desnudas casi todo el año y parecen auténticas raíces que intentan tocar el cielo.",
+      "image": "/images/printables/savannah/baobab.webp"
+    },
+    {
+      "name": "Escarabajo pelotero",
+      "fact": "Por la noche, el escarabajo pelotero se guía por las estrellas. Utiliza el resplandor de la Vía Láctea para empujar su bola en línea recta y alejarse de otros escarabajos que intenten robársela.",
+      "image": "/images/printables/savannah/bug.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Elefante africano",
+    "Suricata",
+    "Jirafa",
+    "León",
+    "Cebra",
+    "Hipopótamo"
+  ],
+  "demo": [
+    {
+      "name": "LEÓN",
+      "fact": "A diferencia de otros felinos solitarios, los leones viven en grandes grupos familiares llamados manadas. Se reconocen entre ellos por el rugido, que es tan único como la voz humana.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "CEBRA",
+      "fact": "El dibujo de las rayas de cada cebra es completamente único. Al igual que tus huellas dactilares, ¡no existen dos cebras en el mundo con el mismo patrón!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "JIRAFA",
+      "fact": "Aunque su cuello es extraordinariamente largo, las jirafas tienen exactamente el mismo número de vértebras en el cuello que las personas: siete. ¡Solo que cada una de ellas es gigante!",
+      "image": "/images/printables/savannah/giraffe.webp"
+    }
+  ]
+}

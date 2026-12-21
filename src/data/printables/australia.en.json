@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js australia en --web",
+  "cards": {
+    "file": "australian-animals-3-part-cards.pdf",
+    "bytes": 1403319,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "australian-animals-bingo.pdf",
+    "bytes": 821685,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Red kangaroo",
+      "fact": "The red kangaroo hops using the tendons in its legs like springs. That’s how it can leap up to 30 feet (9 meters) in a single bound and keep hopping for miles without getting tired.",
+      "image": "/images/printables/australia/kangaroo.webp"
+    },
+    {
+      "name": "Emu",
+      "fact": "The emu dad is an amazing parent. After the mom lays her big, dark green eggs, he sits on them all by himself for two months, then looks after the chicks until they’re grown up.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "Echidna",
+      "fact": "The echidna is a very special mammal called a monotreme: it lays eggs instead of giving birth to live babies.",
+      "image": "/images/printables/australia/echidna.webp"
+    },
+    {
+      "name": "Dingo",
+      "fact": "The dingo is Australia’s wild dog. Unlike pet dogs, it rarely barks: to call to its pack, it howls, especially at sunset and during the night, just like wolves do.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "Galah",
+      "fact": "Galahs choose a partner for life. You will often see them flying in pairs within the flock.",
+      "image": "/images/printables/australia/galah.webp"
+    },
+    {
+      "name": "Thorny devil",
+      "fact": "The thorny devil can even drink with its feet! When it stands on damp sand, the water creeps up all by itself through tiny channels hidden between its scales, all the way to its mouth.",
+      "image": "/images/printables/australia/thorny-devil.webp"
+    },
+    {
+      "name": "Bearded dragon",
+      "fact": "When it feels threatened, it puffs out the spiky skin under its chin to look bigger and scarier, like it has a beard!",
+      "image": "/images/printables/australia/bearded-dragon.webp"
+    },
+    {
+      "name": "Wedge-tailed eagle",
+      "fact": "The wedge-tailed eagle is Australia’s largest bird of prey. It has a massive wingspan of up to 9 feet (2.8 meters)!",
+      "image": "/images/printables/australia/wedge-tailed-eagle.webp"
+    },
+    {
+      "name": "Perentie",
+      "fact": "The perentie is the largest lizard in Australia: it can grow up to 8 feet (2.5 meters) long.",
+      "image": "/images/printables/australia/perentie.webp"
+    },
+    {
+      "name": "Australian wild camel",
+      "fact": "Their humps store fat, not water. This energy reserve helps them survive in the desert for weeks without food.",
+      "image": "/images/printables/australia/dromedary.webp"
+    },
+    {
+      "name": "Spinifex hopping mouse",
+      "fact": "Its huge ears help it hear predators and give off heat. During the hottest hours, it shelters in its deep burrow, where it lives with its whole family.",
+      "image": "/images/printables/australia/hopping-mouse.webp"
+    },
+    {
+      "name": "Marsupial mole",
+      "fact": "It might look like a mole, but it’s actually a marsupial, just like the kangaroo. And like a mother kangaroo, it has a pouch, but this one opens backward, so it doesn’t fill up with sand while it digs.",
+      "image": "/images/printables/australia/marsupial-mole.webp"
+    },
+    {
+      "name": "Wallaby",
+      "fact": "Wallabies look like small kangaroos, but they’re even more agile. The rock-wallaby, for example, leaps from boulder to boulder on cliffs so steep they look impossible to climb.",
+      "image": "/images/printables/australia/wallaby.webp"
+    },
+    {
+      "name": "Boomerang",
+      "fact": "The boomerang is a tool with all kinds of uses. Aboriginal people in Australia used it for hunting, but also for digging and cutting. And even today, they tap two boomerangs together to keep the rhythm of their songs.",
+      "image": "/images/printables/australia/boomerang.webp"
+    },
+    {
+      "name": "Uluru",
+      "fact": "Uluru changes color throughout the day, and at sunset it lights up a deep red, as if it were on fire. That’s thanks to the rusty iron in the rock, which reflects the warm evening light.",
+      "image": "/images/printables/australia/uluru.webp"
+    },
+    {
+      "name": "Ghost gum",
+      "fact": "This tree has smooth, white bark that stands out brightly against the red rocks and blue sky. It looks like a ghost at night!",
+      "image": "/images/printables/australia/ghost-gum.webp"
+    },
+    {
+      "name": "Honeypot ant",
+      "fact": "Honeypot ants have a special way of storing food. Some of them turn into real living pantries.",
+      "image": "/images/printables/australia/honey-ant.webp"
+    },
+    {
+      "name": "Glowing scorpion",
+      "fact": "Scorpions have a hidden secret: if you shine an ultraviolet light on them in the dark, they glow a bright blue-green. Scientists use this trick to find them at night, but they still don’t know what the glow is for.",
+      "image": "/images/printables/australia/glowing-scorpion.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Echidna",
+    "Thorny devil",
+    "Dingo",
+    "Red kangaroo",
+    "Emu",
+    "Galah"
+  ],
+  "demo": [
+    {
+      "name": "EMU",
+      "fact": "The emu dad is an amazing parent. After the mom lays her big, dark green eggs, he sits on them all by himself for two months, then looks after the chicks until they’re grown up.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "DINGO",
+      "fact": "The dingo is Australia’s wild dog. Unlike pet dogs, it rarely barks: to call to its pack, it howls, especially at sunset and during the night, just like wolves do.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "GALAH",
+      "fact": "Galahs choose a partner for life. You will often see them flying in pairs within the flock.",
+      "image": "/images/printables/australia/galah.webp"
+    }
+  ]
+}

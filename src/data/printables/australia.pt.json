@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js australia pt --web",
+  "cards": {
+    "file": "animais-da-australia-cartoes-de-3-partes.pdf",
+    "bytes": 1414483,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animais-da-australia-bingo.pdf",
+    "bytes": 870841,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Canguru-vermelho",
+      "fact": "O canguru-vermelho salta usando os tendões das pernas como molas. É assim que ele dá saltos de até 9 metros de comprimento e pula por quilômetros sem se cansar.",
+      "image": "/images/printables/australia/kangaroo.webp"
+    },
+    {
+      "name": "Emu",
+      "fact": "O papai emu é incrível: depois que a mamãe bota os ovos grandes e verde-escuros, ele os choca sozinho por dois meses e depois cuida dos filhotes até crescerem.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "Equidna",
+      "fact": "A equidna é um mamífero fascinante chamado monotremado: ela bota ovos em vez de dar à luz filhotes vivos!",
+      "image": "/images/printables/australia/echidna.webp"
+    },
+    {
+      "name": "Dingo",
+      "fact": "O dingo é o cão selvagem da Austrália. Diferente dos cachorros domésticos, quase nunca late: para chamar a matilha ele uiva, principalmente ao entardecer e à noite, igual aos lobos.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "Cacatua-galah",
+      "fact": "As cacatuas-galah escolhem um parceiro para a vida toda. É muito comum vê-las voando aos pares dentro do bando.",
+      "image": "/images/printables/australia/galah.webp"
+    },
+    {
+      "name": "Diabo-espinhoso",
+      "fact": "O diabo-espinhoso consegue beber água pelos pés! Quando pisa na areia úmida, a água sobe sozinha por canais microscópicos entre as escamas até chegar à sua boca.",
+      "image": "/images/printables/australia/thorny-devil.webp"
+    },
+    {
+      "name": "Dragão-barbudo",
+      "fact": "Quando se sente ameaçado, ele infla a pele cheia de espinhos embaixo do queixo para parecer maior e mais assustador, como se tivesse uma barba!",
+      "image": "/images/printables/australia/bearded-dragon.webp"
+    },
+    {
+      "name": "Águia-audaz",
+      "fact": "A águia-audaz é a maior ave de rapina da Austrália. Tem uma envergadura de asas impressionante, que pode chegar a 2,8 metros!",
+      "image": "/images/printables/australia/wedge-tailed-eagle.webp"
+    },
+    {
+      "name": "Varano-perentie",
+      "fact": "O varano-perentie é o maior lagarto da Austrália: pode atingir até dois metros e meio de comprimento!",
+      "image": "/images/printables/australia/perentie.webp"
+    },
+    {
+      "name": "Dromedário australiano",
+      "fact": "Suas corcovas guardam gordura, e não água. Essa reserva de energia os ajuda a sobreviver no deserto por semanas sem precisar comer.",
+      "image": "/images/printables/australia/dromedary.webp"
+    },
+    {
+      "name": "Rato-saltador-do-spinifex",
+      "fact": "Suas orelhas grandes servem para escutar predadores e liberar calor do corpo. Nas horas de sol mais forte, ele fica abrigado em sua toca funda com toda a família.",
+      "image": "/images/printables/australia/hopping-mouse.webp"
+    },
+    {
+      "name": "Toupeira-marsupial",
+      "fact": "Apesar de parecer uma toupeira comum, ela é um marsupial, parente do canguru! Sua bolsa se abre para trás, evitando que se encha de areia enquanto ela cava.",
+      "image": "/images/printables/australia/marsupial-mole.webp"
+    },
+    {
+      "name": "Wallaby",
+      "fact": "Os wallabies se parecem com pequenos cangurus, mas são ainda mais ágeis! O wallaby-das-rochas, por exemplo, pula de pedra em pedra em penhascos tão íngremes que parecem impossíveis de subir.",
+      "image": "/images/printables/australia/wallaby.webp"
+    },
+    {
+      "name": "Bumerangue",
+      "fact": "O bumerangue é uma ferramenta com muitas utilidades: os povos aborígenes da Austrália o usavam para caçar, cavar e cortar. E até hoje eles batem um bumerangue no outro para marcar o ritmo de suas canções.",
+      "image": "/images/printables/australia/boomerang.webp"
+    },
+    {
+      "name": "Uluru",
+      "fact": "Uluru muda de cor ao longo do dia e, no pôr do sol, brilha em um vermelho vivo, parecendo pegar fogo. Isso acontece por causa do ferro na rocha, que reflete a luz dourada do entardecer.",
+      "image": "/images/printables/australia/uluru.webp"
+    },
+    {
+      "name": "Eucalipto-fantasma",
+      "fact": "Essa árvore tem uma casca branca e lisa que se destaca contra as rochas vermelhas e o céu azul. À noite, ela parece um fantasma!",
+      "image": "/images/printables/australia/ghost-gum.webp"
+    },
+    {
+      "name": "Formiga-do-mel",
+      "fact": "As formigas-do-mel têm uma forma incrível de guardar comida: algumas operárias se transformam em verdadeiras despensas vivas!",
+      "image": "/images/printables/australia/honey-ant.webp"
+    },
+    {
+      "name": "Escorpião fluorescente",
+      "fact": "Os escorpiões guardam um segredo: sob a luz ultravioleta no escuro, eles brilham com uma cor azul-esverdeada viva! Os cientistas usam isso para encontrá-los à noite, mas ainda estudam o motivo desse brilho.",
+      "image": "/images/printables/australia/glowing-scorpion.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Equidna",
+    "Diabo-espinhoso",
+    "Dingo",
+    "Canguru-vermelho",
+    "Emu",
+    "Cacatua-galah"
+  ],
+  "demo": [
+    {
+      "name": "EMU",
+      "fact": "O papai emu é incrível: depois que a mamãe bota os ovos grandes e verde-escuros, ele os choca sozinho por dois meses e depois cuida dos filhotes até crescerem.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "DINGO",
+      "fact": "O dingo é o cão selvagem da Austrália. Diferente dos cachorros domésticos, quase nunca late: para chamar a matilha ele uiva, principalmente ao entardecer e à noite, igual aos lobos.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "EQUIDNA",
+      "fact": "A equidna é um mamífero fascinante chamado monotremado: ela bota ovos em vez de dar à luz filhotes vivos!",
+      "image": "/images/printables/australia/echidna.webp"
+    }
+  ]
+}

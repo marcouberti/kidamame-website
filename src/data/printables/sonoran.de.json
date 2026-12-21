@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js sonoran de --web",
+  "cards": {
+    "file": "tiere-der-sonora-wueste-3-teilige-karten.pdf",
+    "bytes": 1592866,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "tiere-der-sonora-wueste-bingo.pdf",
+    "bytes": 1136580,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Kojote",
+      "fact": "Kojoten singen für ihr Leben gern! Nachts unterhalten sie sich mit ihrer Familie in lauten Heulkonzerten, die weit durch die Wüste hallen.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "Wegekuckuck",
+      "fact": "Der Wegekuckuck (Roadrunner) fliegt nur selten und ungern. Dafür rennt er mit bis zu 30 km/h über den Boden und nutzt seinen Schwanz wie ein Steuerruder, um blitzschnell Haken zu schlagen.",
+      "image": "/images/printables/sonoran/roadrunner.webp"
+    },
+    {
+      "name": "Klapperschlange",
+      "fact": "Bei jeder Häutung kommt ein neuer Hornring an der Rassel hinzu. Da sich das Tier mehrmals im Jahr häutet und alte Ringe manchmal abbrechen, verrät die Anzahl nicht das Alter der Schlange.",
+      "image": "/images/printables/sonoran/rattlesnake.webp"
+    },
+    {
+      "name": "Wüstenschildkröte",
+      "fact": "Wüstenschildkröten werden uralt – viel älter als fast jedes andere Wüstentier. Sie können über fünfzig und manche sogar achtzig Jahre alt werden: Sie sind die wahren Omas der Wüste!",
+      "image": "/images/printables/sonoran/desert-tortoise.webp"
+    },
+    {
+      "name": "Gila-Krustenechse",
+      "fact": "In ihrem dicken, runden Schwanz lagert sie Fettreserven ein. Dank dieses Vorrats übersteht sie Monate, in denen Futter knapp ist.",
+      "image": "/images/printables/sonoran/gila-monster.webp"
+    },
+    {
+      "name": "Rotluchs",
+      "fact": "Der Rotluchs hat einen Stummelschwanz von nur etwa fünfzehn Zentimetern Länge, der wie abgeschnitten wirkt. Daher stammt auch sein englischer Name „Bobcat“ – Katze mit kurzem Schwanz.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    },
+    {
+      "name": "Puma",
+      "fact": "Pumas können überhaupt nicht brüllen. Sie schnurren, miauen und fauchen wie eine Hauskatze und rufen ihre Jungen mit einem hellen Pfeifton.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "Pekari",
+      "fact": "Ein Pekari schläft nie allein. Bricht die eisige Kälte der Wüstennacht herein, kuschelt sich die ganze Rotte eng zusammen, um sich gegenseitig zu wärmen.",
+      "image": "/images/printables/sonoran/javelina.webp"
+    },
+    {
+      "name": "Nasenbär",
+      "fact": "Nasenbären (Coatis) sind Verwandte der Waschbären. Beim Laufen halten sie ihren langen, geringelten Schwanz kerzengerade in die Höhe wie eine Flagge, damit die Gruppe zusammenbleibt.",
+      "image": "/images/printables/sonoran/coati.webp"
+    },
+    {
+      "name": "Wüsten-Dickhornschaf",
+      "fact": "Bei Rangkämpfen stürmen die Widder aufeinander zu und prallen mit den Hörnern bei über 30 km/h aufeinander. Der Knall ist so gewaltig, dass man ihn über einen Kilometer weit hören kann!",
+      "image": "/images/printables/sonoran/bighorn-sheep.webp"
+    },
+    {
+      "name": "Amerikanischer Uhu",
+      "fact": "Der Amerikanische Uhu hat zwei Federbüschel auf dem Kopf, die wie Katzenohren aussehen. Seine echten Ohren liegen jedoch als versteckte Schlitze seitlich am Kopf.",
+      "image": "/images/printables/sonoran/great-horned-owl.webp"
+    },
+    {
+      "name": "Maultierhirsch",
+      "fact": "Er heißt Maultierhirsch wegen seiner riesigen Ohren, die an ein Maultier erinnern. Er kann sie unabhängig voneinander drehen, um gleichzeitig in zwei Richtungen zu lauschen.",
+      "image": "/images/printables/sonoran/mule-deer.webp"
+    },
+    {
+      "name": "Weißkopfseeadler",
+      "fact": "Seinen weißen Kopf hat er nicht von Geburt an: Jungvögel sind komplett braun gefiedert. Erst mit etwa fünf Jahren wachsen ihnen die schneeweißen Federn an Kopf und Schwanz.",
+      "image": "/images/printables/sonoran/bald-eagle.webp"
+    },
+    {
+      "name": "Saguaro-Kaktus",
+      "fact": "Der Saguaro ist der größte Kaktus der USA und kann über 12 Meter hoch aufragen. Er wird mehr als 150 Jahre alt, wächst aber extrem langsam: Sein erster Seitenarm sprießt erst mit etwa 50 Jahren!",
+      "image": "/images/printables/sonoran/saguaro.webp"
+    },
+    {
+      "name": "Wüstenvogelspinne",
+      "fact": "Wird der alte Chitinpanzer zu eng, schlüpft die Spinne einfach heraus und hinterlässt eine perfekte, getrocknete Hülle, die wie eine Geisterspinne aussieht!",
+      "image": "/images/printables/sonoran/desert-tarantula.webp"
+    },
+    {
+      "name": "Wüstenbussard",
+      "fact": "Manchmal stellt sich ein Bussard auf den Rücken eines Artgenossen hoch oben auf einem Kaktus, um noch weiter in die Wüste spähen zu können!",
+      "image": "/images/printables/sonoran/harriss-hawk.webp"
+    },
+    {
+      "name": "Gabelbock",
+      "fact": "Seine Augen sind fast so groß wie die eines Elefanten. Mit diesem Sehvermögen kann er einen Kojoten schon kilometerweit erspähen.",
+      "image": "/images/printables/sonoran/pronghorn.webp"
+    },
+    {
+      "name": "Steppenläufer",
+      "fact": "Im Spätsommer trocknet der Steppenläufer aus, reißt an der Wurzel ab und rollt vom Wind getrieben wie ein Ball durch die weite Landschaft.",
+      "image": "/images/printables/sonoran/tumbleweed.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Wüstenschildkröte",
+    "Klapperschlange",
+    "Wegekuckuck",
+    "Kojote",
+    "Puma",
+    "Rotluchs"
+  ],
+  "demo": [
+    {
+      "name": "PUMA",
+      "fact": "Pumas können überhaupt nicht brüllen. Sie schnurren, miauen und fauchen wie eine Hauskatze und rufen ihre Jungen mit einem hellen Pfeifton.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "KOJOTE",
+      "fact": "Kojoten singen für ihr Leben gern! Nachts unterhalten sie sich mit ihrer Familie in lauten Heulkonzerten, die weit durch die Wüste hallen.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "ROTLUCHS",
+      "fact": "Der Rotluchs hat einen Stummelschwanz von nur etwa fünfzehn Zentimetern Länge, der wie abgeschnitten wirkt. Daher stammt auch sein englischer Name „Bobcat“ – Katze mit kurzem Schwanz.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    }
+  ]
+}

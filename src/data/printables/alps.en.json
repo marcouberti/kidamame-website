@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js alps en --web",
+  "cards": {
+    "file": "alps-animals-3-part-cards.pdf",
+    "bytes": 1700487,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "alps-animals-bingo.pdf",
+    "bytes": 1174326,
+    "pages": 4,
+    "tiles": 23
+  },
+  "pictures": [
+    {
+      "name": "Marmot",
+      "fact": "Marmots talk to each other with loud, high-pitched whistles, especially when they sense danger: one long whistle if an eagle is coming from the sky, lots of short ones if a fox is approaching on the ground.",
+      "image": "/images/printables/alps/marmot.webp"
+    },
+    {
+      "name": "Ibex",
+      "fact": "The hooves of an ibex have a sharp outer edge and a soft inner pad that act like a pincer, letting the ibex grip onto tiny rock ledges.",
+      "image": "/images/printables/alps/ibex.webp"
+    },
+    {
+      "name": "Golden eagle",
+      "fact": "An eagle has extraordinary eyesight. As it soars high in the sky, it can spot prey moving at the bottom of the valley long before the prey ever notices it.",
+      "image": "/images/printables/alps/eagle.webp"
+    },
+    {
+      "name": "Deer",
+      "fact": "Deer are the only mammals that regrow a complete organ annually: their antlers.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "Fox",
+      "fact": "A fox’s hearing is so sharp that it can hear a mouse moving under deep snow. To catch it, the fox leaps high into the air and dives headfirst straight into the snow!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "Hare",
+      "fact": "A hare can outrun almost all of its predators. But its real trick is turning: every time it suddenly changes direction, whoever is chasing it falls further behind.",
+      "image": "/images/printables/alps/hare.webp"
+    },
+    {
+      "name": "Squirrel",
+      "fact": "To get ready for winter, the squirrel hides nuts and seeds in lots of little hiding places. But it forgets many of them, unknowingly helping new trees to grow.",
+      "image": "/images/printables/alps/squirrel.webp"
+    },
+    {
+      "name": "Eagle-owl",
+      "fact": "Those two points on its head aren’t ears! They are just feathers called “ear tufts,” which the owl uses to show its mood or to blend in.",
+      "image": "/images/printables/alps/owl.webp"
+    },
+    {
+      "name": "Wolf",
+      "fact": "A wolf can travel up to 30 miles (50 kilometers) in a single day, through forests, valleys and snowfields. It hardly ever runs: instead it moves along at an easy trot, which it can keep up for hours without tiring.",
+      "image": "/images/printables/alps/wolf.webp"
+    },
+    {
+      "name": "Brown bear",
+      "fact": "A bear’s long winter sleep is called torpor, and it’s different from a marmot’s hibernation. Its heart beats only about ten times a minute, yet its body stays almost as warm as in summer. So if it needs to, the bear can wake up in a hurry.",
+      "image": "/images/printables/alps/bear.webp"
+    },
+    {
+      "name": "Woodpecker",
+      "fact": "A woodpecker’s tongue is extremely long and can wrap around the inside of its skull when not in use.",
+      "image": "/images/printables/alps/woodkeeper.webp"
+    },
+    {
+      "name": "Peacock butterfly",
+      "fact": "The peacock butterfly (Aglais io) is named for the large, striking eyespots on its wings, which resemble those on a peacock’s tail.",
+      "image": "/images/printables/alps/vanessa-io.webp"
+    },
+    {
+      "name": "Edelweiss",
+      "fact": "What looks like a single white star is actually a clever trick of nature! Those white “petals” are really special leaves, while the true flowers sit right in the middle: dozens of tiny yellow blooms packed tightly together like a miniature bouquet.",
+      "image": "/images/printables/alps/edelweiss.webp"
+    },
+    {
+      "name": "Spruce",
+      "fact": "Spruce wood is light but strong, and it carries sound better than almost any other wood. That’s why it has been used for centuries to make violins, guitars and pianos.",
+      "image": "/images/printables/alps/spruce.webp"
+    },
+    {
+      "name": "Chalet",
+      "fact": "In old mountain huts, the cows rested on the ground floor and the family slept upstairs. The animals' warmth rose up through the gaps in the wooden floor and heated the rooms like a big stove.",
+      "image": "/images/printables/alps/chalet.webp"
+    },
+    {
+      "name": "Cairn",
+      "fact": "A cairn is a human-made pile or stack of stones, often used as a landmark or trail marker in mountainous or barren terrain.",
+      "image": "/images/printables/alps/stone-tower.webp"
+    },
+    {
+      "name": "Birch polypore",
+      "fact": "This mushroom lives almost only on birch trees. It looks like a smooth, pale shelf growing right out of the bark.",
+      "image": "/images/printables/alps/mushrooms.webp"
+    },
+    {
+      "name": "Viper",
+      "fact": "Vipers have a distinctive triangular head and vertical pupils, just like a cat’s.",
+      "image": "/images/printables/alps/vyper.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Deer",
+    "Squirrel",
+    "Ibex",
+    "Marmot",
+    "Fox",
+    "Eagle-owl"
+  ],
+  "demo": [
+    {
+      "name": "FOX",
+      "fact": "A fox’s hearing is so sharp that it can hear a mouse moving under deep snow. To catch it, the fox leaps high into the air and dives headfirst straight into the snow!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "DEER",
+      "fact": "Deer are the only mammals that regrow a complete organ annually: their antlers.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "IBEX",
+      "fact": "The hooves of an ibex have a sharp outer edge and a soft inner pad that act like a pincer, letting the ibex grip onto tiny rock ledges.",
+      "image": "/images/printables/alps/ibex.webp"
+    }
+  ]
+}

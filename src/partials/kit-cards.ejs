@@ -1,0 +1,15 @@
+<%
+  // Cards linking to the printable kits. Params: kits, activities (labels by key), heading level (h2/h3)
+  const Tag = locals.headingTag || 'h3';
+%>
+<ul class="k-kit-list" role="list">
+  <% kits.forEach(function(item) { %>
+    <li class="reveal">
+      <a href="<%= item.path %>" class="k-kit-link">
+        <img src="<%= item.cardImage %>" alt="" width="1200" height="630" loading="lazy" />
+        <<%= Tag %>><%= item.name %></<%= Tag %>>
+        <p><%= item.downloads.items.map(function(d) { return activities[d.key]; }).join(' · ') %></p>
+      </a>
+    </li>
+  <% }); %>
+</ul>

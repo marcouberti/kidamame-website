@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js alps es --web",
+  "cards": {
+    "file": "animales-de-los-alpes-tarjetas-de-tres-partes.pdf",
+    "bytes": 1702708,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animales-de-los-alpes-bingo.pdf",
+    "bytes": 1174933,
+    "pages": 4,
+    "tiles": 23
+  },
+  "pictures": [
+    {
+      "name": "Marmota",
+      "fact": "Las marmotas se comunican mediante silbidos fuertes y agudos para avisar del peligro: un silbido largo si un águila llega por el aire, o varios silbidos cortos si un zorro se acerca por tierra.",
+      "image": "/images/printables/alps/marmot.webp"
+    },
+    {
+      "name": "Íbice",
+      "fact": "Las pezuñas del íbice combinan un borde exterior rígido con una almohadilla interior suave y flexible: funcionan como una pinza para aferrarse a las repisas más estrechas de la roca.",
+      "image": "/images/printables/alps/ibex.webp"
+    },
+    {
+      "name": "Águila real",
+      "fact": "El águila tiene una vista prodigiosa. Al planear alto en el cielo, puede divisar una presa moviéndose en el fondo del valle mucho antes de que esta note su presencia.",
+      "image": "/images/printables/alps/eagle.webp"
+    },
+    {
+      "name": "Ciervo",
+      "fact": "Los ciervos son los únicos mamíferos que regeneran un órgano completo cada año: su cornamenta.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "Zorro",
+      "fact": "El oído del zorro es tan fino que puede oír a un ratón moverse bajo la nieve profunda. Para atraparlo, da un gran salto en el aire ¡y se zambulle de cabeza directamente en la nieve!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "Liebre",
+      "fact": "La liebre es más rápida que casi todos sus depredadores. Pero su verdadero truco son los quiebros repentinos: con cada cambio brusco de dirección, quien la persigue pierde terreno.",
+      "image": "/images/printables/alps/hare.webp"
+    },
+    {
+      "name": "Ardilla",
+      "fact": "Para prepararse para el invierno, la ardilla esconde nueces y semillas en muchos rincones secretos. Sin embargo, olvida muchos de ellos, ayudando sin querer a que broten nuevos árboles.",
+      "image": "/images/printables/alps/squirrel.webp"
+    },
+    {
+      "name": "Búho real",
+      "fact": "Esas dos puntas en su cabeza no son orejas: son solo penachos de plumas que el búho orienta para expresar su estado de ánimo o camuflarse en el entorno.",
+      "image": "/images/printables/alps/owl.webp"
+    },
+    {
+      "name": "Lobo",
+      "fact": "Un lobo puede recorrer hasta 50 kilómetros en un solo día, cruzando bosques, valles y neveros. Raras veces corre a toda velocidad: prefiere un trote suave y constante que puede mantener durante horas sin cansarse.",
+      "image": "/images/printables/alps/wolf.webp"
+    },
+    {
+      "name": "Oso pardo",
+      "fact": "En invierno, el oso pasa meses dormido, pero su sueño es más ligero que la hibernación de la marmota. Aunque su corazón late solo unas diez veces por minuto, su cuerpo se mantiene casi tan caliente como en verano. Por eso, si hace falta, el oso puede despertarse enseguida.",
+      "image": "/images/printables/alps/bear.webp"
+    },
+    {
+      "name": "Pájaro carpintero",
+      "fact": "El pájaro carpintero tiene una lengua larguísima y, cuando no la usa, la guarda enrollada dentro de la cabeza, alrededor del cráneo.",
+      "image": "/images/printables/alps/woodkeeper.webp"
+    },
+    {
+      "name": "Mariposa pavo real",
+      "fact": "La mariposa pavo real (Aglais io) recibe su nombre por los llamativos ocelos de sus alas, muy parecidos a los dibujos de la cola de un pavo real.",
+      "image": "/images/printables/alps/vanessa-io.webp"
+    },
+    {
+      "name": "Flor de las nieves",
+      "fact": "¡Lo que parece una estrella blanca no es una sola flor, sino un ingenioso truco de la naturaleza! Sus «pétalos» blancos son en realidad hojas especiales, mientras que las verdaderas flores están en el centro: decenas de diminutas florecillas amarillas agrupadas como un pequeño ramo.",
+      "image": "/images/printables/alps/edelweiss.webp"
+    },
+    {
+      "name": "Abeto rojo",
+      "fact": "La madera de abeto rojo es ligera pero resistente, y transmite el sonido mejor que casi cualquier otra madera. Por eso se usa desde hace siglos para fabricar violines, guitarras y pianos.",
+      "image": "/images/printables/alps/spruce.webp"
+    },
+    {
+      "name": "Cabaña de montaña",
+      "fact": "En las cabañas tradicionales, las vacas descansaban en la planta baja y la familia dormía arriba. El calor corporal de los animales subía por las rendijas del suelo de madera y calentaba las habitaciones como una estufa natural.",
+      "image": "/images/printables/alps/chalet.webp"
+    },
+    {
+      "name": "Hito de piedras",
+      "fact": "Un hito de piedras o cairn es un montón de piedras apiladas a mano que sirve de punto de referencia para marcar rutas en terrenos montañosos o agrestes.",
+      "image": "/images/printables/alps/stone-tower.webp"
+    },
+    {
+      "name": "Políporo del abedul",
+      "fact": "Este hongo vive casi exclusivamente en los abedules. Parece una repisa lisa y clara que brota directamente de la corteza.",
+      "image": "/images/printables/alps/mushrooms.webp"
+    },
+    {
+      "name": "Víbora",
+      "fact": "Las víboras tienen una cabeza triangular muy característica y pupilas verticales, semejantes a las de un gato.",
+      "image": "/images/printables/alps/vyper.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Ciervo",
+    "Ardilla",
+    "Íbice",
+    "Marmota",
+    "Zorro",
+    "Búho real"
+  ],
+  "demo": [
+    {
+      "name": "ÍBICE",
+      "fact": "Las pezuñas del íbice combinan un borde exterior rígido con una almohadilla interior suave y flexible: funcionan como una pinza para aferrarse a las repisas más estrechas de la roca.",
+      "image": "/images/printables/alps/ibex.webp"
+    },
+    {
+      "name": "ZORRO",
+      "fact": "El oído del zorro es tan fino que puede oír a un ratón moverse bajo la nieve profunda. Para atraparlo, da un gran salto en el aire ¡y se zambulle de cabeza directamente en la nieve!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "CIERVO",
+      "fact": "Los ciervos son los únicos mamíferos que regeneran un órgano completo cada año: su cornamenta.",
+      "image": "/images/printables/alps/deer.webp"
+    }
+  ]
+}

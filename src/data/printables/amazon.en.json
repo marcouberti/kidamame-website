@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js amazon en --web",
+  "cards": {
+    "file": "amazon-rainforest-animals-3-part-cards.pdf",
+    "bytes": 1783959,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "amazon-rainforest-animals-bingo.pdf",
+    "bytes": 1079372,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Jaguar",
+      "fact": "Unlike almost every other cat, the jaguar loves water. It’s an excellent swimmer and often hunts right in the jungle rivers, where it catches fish, turtles, and even small caimans.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "Sloth",
+      "fact": "They spend almost their entire lives safely up in the branches, climbing down to the forest floor only once a week to go to the bathroom!",
+      "image": "/images/printables/amazon/sloth.webp"
+    },
+    {
+      "name": "Toucan",
+      "fact": "The toucan’s beak works like an air conditioner. By sending blood into its beak, the bird can release body heat to cool down on hot days in the jungle.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "Capybara",
+      "fact": "They are known for being very calm and gentle. Birds often perch peacefully on their backs to rest or to pick off insects!",
+      "image": "/images/printables/amazon/capybara.webp"
+    },
+    {
+      "name": "Giant anteater",
+      "fact": "The giant anteater has a trick for eating in peace: while it pokes its snout into a nest, it closes its nostrils tight. That way, neither ants nor dirt can get up its nose.",
+      "image": "/images/printables/amazon/anteater.webp"
+    },
+    {
+      "name": "Hyacinth macaw",
+      "fact": "The hyacinth macaw has a curved, super-strong beak that can crack palm nuts so hard that we’d need a hammer to open them.",
+      "image": "/images/printables/amazon/hyacinth-macaw.webp"
+    },
+    {
+      "name": "Poison dart frog",
+      "fact": "In the rainforest, most animals try not to be seen. Poison dart frogs do the opposite: they have bright colors because they’re poisonous, and those colors warn predators to stay away.",
+      "image": "/images/printables/amazon/dart-frog.webp"
+    },
+    {
+      "name": "Giant otter",
+      "fact": "Giant otters are very chatty! They talk to their families all the time using funny squeaks, snorts, and growls.",
+      "image": "/images/printables/amazon/giant-otter.webp"
+    },
+    {
+      "name": "Howler monkey",
+      "fact": "They have a special, super-strong tail that acts like a fifth hand. They use it to grab branches and hang safely upside down.",
+      "image": "/images/printables/amazon/howler-monkey.webp"
+    },
+    {
+      "name": "Caiman",
+      "fact": "Caimans are cousins of crocodiles, and they live in the rivers of the Amazon. One of them is called the spectacled caiman, because it has a little bony ridge between its eyes that really makes it look like it’s wearing glasses.",
+      "image": "/images/printables/amazon/caiman.webp"
+    },
+    {
+      "name": "Morpho butterfly",
+      "fact": "Morpho butterflies taste with their feet. They have tiny taste sensors on their legs, so as soon as they land on a fruit, they can tell right away whether it’s good to eat.",
+      "image": "/images/printables/amazon/morpho-butterfly.webp"
+    },
+    {
+      "name": "Pink river dolphin",
+      "fact": "These friendly dolphins are actually pink! When they get excited or play a lot, they turn an even brighter shade of pink, like us when we blush.",
+      "image": "/images/printables/amazon/pink-dolphin.webp"
+    },
+    {
+      "name": "Anaconda",
+      "fact": "The green anaconda is the heaviest snake in the world. A big one can be more than 16 feet (5 meters) long and weigh over 220 pounds (100 kilograms).",
+      "image": "/images/printables/amazon/anaconda.webp"
+    },
+    {
+      "name": "Piranha",
+      "fact": "Piranhas have incredibly sharp, triangle-shaped teeth that interlock like a zipper when they close their mouths.",
+      "image": "/images/printables/amazon/piranha.webp"
+    },
+    {
+      "name": "Ocelot",
+      "fact": "Even though they look like cute house cats, they are amazing wild explorers. They hunt mostly on the ground, but they are also good climbers and swimmers.",
+      "image": "/images/printables/amazon/ocelot.webp"
+    },
+    {
+      "name": "Leafcutter ant",
+      "fact": "Leafcutter ants don’t eat the leaves they carry. They take them underground and use them to grow a soft white fungus, which is their real food.",
+      "image": "/images/printables/amazon/leafcutter-ant.webp"
+    },
+    {
+      "name": "Mushrooms",
+      "fact": "At night in the Amazon rainforest, some mushrooms glow with a green light, like tiny lanterns.",
+      "image": "/images/printables/amazon/fungi.webp"
+    },
+    {
+      "name": "Amazon rainforest",
+      "fact": "The Amazon is the largest rainforest in the world. It’s called a rainforest because it rains a lot here, almost every day, and all that heat and water grow a forest that’s lush, green, and full of life.",
+      "image": "/images/printables/amazon/rainforest.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Capybara",
+    "Poison dart frog",
+    "Sloth",
+    "Toucan",
+    "Jaguar",
+    "Giant anteater"
+  ],
+  "demo": [
+    {
+      "name": "SLOTH",
+      "fact": "They spend almost their entire lives safely up in the branches, climbing down to the forest floor only once a week to go to the bathroom!",
+      "image": "/images/printables/amazon/sloth.webp"
+    },
+    {
+      "name": "TOUCAN",
+      "fact": "The toucan’s beak works like an air conditioner. By sending blood into its beak, the bird can release body heat to cool down on hot days in the jungle.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "JAGUAR",
+      "fact": "Unlike almost every other cat, the jaguar loves water. It’s an excellent swimmer and often hunts right in the jungle rivers, where it catches fish, turtles, and even small caimans.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    }
+  ]
+}

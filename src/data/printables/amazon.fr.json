@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js amazon fr --web",
+  "cards": {
+    "file": "animaux-d-amazonie-cartes-de-nomenclature.pdf",
+    "bytes": 1790351,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animaux-d-amazonie-loto.pdf",
+    "bytes": 1080284,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Jaguar",
+      "fact": "Contrairement à presque tous les autres félins, le jaguar adore l’eau ! C’est un très bon nageur, et il chasse souvent dans les rivières de la jungle, où il attrape des poissons, des tortues et même de jeunes caïmans.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "Paresseux",
+      "fact": "Ils passent presque toute leur vie à l’abri dans les branches, et ne descendent au sol qu’une fois par semaine... pour faire leurs besoins !",
+      "image": "/images/printables/amazon/sloth.webp"
+    },
+    {
+      "name": "Toucan",
+      "fact": "Le bec du toucan, c’est comme un climatiseur ! Quand il fait très chaud dans la jungle, l’oiseau envoie du sang dans son bec : ça l’aide à se rafraîchir.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "Capybara",
+      "fact": "Les capybaras sont connus pour être calmes et doux. Souvent, des oiseaux s’installent tranquillement sur leur dos pour se reposer ou picorer de petits insectes !",
+      "image": "/images/printables/amazon/capybara.webp"
+    },
+    {
+      "name": "Fourmilier géant",
+      "fact": "Le fourmilier géant a une astuce pour manger tranquille : quand il plonge son museau dans une fourmilière, il ferme bien ses narines. Comme ça, ni les fourmis ni la terre ne peuvent lui entrer dans le nez !",
+      "image": "/images/printables/amazon/anteater.webp"
+    },
+    {
+      "name": "Ara hyacinthe",
+      "fact": "L’ara hyacinthe a un bec crochu super puissant. Il peut casser des noix de palme si dures qu’il nous faudrait un marteau pour les ouvrir !",
+      "image": "/images/printables/amazon/hyacinth-macaw.webp"
+    },
+    {
+      "name": "Grenouille dendrobate",
+      "fact": "Dans la forêt, la plupart des animaux essaient de ne pas se faire voir. Les grenouilles dendrobates, elles, font tout le contraire ! Leurs couleurs vives disent aux prédateurs : « Attention, je suis toxique, ne me mange pas ! »",
+      "image": "/images/printables/amazon/dart-frog.webp"
+    },
+    {
+      "name": "Loutre géante",
+      "fact": "Les loutres géantes sont de vraies pipelettes ! Elles discutent sans arrêt en famille, à coups de drôles de couinements, de reniflements et de grognements.",
+      "image": "/images/printables/amazon/giant-otter.webp"
+    },
+    {
+      "name": "Singe hurleur",
+      "fact": "Ils ont une queue spéciale, super forte, qui leur sert de cinquième main. Ils l’utilisent pour s’accrocher aux branches et se suspendre la tête en bas sans risque de tomber.",
+      "image": "/images/printables/amazon/howler-monkey.webp"
+    },
+    {
+      "name": "Caïman",
+      "fact": "Les caïmans sont des cousins des crocodiles, et ils vivent dans les rivières d’Amazonie. L’un d’eux s’appelle le caïman à lunettes : entre ses yeux, il a une petite bosse en os qui lui donne vraiment l’air d’en porter !",
+      "image": "/images/printables/amazon/caiman.webp"
+    },
+    {
+      "name": "Papillon Morpho",
+      "fact": "Les papillons morphos goûtent avec leurs pattes ! Elles sont couvertes de minuscules capteurs de goût : dès qu’ils se posent sur un fruit, ils savent tout de suite s’il est bon à manger.",
+      "image": "/images/printables/amazon/morpho-butterfly.webp"
+    },
+    {
+      "name": "Dauphin rose",
+      "fact": "Ces gentils dauphins sont vraiment roses ! Quand ils sont tout excités ou qu’ils jouent beaucoup, ils deviennent encore plus roses, comme toi quand tu rougis !",
+      "image": "/images/printables/amazon/pink-dolphin.webp"
+    },
+    {
+      "name": "Anaconda",
+      "fact": "L’anaconda vert est le serpent le plus lourd du monde. Les plus grands peuvent mesurer plus de 5 mètres de long et peser plus de 100 kilos !",
+      "image": "/images/printables/amazon/anaconda.webp"
+    },
+    {
+      "name": "Piranha",
+      "fact": "Les piranhas ont des dents en forme de triangle, super pointues. Quand ils ferment la bouche, elles s’emboîtent parfaitement, comme une fermeture éclair !",
+      "image": "/images/printables/amazon/piranha.webp"
+    },
+    {
+      "name": "Ocelot",
+      "fact": "Il a l’air d’un gentil chat de maison, mais c’est un vrai explorateur sauvage ! Il chasse surtout au sol, mais il sait aussi très bien grimper et nager.",
+      "image": "/images/printables/amazon/ocelot.webp"
+    },
+    {
+      "name": "Fourmi coupeuse de feuilles",
+      "fact": "Les fourmis coupeuses de feuilles ne mangent pas les morceaux qu’elles transportent ! Elles les emportent sous terre pour faire pousser un champignon blanc et tout doux : c’est lui, leur vraie nourriture.",
+      "image": "/images/printables/amazon/leafcutter-ant.webp"
+    },
+    {
+      "name": "Champignons",
+      "fact": "La nuit, dans la forêt amazonienne, certains champignons brillent d’une lumière verte, comme de toutes petites lanternes.",
+      "image": "/images/printables/amazon/fungi.webp"
+    },
+    {
+      "name": "Forêt amazonienne",
+      "fact": "L’Amazonie est la plus grande forêt tropicale du monde. On dit aussi « pluviale », parce qu’il y pleut beaucoup, presque tous les jours. Avec la chaleur et toute cette eau, tout pousse : c’est un monde bien vert et plein de vie !",
+      "image": "/images/printables/amazon/rainforest.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Capybara",
+    "Grenouille dendrobate",
+    "Paresseux",
+    "Toucan",
+    "Jaguar",
+    "Fourmilier géant"
+  ],
+  "demo": [
+    {
+      "name": "TOUCAN",
+      "fact": "Le bec du toucan, c’est comme un climatiseur ! Quand il fait très chaud dans la jungle, l’oiseau envoie du sang dans son bec : ça l’aide à se rafraîchir.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "JAGUAR",
+      "fact": "Contrairement à presque tous les autres félins, le jaguar adore l’eau ! C’est un très bon nageur, et il chasse souvent dans les rivières de la jungle, où il attrape des poissons, des tortues et même de jeunes caïmans.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "CAPYBARA",
+      "fact": "Les capybaras sont connus pour être calmes et doux. Souvent, des oiseaux s’installent tranquillement sur leur dos pour se reposer ou picorer de petits insectes !",
+      "image": "/images/printables/amazon/capybara.webp"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js alps pt --web",
+  "cards": {
+    "file": "animais-dos-alpes-cartoes-de-3-partes.pdf",
+    "bytes": 1702529,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animais-dos-alpes-bingo.pdf",
+    "bytes": 1175250,
+    "pages": 4,
+    "tiles": 23
+  },
+  "pictures": [
+    {
+      "name": "Marmota",
+      "fact": "As marmotas se comunicam por assobios altos e estridentes, principalmente quando pressentem perigo: um silvo longo se uma águia vier pelo céu, e vários curtinhos se uma raposa se aproximar pelo chão.",
+      "image": "/images/printables/alps/marmot.webp"
+    },
+    {
+      "name": "Íbex",
+      "fact": "Os cascos do íbex possuem uma borda externa firme e uma almofada interna macia que funcionam como uma pinça e permitem que ele se segure em saliências minúsculas da rocha.",
+      "image": "/images/printables/alps/ibex.webp"
+    },
+    {
+      "name": "Águia-real",
+      "fact": "A águia tem uma visão extraordinária. Enquanto plana alto no céu, consegue avistar uma presa se movendo no fundo do vale muito antes de ela notar sua presença.",
+      "image": "/images/printables/alps/eagle.webp"
+    },
+    {
+      "name": "Cervo",
+      "fact": "Os cervos são os únicos mamíferos que regeneram um órgão inteiro todos os anos: sua galhada.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "Raposa",
+      "fact": "A audição da raposa é tão apurada que ela ouve um ratinho se mexendo sob a neve funda. Para pegá-lo, ela dá um salto no ar e mergulha de cabeça direto na neve!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "Lebre",
+      "fact": "A lebre corre mais rápido do que quase todos os seus predadores. Mas seu grande truque são as curvas bruscas: a cada mudança repentina de direção, quem a persegue fica para trás.",
+      "image": "/images/printables/alps/hare.webp"
+    },
+    {
+      "name": "Esquilo",
+      "fact": "Para se preparar para o inverno, o esquilo esconde nozes e sementes em vários esconderijos. Mas ele acaba esquecendo de muitos deles, ajudando sem querer a plantar novas árvores.",
+      "image": "/images/printables/alps/squirrel.webp"
+    },
+    {
+      "name": "Bufo-real",
+      "fact": "Aquelas duas pontas na cabeça não são orelhas! São tufos de penas que a coruja ergue para demonstrar seu humor ou se camuflar no ambiente.",
+      "image": "/images/printables/alps/owl.webp"
+    },
+    {
+      "name": "Lobo",
+      "fact": "Um lobo pode percorrer até 50 quilômetros em um único dia por florestas, vales e campos de neve. Ele quase nunca corre: avança em um trote suave e constante, que consegue manter por horas sem se cansar.",
+      "image": "/images/printables/alps/wolf.webp"
+    },
+    {
+      "name": "Urso-pardo",
+      "fact": "O sono de inverno do urso é chamado de torpor, e é diferente da hibernação profunda da marmota. O coração bate apenas cerca de dez vezes por minuto, mas seu corpo continua quase tão aquecido quanto no verão. Assim, se precisar, o urso pode acordar bem depressa.",
+      "image": "/images/printables/alps/bear.webp"
+    },
+    {
+      "name": "Pica-pau",
+      "fact": "A língua do pica-pau é extremamente comprida e, quando ele não a está usando, fica enrolada dentro da cabeça, em volta do crânio.",
+      "image": "/images/printables/alps/woodkeeper.webp"
+    },
+    {
+      "name": "Borboleta-pavão",
+      "fact": "A borboleta-pavão (Aglais io) deve seu nome às grandes e chamativas manchas em forma de olho nas asas, parecidas com as da cauda de um pavão.",
+      "image": "/images/printables/alps/vanessa-io.webp"
+    },
+    {
+      "name": "Edelweiss",
+      "fact": "O que parece uma estrela branca não é uma única flor, mas um truque engenhoso da natureza! Suas “pétalas” brancas são, na verdade, folhas especiais, enquanto as flores verdadeiras ficam bem no centro: dezenas de florzinhas amarelas bem juntinhas, como um pequeno buquê.",
+      "image": "/images/printables/alps/edelweiss.webp"
+    },
+    {
+      "name": "Abeto-vermelho",
+      "fact": "A madeira do abeto-vermelho é leve e resistente, e conduz o som melhor do que quase qualquer outra. Por isso é usada há séculos na fabricação de violinos, violões e pianos.",
+      "image": "/images/printables/alps/spruce.webp"
+    },
+    {
+      "name": "Chalé de montanha",
+      "fact": "Nos antigos chalés de montanha, as vacas ficavam no térreo e a família dormia no andar de cima. O calor dos animais subia pelas frestas do assoalho de madeira e aquecia os quartos como um grande aquecedor.",
+      "image": "/images/printables/alps/chalet.webp"
+    },
+    {
+      "name": "Totem de pedras",
+      "fact": "Um marco ou totem de pedras é um monte empilhado por pessoas, muito usado como ponto de referência para marcar trilhas em regiões montanhosas.",
+      "image": "/images/printables/alps/stone-tower.webp"
+    },
+    {
+      "name": "Políporo-da-bétula",
+      "fact": "Esse cogumelo vive quase exclusivamente nas bétulas. Ele se parece com uma prateleira lisa e clara brotando diretamente da casca.",
+      "image": "/images/printables/alps/mushrooms.webp"
+    },
+    {
+      "name": "Víbora",
+      "fact": "As víboras têm uma cabeça triangular marcante e pupilas verticais, muito parecidas com as dos olhos de um gato.",
+      "image": "/images/printables/alps/vyper.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Cervo",
+    "Esquilo",
+    "Íbex",
+    "Marmota",
+    "Raposa",
+    "Bufo-real"
+  ],
+  "demo": [
+    {
+      "name": "ÍBEX",
+      "fact": "Os cascos do íbex possuem uma borda externa firme e uma almofada interna macia que funcionam como uma pinça e permitem que ele se segure em saliências minúsculas da rocha.",
+      "image": "/images/printables/alps/ibex.webp"
+    },
+    {
+      "name": "CERVO",
+      "fact": "Os cervos são os únicos mamíferos que regeneram um órgão inteiro todos os anos: sua galhada.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "RAPOSA",
+      "fact": "A audição da raposa é tão apurada que ela ouve um ratinho se mexendo sob a neve funda. Para pegá-lo, ela dá um salto no ar e mergulha de cabeça direto na neve!",
+      "image": "/images/printables/alps/fox.webp"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 const { getGuideTranslationGroups } = require('./guides');
+const { PRINTABLE_PATHS, getPrintableTranslationGroups } = require('./printables/kits');
 const SITE_URL = 'https://www.kidamame.com';
 
 const LANG_CONFIG = {
@@ -10,6 +11,7 @@ const LANG_CONFIG = {
     discoveryPath: '/discovery/',
     guidesPath: '/guides/',
     pressKitPath: '/press-kit/',
+    printablesPath: PRINTABLE_PATHS.en,
     label: 'EN',
     nativeName: 'English'
   },
@@ -21,6 +23,7 @@ const LANG_CONFIG = {
     discoveryPath: '/it/discovery/',
     guidesPath: '/it/guide/',
     pressKitPath: '/it/press-kit/',
+    printablesPath: PRINTABLE_PATHS.it,
     label: 'IT',
     nativeName: 'Italiano'
   },
@@ -32,6 +35,7 @@ const LANG_CONFIG = {
     discoveryPath: '/fr/discovery/',
     guidesPath: '/fr/guides/',
     pressKitPath: '/fr/kit-presse/',
+    printablesPath: PRINTABLE_PATHS.fr,
     label: 'FR',
     nativeName: 'Français'
   },
@@ -43,6 +47,7 @@ const LANG_CONFIG = {
     discoveryPath: '/de/discovery/',
     guidesPath: '/de/ratgeber/',
     pressKitPath: '/de/pressemappe/',
+    printablesPath: PRINTABLE_PATHS.de,
     label: 'DE',
     nativeName: 'Deutsch'
   },
@@ -54,6 +59,7 @@ const LANG_CONFIG = {
     discoveryPath: '/es/discovery/',
     guidesPath: '/es/guias/',
     pressKitPath: '/es/kit-de-prensa/',
+    printablesPath: PRINTABLE_PATHS.es,
     label: 'ES',
     nativeName: 'Español'
   },
@@ -65,6 +71,7 @@ const LANG_CONFIG = {
     discoveryPath: '/pt/discovery/',
     guidesPath: '/pt/guias/',
     pressKitPath: '/pt/kit-de-imprensa/',
+    printablesPath: PRINTABLE_PATHS.pt,
     label: 'PT',
     nativeName: 'Português'
   }
@@ -123,6 +130,7 @@ const TRANSLATION_GROUPS = [
       pt: '/pt/kit-de-imprensa/'
     }
   },
+  ...getPrintableTranslationGroups(),
   ...getGuideTranslationGroups()
 ];
 

@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js australia de --web",
+  "cards": {
+    "file": "tiere-australiens-3-teilige-karten.pdf",
+    "bytes": 1412651,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "tiere-australiens-bingo.pdf",
+    "bytes": 822448,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Rotes Riesenkänguru",
+      "fact": "Das Rote Riesenkänguru nutzt die Sehnen seiner Hinterbeine wie Sprungfedern: Mit Sprüngen von bis zu 9 Metern Länge kann es kilometerweit hüpfen, ohne zu ermüden.",
+      "image": "/images/printables/australia/kangaroo.webp"
+    },
+    {
+      "name": "Emu",
+      "fact": "Der Emu-Papa ist ein toller Vater: Nachdem die Mutter die großen dunkelgrünen Eier gelegt hat, brütet er sie zwei Monate lang ganz allein aus und kümmert sich um die Küken, bis sie groß sind.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "Ameisenigel",
+      "fact": "Der Ameisenigel ist ein ganz außergewöhnliches Säugetier, ein sogenanntes Kloakentier: Er legt Eier, anstatt lebende Junge zur Welt zu bringen!",
+      "image": "/images/printables/australia/echidna.webp"
+    },
+    {
+      "name": "Dingo",
+      "fact": "Der Dingo ist der Wildhund Australiens. Anders als Haushunde bellt er kaum: Um sein Rudel zu rufen, heult er vor allem bei Sonnenuntergang und in der Nacht – ganz wie ein Wolf.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "Rosakakadu",
+      "fact": "Rosakakadus bleiben ihrem Partner ihr ganzes Leben lang treu. Innerhalb des Schwarms sieht man sie fast immer paarweise fliegen.",
+      "image": "/images/printables/australia/galah.webp"
+    },
+    {
+      "name": "Dornteufel",
+      "fact": "Der Dornteufel kann mit den Füßen trinken! Steht er auf feuchtem Sand, steigt das Wasser durch feine Rillen zwischen seinen Schuppen durch Kapillarkraft ganz von selbst bis zu seinem Maul empor.",
+      "image": "/images/printables/australia/thorny-devil.webp"
+    },
+    {
+      "name": "Bartagame",
+      "fact": "Fühlt sie sich bedroht, bläht sie die stachelige Haut unter ihrem Kinn auf, um größer und furchteinflößender zu wirken, als hätte sie einen Bart!",
+      "image": "/images/printables/australia/bearded-dragon.webp"
+    },
+    {
+      "name": "Keilschwanzadler",
+      "fact": "Der Keilschwanzadler ist der größte Greifvogel Australiens: Seine gewaltige Spannweite kann bis zu 2,8 Meter betragen!",
+      "image": "/images/printables/australia/wedge-tailed-eagle.webp"
+    },
+    {
+      "name": "Riesenwaran",
+      "fact": "Der Riesenwaran (Perentie) ist die größte Echse Australiens: Er kann eine stolze Länge von bis zu zweieinhalb Metern erreichen!",
+      "image": "/images/printables/australia/perentie.webp"
+    },
+    {
+      "name": "Australisches Kamel",
+      "fact": "Ihre Höcker speichern Fett, kein Wasser. Diese wertvolle Energiereserve hilft ihnen, wochenlang ohne Futter durch die karge Wüste zu wandern.",
+      "image": "/images/printables/australia/dromedary.webp"
+    },
+    {
+      "name": "Spinifex-Hüpfmaus",
+      "fact": "Ihre großen Ohren helfen ihr, Feinde zu hören und überschüssige Wärme abzugeben. Die heißen Mittagsstunden verschläft das Mäuschen tief im kühlen Bau im Kreis der Familie.",
+      "image": "/images/printables/australia/hopping-mouse.webp"
+    },
+    {
+      "name": "Beutelmaulwurf",
+      "fact": "Trotz seiner Ähnlichkeit mit Maulwürfen ist er ein Beuteltier wie das Känguru. Seine Bruttasche öffnet sich nach hinten, damit beim Graben kein Sand hineingelangt.",
+      "image": "/images/printables/australia/marsupial-mole.webp"
+    },
+    {
+      "name": "Wallaby",
+      "fact": "Wallabys ähneln kleinen Kängurus, sind aber noch wendiger: Das Felskänguru etwa hüpft so leichtfüßig von Felsbrocken zu Felsbrocken, dass ihm selbst fast senkrechte Felswände nichts ausmachen.",
+      "image": "/images/printables/australia/wallaby.webp"
+    },
+    {
+      "name": "Bumerang",
+      "fact": "Der Bumerang ist ein vielseitiges Werkzeug: Die Aborigines nutzten ihn nicht nur zur Jagd, sondern auch zum Graben und Schneiden. Bis heute schlagen sie zwei Bumerangs im Takt ihrer traditionellen Lieder aneinander.",
+      "image": "/images/printables/australia/boomerang.webp"
+    },
+    {
+      "name": "Uluru",
+      "fact": "Der Uluru wechselt im Tagesverlauf seine Farbe und glüht bei Sonnenuntergang in tiefem Feuerrot. Verantwortlich dafür ist der Eisengehalt im Gestein, der das warme Licht der Abendsonne leuchtend reflektiert.",
+      "image": "/images/printables/australia/uluru.webp"
+    },
+    {
+      "name": "Geistereukalyptus",
+      "fact": "Dieser Baum hat eine schneeweiße, glatte Rinde, die vor den roten Felsen und dem blauen Himmel leuchtet. Bei Mondschein wirkt er wie ein stiller Geist!",
+      "image": "/images/printables/australia/ghost-gum.webp"
+    },
+    {
+      "name": "Honigameise",
+      "fact": "Honigameisen haben eine ganz besondere Vorratshaltung: Bestimmte Arbeiterinnen verwandeln sich in lebende Vorratskammern!",
+      "image": "/images/printables/australia/honey-ant.webp"
+    },
+    {
+      "name": "Leuchtender Skorpion",
+      "fact": "Skorpione hüten ein verblüffendes Geheimnis: Bestrahlt man sie im Dunkeln mit ultraviolettem Licht, leuchten sie blaugrün auf! Forscher nutzen dies zur nächtlichen Suche, wissen aber bis heute nicht, wozu das Leuchten dient.",
+      "image": "/images/printables/australia/glowing-scorpion.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Ameisenigel",
+    "Dornteufel",
+    "Dingo",
+    "Rotes Riesenkänguru",
+    "Emu",
+    "Rosakakadu"
+  ],
+  "demo": [
+    {
+      "name": "EMU",
+      "fact": "Der Emu-Papa ist ein toller Vater: Nachdem die Mutter die großen dunkelgrünen Eier gelegt hat, brütet er sie zwei Monate lang ganz allein aus und kümmert sich um die Küken, bis sie groß sind.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "DINGO",
+      "fact": "Der Dingo ist der Wildhund Australiens. Anders als Haushunde bellt er kaum: Um sein Rudel zu rufen, heult er vor allem bei Sonnenuntergang und in der Nacht – ganz wie ein Wolf.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "DORNTEUFEL",
+      "fact": "Der Dornteufel kann mit den Füßen trinken! Steht er auf feuchtem Sand, steigt das Wasser durch feine Rillen zwischen seinen Schuppen durch Kapillarkraft ganz von selbst bis zu seinem Maul empor.",
+      "image": "/images/printables/australia/thorny-devil.webp"
+    }
+  ]
+}

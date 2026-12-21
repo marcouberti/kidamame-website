@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js sonoran es --web",
+  "cards": {
+    "file": "animales-del-desierto-de-sonora-tarjetas-de-tres-partes.pdf",
+    "bytes": 1590863,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animales-del-desierto-de-sonora-bingo.pdf",
+    "bytes": 1135428,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Coyote",
+      "fact": "A los coyotes les encanta cantar. De noche se comunican con su familia mediante hermosos conciertos de aullidos que resuenan por todo el desierto.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "Correcaminos",
+      "fact": "El correcaminos vuela muy poco y sin ganas. En cambio, puede correr hasta a 30 km/h, manteniendo su cola tiesa como un timón para girar en redondo al instante.",
+      "image": "/images/printables/sonoran/roadrunner.webp"
+    },
+    {
+      "name": "Serpiente de cascabel",
+      "fact": "Cada vez que muda de piel, añade un nuevo anillo a su cascabel. Como esto sucede varias veces al año y los más viejos a veces se rompen, contarlos no revela su edad.",
+      "image": "/images/printables/sonoran/rattlesnake.webp"
+    },
+    {
+      "name": "Tortuga del desierto",
+      "fact": "Las tortugas del desierto son muy longevas, mucho más que casi cualquier otro animal de la zona. Pueden superar los cincuenta años y algunas llegan a los ochenta: son las auténticas abuelas del desierto.",
+      "image": "/images/printables/sonoran/desert-tortoise.webp"
+    },
+    {
+      "name": "Monstruo de Gila",
+      "fact": "Tiene una cola gruesa y redonda donde almacena reservas de grasa. Este truco le ayuda a sobrevivir durante meses cuando escasea el alimento.",
+      "image": "/images/printables/sonoran/gila-monster.webp"
+    },
+    {
+      "name": "Lince rojo",
+      "fact": "El lince rojo tiene una cola muy corta, de apenas quince centímetros, que parece cortada de golpe. Por eso en inglés lo llaman «bobcat», que significa gato de cola recortada.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    },
+    {
+      "name": "Puma",
+      "fact": "El puma nunca ruge. Ronronea, maúlla y bufa como un gato doméstico, y para llamar a sus cachorros emite un silbido agudo.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "Pecarí",
+      "fact": "El pecarí jamás duerme solo. Cuando llega el frío nocturno del desierto, toda la manada se apiña para darse calor.",
+      "image": "/images/printables/sonoran/javelina.webp"
+    },
+    {
+      "name": "Coatí",
+      "fact": "Los coatíes son parientes de los mapaches. Al caminar llevan su larga cola anillada levantada como una bandera, para que ningún miembro del grupo se pierda de vista.",
+      "image": "/images/printables/sonoran/coati.webp"
+    },
+    {
+      "name": "Borrego cimarrón",
+      "fact": "Cuando dos machos compiten, se embisten con fuerza chocando sus cuernos a más de 30 km/h. El impacto es tan sonoro que puede escucharse a más de un kilómetro de distancia.",
+      "image": "/images/printables/sonoran/bighorn-sheep.webp"
+    },
+    {
+      "name": "Búho cornudo",
+      "fact": "El búho cornudo luce dos penachos de plumas en la cabeza que parecen orejas de gato, aunque sus verdaderos oídos son dos hendiduras ocultas a los lados del cráneo.",
+      "image": "/images/printables/sonoran/great-horned-owl.webp"
+    },
+    {
+      "name": "Ciervo mulo",
+      "fact": "Se le llama ciervo mulo por sus enormes orejas, muy parecidas a las de una mula. Puede moverlas de forma independiente para escuchar en dos direcciones a la vez.",
+      "image": "/images/printables/sonoran/mule-deer.webp"
+    },
+    {
+      "name": "Águila calva",
+      "fact": "A pesar de su nombre, el águila calva no es calva en absoluto: su nombre viene del inglés «bald», que antiguamente significaba «blanco». Y tampoco nace con la cabeza blanca: de joven es completamente parda, y solo hacia los cinco años le salen las plumas blancas y brillantes de la cabeza y la cola.",
+      "image": "/images/printables/sonoran/bald-eagle.webp"
+    },
+    {
+      "name": "Cactus saguaro",
+      "fact": "El saguaro es el cactus más grande de Estados Unidos y puede superar los 12 metros de altura. Vive más de 150 años, pero crece muy despacio: su primer brazo no aparece hasta que cumple unos 50 años.",
+      "image": "/images/printables/sonoran/saguaro.webp"
+    },
+    {
+      "name": "Tarántula del desierto",
+      "fact": "Cuando crecen demasiado, se desprenden por completo de su exoesqueleto, dejando atrás una copia perfecta y seca que parece una auténtica araña fantasma.",
+      "image": "/images/printables/sonoran/desert-tarantula.webp"
+    },
+    {
+      "name": "Aguililla de Harris",
+      "fact": "A veces, una aguililla de Harris se posa sobre la espalda de otra en lo alto de un cactus para divisar el panorama a mayor distancia.",
+      "image": "/images/printables/sonoran/harriss-hawk.webp"
+    },
+    {
+      "name": "Berrendo",
+      "fact": "Sus ojos son casi tan grandes como los de un elefante. Con una vista tan potente, puede distinguir a un coyote en movimiento a kilómetros de distancia.",
+      "image": "/images/printables/sonoran/pronghorn.webp"
+    },
+    {
+      "name": "Planta rodadora",
+      "fact": "A finales del verano, la planta rodadora se seca, se desprende de su raíz y comienza a rodar empujada por el viento.",
+      "image": "/images/printables/sonoran/tumbleweed.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Tortuga del desierto",
+    "Serpiente de cascabel",
+    "Correcaminos",
+    "Coyote",
+    "Puma",
+    "Lince rojo"
+  ],
+  "demo": [
+    {
+      "name": "PUMA",
+      "fact": "El puma nunca ruge. Ronronea, maúlla y bufa como un gato doméstico, y para llamar a sus cachorros emite un silbido agudo.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "COYOTE",
+      "fact": "A los coyotes les encanta cantar. De noche se comunican con su familia mediante hermosos conciertos de aullidos que resuenan por todo el desierto.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "LINCE ROJO",
+      "fact": "El lince rojo tiene una cola muy corta, de apenas quince centímetros, que parece cortada de golpe. Por eso en inglés lo llaman «bobcat», que significa gato de cola recortada.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    }
+  ]
+}

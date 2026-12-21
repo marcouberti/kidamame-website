@@ -1,0 +1,532 @@
+{
+  "_generated": "node tools/printables/build.js mega it --web",
+  "pdf": {
+    "file": "mega-tombola-degli-animali.pdf",
+    "bytes": 2305257,
+    "pages": 20
+  },
+  "boards": 30,
+  "pictures": 108,
+  "steps": [
+    [
+      "Prepara",
+      "Ritaglia le 108 tessere e mettile in un sacchetto. Dai a ogni bambino una cartella e qualche pezzetto di carta."
+    ],
+    [
+      "Chiama",
+      "Pesca una tessera, di’ il nome e il bioma e segnala sul tabellone. Chi ha la figura la copre."
+    ],
+    [
+      "Vinci",
+      "Prima una fila di quattro, dritta o in diagonale. Poi i quattro angoli, infine la cartella piena: tombola!"
+    ]
+  ],
+  "variants": [
+    [
+      "Indovina chi",
+      "Per i più grandi: descrivi la figura senza dire il nome («ha il collo lunghissimo»). Chi la riconosce la dice ad alta voce."
+    ],
+    [
+      "Solo il colore",
+      "Per i più piccoli: chiama solo il bioma. Ognuno copre una figura di quel colore, se ce l’ha."
+    ],
+    [
+      "A squadre",
+      "Più di 30 bambini? Giocate a coppie o a piccoli gruppi, con una cartella per squadra."
+    ],
+    [
+      "Dopo la partita",
+      "Ognuno sceglie una figura della sua cartella e racconta dove vive e che cosa sa di lei."
+    ]
+  ],
+  "print": [
+    "Formato A4 orizzontale, scala 100% («dimensioni effettive»).",
+    "Pagina 2: il tabellone. Pagine 3-5: le 108 tessere, meglio su cartoncino.",
+    "Pagine 6-20: due cartelle per foglio. Per 20 bambini bastano le pagine 6-15.",
+    "Niente forbici? Chiama le figure dal tabellone in ordine sparso e segnale lì."
+  ],
+  "heroAnimals": [
+    "Orso polare",
+    "Elefante africano",
+    "Marmotta",
+    "Tucano",
+    "Cuculo corridore",
+    "Canguro rosso"
+  ],
+  "biomes": [
+    {
+      "id": "alps",
+      "name": "Alpi",
+      "color": "#6E5AA8",
+      "pictures": [
+        {
+          "name": "Marmotta",
+          "image": "/images/printables/alps/marmot.webp"
+        },
+        {
+          "name": "Stambecco",
+          "image": "/images/printables/alps/ibex.webp"
+        },
+        {
+          "name": "Aquila reale",
+          "image": "/images/printables/alps/eagle.webp"
+        },
+        {
+          "name": "Cervo",
+          "image": "/images/printables/alps/deer.webp"
+        },
+        {
+          "name": "Volpe",
+          "image": "/images/printables/alps/fox.webp"
+        },
+        {
+          "name": "Lepre",
+          "image": "/images/printables/alps/hare.webp"
+        },
+        {
+          "name": "Scoiattolo",
+          "image": "/images/printables/alps/squirrel.webp"
+        },
+        {
+          "name": "Gufo reale",
+          "image": "/images/printables/alps/owl.webp"
+        },
+        {
+          "name": "Lupo",
+          "image": "/images/printables/alps/wolf.webp"
+        },
+        {
+          "name": "Orso bruno",
+          "image": "/images/printables/alps/bear.webp"
+        },
+        {
+          "name": "Picchio",
+          "image": "/images/printables/alps/woodkeeper.webp"
+        },
+        {
+          "name": "Farfalla pavone",
+          "image": "/images/printables/alps/vanessa-io.webp"
+        },
+        {
+          "name": "Stella alpina",
+          "image": "/images/printables/alps/edelweiss.webp"
+        },
+        {
+          "name": "Abete rosso",
+          "image": "/images/printables/alps/spruce.webp"
+        },
+        {
+          "name": "Baita",
+          "image": "/images/printables/alps/chalet.webp"
+        },
+        {
+          "name": "Omino di pietra",
+          "image": "/images/printables/alps/stone-tower.webp"
+        },
+        {
+          "name": "Poliporo della betulla",
+          "image": "/images/printables/alps/mushrooms.webp"
+        },
+        {
+          "name": "Vipera",
+          "image": "/images/printables/alps/vyper.webp"
+        }
+      ]
+    },
+    {
+      "id": "savannah",
+      "name": "Savana",
+      "color": "#C08A12",
+      "pictures": [
+        {
+          "name": "Leone",
+          "image": "/images/printables/savannah/lion.webp"
+        },
+        {
+          "name": "Elefante africano",
+          "image": "/images/printables/savannah/elephant.webp"
+        },
+        {
+          "name": "Giraffa",
+          "image": "/images/printables/savannah/giraffe.webp"
+        },
+        {
+          "name": "Zebra",
+          "image": "/images/printables/savannah/zebra.webp"
+        },
+        {
+          "name": "Rinoceronte",
+          "image": "/images/printables/savannah/rhino.webp"
+        },
+        {
+          "name": "Ippopotamo",
+          "image": "/images/printables/savannah/hippo.webp"
+        },
+        {
+          "name": "Ghepardo",
+          "image": "/images/printables/savannah/cheetah.webp"
+        },
+        {
+          "name": "Coccodrillo del Nilo",
+          "image": "/images/printables/savannah/crocodile.webp"
+        },
+        {
+          "name": "Struzzo",
+          "image": "/images/printables/savannah/ostrich.webp"
+        },
+        {
+          "name": "Suricato",
+          "image": "/images/printables/savannah/meerkat.webp"
+        },
+        {
+          "name": "Pangolino",
+          "image": "/images/printables/savannah/pangolin.webp"
+        },
+        {
+          "name": "Gazzella",
+          "image": "/images/printables/savannah/gazelle.webp"
+        },
+        {
+          "name": "Bufalo africano",
+          "image": "/images/printables/savannah/buffalo.webp"
+        },
+        {
+          "name": "Leopardo",
+          "image": "/images/printables/savannah/leopard.webp"
+        },
+        {
+          "name": "Babbuino",
+          "image": "/images/printables/savannah/baboon.webp"
+        },
+        {
+          "name": "Gnu",
+          "image": "/images/printables/savannah/gnu.webp"
+        },
+        {
+          "name": "Baobab",
+          "image": "/images/printables/savannah/baobab.webp"
+        },
+        {
+          "name": "Scarabeo stercorario",
+          "image": "/images/printables/savannah/bug.webp"
+        }
+      ]
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "color": "#C2452F",
+      "pictures": [
+        {
+          "name": "Canguro rosso",
+          "image": "/images/printables/australia/kangaroo.webp"
+        },
+        {
+          "name": "Emù",
+          "image": "/images/printables/australia/emu.webp"
+        },
+        {
+          "name": "Echidna",
+          "image": "/images/printables/australia/echidna.webp"
+        },
+        {
+          "name": "Dingo",
+          "image": "/images/printables/australia/dingo.webp"
+        },
+        {
+          "name": "Galah",
+          "image": "/images/printables/australia/galah.webp"
+        },
+        {
+          "name": "Diavolo spinoso",
+          "image": "/images/printables/australia/thorny-devil.webp"
+        },
+        {
+          "name": "Drago barbuto",
+          "image": "/images/printables/australia/bearded-dragon.webp"
+        },
+        {
+          "name": "Aquila codacuneata",
+          "image": "/images/printables/australia/wedge-tailed-eagle.webp"
+        },
+        {
+          "name": "Varano perentie",
+          "image": "/images/printables/australia/perentie.webp"
+        },
+        {
+          "name": "Dromedario australiano",
+          "image": "/images/printables/australia/dromedary.webp"
+        },
+        {
+          "name": "Topo saltatore dello spinifex",
+          "image": "/images/printables/australia/hopping-mouse.webp"
+        },
+        {
+          "name": "Talpa marsupiale",
+          "image": "/images/printables/australia/marsupial-mole.webp"
+        },
+        {
+          "name": "Wallaby",
+          "image": "/images/printables/australia/wallaby.webp"
+        },
+        {
+          "name": "Boomerang",
+          "image": "/images/printables/australia/boomerang.webp"
+        },
+        {
+          "name": "Uluru",
+          "image": "/images/printables/australia/uluru.webp"
+        },
+        {
+          "name": "Eucalipto fantasma",
+          "image": "/images/printables/australia/ghost-gum.webp"
+        },
+        {
+          "name": "Formica del miele",
+          "image": "/images/printables/australia/honey-ant.webp"
+        },
+        {
+          "name": "Scorpione fluorescente",
+          "image": "/images/printables/australia/glowing-scorpion.webp"
+        }
+      ]
+    },
+    {
+      "id": "arctic",
+      "name": "Artico",
+      "color": "#2B86C0",
+      "pictures": [
+        {
+          "name": "Orso polare",
+          "image": "/images/printables/arctic/polar-bear.webp"
+        },
+        {
+          "name": "Volpe artica",
+          "image": "/images/printables/arctic/arctic-fox.webp"
+        },
+        {
+          "name": "Renna",
+          "image": "/images/printables/arctic/reindeer.webp"
+        },
+        {
+          "name": "Tricheco",
+          "image": "/images/printables/arctic/walrus.webp"
+        },
+        {
+          "name": "Narvalo",
+          "image": "/images/printables/arctic/narwhal.webp"
+        },
+        {
+          "name": "Orca",
+          "image": "/images/printables/arctic/orca.webp"
+        },
+        {
+          "name": "Pulcinella di mare",
+          "image": "/images/printables/arctic/puffin.webp"
+        },
+        {
+          "name": "Civetta delle nevi",
+          "image": "/images/printables/arctic/snowy-owl.webp"
+        },
+        {
+          "name": "Foca della Groenlandia",
+          "image": "/images/printables/arctic/harp-seal.webp"
+        },
+        {
+          "name": "Bue muschiato",
+          "image": "/images/printables/arctic/musk-ox.webp"
+        },
+        {
+          "name": "Lepre artica",
+          "image": "/images/printables/arctic/arctic-hare.webp"
+        },
+        {
+          "name": "Sterna artica",
+          "image": "/images/printables/arctic/arctic-tern.webp"
+        },
+        {
+          "name": "Balena della Groenlandia",
+          "image": "/images/printables/arctic/bowhead-whale.webp"
+        },
+        {
+          "name": "Lemming",
+          "image": "/images/printables/arctic/lemming.webp"
+        },
+        {
+          "name": "Iceberg",
+          "image": "/images/printables/arctic/iceberg.webp"
+        },
+        {
+          "name": "Aurora boreale",
+          "image": "/images/printables/arctic/northern-lights.webp"
+        },
+        {
+          "name": "Camemoro",
+          "image": "/images/printables/arctic/cloudberry.webp"
+        },
+        {
+          "name": "Husky siberiano",
+          "image": "/images/printables/arctic/husky.webp"
+        }
+      ]
+    },
+    {
+      "id": "sonoran",
+      "name": "Deserto di Sonora",
+      "color": "#8A5A2E",
+      "pictures": [
+        {
+          "name": "Coyote",
+          "image": "/images/printables/sonoran/coyote.webp"
+        },
+        {
+          "name": "Cuculo corridore",
+          "image": "/images/printables/sonoran/roadrunner.webp"
+        },
+        {
+          "name": "Serpente a sonagli",
+          "image": "/images/printables/sonoran/rattlesnake.webp"
+        },
+        {
+          "name": "Tartaruga del deserto",
+          "image": "/images/printables/sonoran/desert-tortoise.webp"
+        },
+        {
+          "name": "Mostro di Gila",
+          "image": "/images/printables/sonoran/gila-monster.webp"
+        },
+        {
+          "name": "Lince rossa",
+          "image": "/images/printables/sonoran/bobcat.webp"
+        },
+        {
+          "name": "Puma",
+          "image": "/images/printables/sonoran/puma.webp"
+        },
+        {
+          "name": "Pecari",
+          "image": "/images/printables/sonoran/javelina.webp"
+        },
+        {
+          "name": "Coati",
+          "image": "/images/printables/sonoran/coati.webp"
+        },
+        {
+          "name": "Pecora bighorn del deserto",
+          "image": "/images/printables/sonoran/bighorn-sheep.webp"
+        },
+        {
+          "name": "Gufo della Virginia",
+          "image": "/images/printables/sonoran/great-horned-owl.webp"
+        },
+        {
+          "name": "Cervo mulo",
+          "image": "/images/printables/sonoran/mule-deer.webp"
+        },
+        {
+          "name": "Aquila di mare testabianca",
+          "image": "/images/printables/sonoran/bald-eagle.webp"
+        },
+        {
+          "name": "Cactus saguaro",
+          "image": "/images/printables/sonoran/saguaro.webp"
+        },
+        {
+          "name": "Tarantola del deserto",
+          "image": "/images/printables/sonoran/desert-tarantula.webp"
+        },
+        {
+          "name": "Poiana di Harris",
+          "image": "/images/printables/sonoran/harriss-hawk.webp"
+        },
+        {
+          "name": "Antilocapra",
+          "image": "/images/printables/sonoran/pronghorn.webp"
+        },
+        {
+          "name": "Cespuglio rotolante",
+          "image": "/images/printables/sonoran/tumbleweed.webp"
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazzonia",
+      "color": "#2F8A4A",
+      "pictures": [
+        {
+          "name": "Giaguaro",
+          "image": "/images/printables/amazon/jaguar.webp"
+        },
+        {
+          "name": "Bradipo",
+          "image": "/images/printables/amazon/sloth.webp"
+        },
+        {
+          "name": "Tucano",
+          "image": "/images/printables/amazon/toucan.webp"
+        },
+        {
+          "name": "Capibara",
+          "image": "/images/printables/amazon/capybara.webp"
+        },
+        {
+          "name": "Formichiere gigante",
+          "image": "/images/printables/amazon/anteater.webp"
+        },
+        {
+          "name": "Ara giacinto",
+          "image": "/images/printables/amazon/hyacinth-macaw.webp"
+        },
+        {
+          "name": "Rana freccia",
+          "image": "/images/printables/amazon/dart-frog.webp"
+        },
+        {
+          "name": "Lontra gigante",
+          "image": "/images/printables/amazon/giant-otter.webp"
+        },
+        {
+          "name": "Scimmia urlatrice",
+          "image": "/images/printables/amazon/howler-monkey.webp"
+        },
+        {
+          "name": "Caimano",
+          "image": "/images/printables/amazon/caiman.webp"
+        },
+        {
+          "name": "Farfalla Morpho",
+          "image": "/images/printables/amazon/morpho-butterfly.webp"
+        },
+        {
+          "name": "Delfino rosa",
+          "image": "/images/printables/amazon/pink-dolphin.webp"
+        },
+        {
+          "name": "Anaconda",
+          "image": "/images/printables/amazon/anaconda.webp"
+        },
+        {
+          "name": "Piranha",
+          "image": "/images/printables/amazon/piranha.webp"
+        },
+        {
+          "name": "Ocelot",
+          "image": "/images/printables/amazon/ocelot.webp"
+        },
+        {
+          "name": "Formica tagliafoglie",
+          "image": "/images/printables/amazon/leafcutter-ant.webp"
+        },
+        {
+          "name": "Funghi",
+          "image": "/images/printables/amazon/fungi.webp"
+        },
+        {
+          "name": "Foresta pluviale amazzonica",
+          "image": "/images/printables/amazon/rainforest.webp"
+        }
+      ]
+    }
+  ]
+}

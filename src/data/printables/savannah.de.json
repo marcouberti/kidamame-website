@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js savannah de --web",
+  "cards": {
+    "file": "tiere-der-savanne-3-teilige-karten.pdf",
+    "bytes": 1553668,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "tiere-der-savanne-bingo.pdf",
+    "bytes": 988856,
+    "pages": 4,
+    "tiles": 22
+  },
+  "pictures": [
+    {
+      "name": "Löwe",
+      "fact": "Anders als die meisten anderen Großkatzen leben Löwen in geselligen Rudeln zusammen. Sie erkennen einander am Brüllen, das so unverwechselbar ist wie eine menschliche Stimme.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "Afrikanischer Elefant",
+      "fact": "Die riesigen Ohren des Elefanten dienen nicht nur dem Hören: Sie wirken wie eine eingebaute Klimaanlage! Wenn er mit ihnen fächelt, kühlt das Blut in den feinen Adern ab, und so ist er vor Überhitzung geschützt.",
+      "image": "/images/printables/savannah/elephant.webp"
+    },
+    {
+      "name": "Giraffe",
+      "fact": "Obwohl ihr Hals riesig ist, besitzen Giraffen genau dieselbe Anzahl an Halswirbeln wie Menschen: sieben! Die Wirbel sind bei ihnen nur ungleich größer und kräftiger gebaut.",
+      "image": "/images/printables/savannah/giraffe.webp"
+    },
+    {
+      "name": "Zebra",
+      "fact": "Genau wie ein menschlicher Fingerabdruck ist jedes Streifenmuster einzigartig: Keine zwei Zebras auf der Welt sehen genau gleich aus!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "Nashorn",
+      "fact": "Nashörner lieben Schlammbäder: Sie suhlen sich darin zur Abkühlung und weil die getrocknete Schlammschicht wie ein Schutzschild gegen lästige Insektenstiche wirkt.",
+      "image": "/images/printables/savannah/rhino.webp"
+    },
+    {
+      "name": "Flusspferd",
+      "fact": "Flusspferde stellen ihre eigene Sonnencreme her! Ihre Haut sondert eine rötliche, ölige Flüssigkeit ab, die sie vor der heißen afrikanischen Sonne schützt und die Haut feucht hält.",
+      "image": "/images/printables/savannah/hippo.webp"
+    },
+    {
+      "name": "Gepard",
+      "fact": "Im Vollsprint benutzt der Gepard seinen langen Schwanz wie ein Steuerruder. Er schwingt ihn hin und her, um blitzschnell die Richtung zu wechseln, ohne das Gleichgewicht zu verlieren.",
+      "image": "/images/printables/savannah/cheetah.webp"
+    },
+    {
+      "name": "Nilkrokodil",
+      "fact": "Krokodilmütter sind überraschend fürsorgliche Eltern. Wenn die Jungen schlüpfen, nimmt die Mutter die Babys sanft ins Maul und trägt sie vorsichtig ins schützende Wasser.",
+      "image": "/images/printables/savannah/crocodile.webp"
+    },
+    {
+      "name": "Strauß",
+      "fact": "Der Strauß ist der größte Vogel der Erde. Fliegen kann er nicht, dafür aber rennen: Auf seinen kräftigen Beinen erreicht er bis zu 70 km/h und macht Schritte von über drei Metern Länge.",
+      "image": "/images/printables/savannah/ostrich.webp"
+    },
+    {
+      "name": "Erdmännchen",
+      "fact": "Erdmännchen sind echte Teamplayer. Während die Familie nach Futter sucht, klettert eines als Wächter auf einen Erdhügel und hält Ausschau nach Greifvögeln am Himmel.",
+      "image": "/images/printables/savannah/meerkat.webp"
+    },
+    {
+      "name": "Schuppentier",
+      "fact": "Das Schuppentier ist das einzige Säugetier der Welt mit einem Panzer aus Hornschuppen. Sie bestehen aus Keratin – demselben Material wie menschliche Fingernägel.",
+      "image": "/images/printables/savannah/pangolin.webp"
+    },
+    {
+      "name": "Gazelle",
+      "fact": "Um einem Gepard zu entkommen, rennt die Gazelle nicht nur pfeilschnell geradeaus, sondern schlägt Haken im Zickzack. Das macht es dem Räuber ungemein schwer, sie zu packen.",
+      "image": "/images/printables/savannah/gazelle.webp"
+    },
+    {
+      "name": "Afrikanischer Büffel",
+      "fact": "Büffelherden treffen Entscheidungen durch Abstimmung! Um die Wanderrichtung zu bestimmen, stehen die erwachsenen Weibchen auf und blicken in eine Richtung. Die Herde zieht dorthin, wohin die Mehrheit schaut.",
+      "image": "/images/printables/savannah/buffalo.webp"
+    },
+    {
+      "name": "Leopard",
+      "fact": "Seine Flecken werden Rosetten genannt, weil sie an kleine Rosenblüten erinnern. Jeder Leopard besitzt ein unverwechselbares Muster – so einmalig wie ein Fingerabdruck.",
+      "image": "/images/printables/savannah/leopard.webp"
+    },
+    {
+      "name": "Pavian",
+      "fact": "Paviane haben zwei Backentaschen im Maul. Sie funktionieren wie kleine Einkaufstaschen: Die Affen stopfen sie voller Futter und genießen die Mahlzeit später in aller Ruhe an einem sicheren Ort.",
+      "image": "/images/printables/savannah/baboon.webp"
+    },
+    {
+      "name": "Gnu",
+      "fact": "Gnus und Zebras ziehen oft gemeinsam und teilen sich das Futter friedlich: Zebras fressen das hohe, feste Gras ab, während Gnus die kürzeren, zarten Halme darunter bevorzugen – so werden alle satt.",
+      "image": "/images/printables/savannah/gnu.webp"
+    },
+    {
+      "name": "Baobab",
+      "fact": "Einer afrikanischen Legende nach wurde der Baobab kopfüber gepflanzt. Die meiste Zeit des Jahres sind seine Äste kahl und sehen aus wie Wurzeln, die in den Himmel ragen.",
+      "image": "/images/printables/savannah/baobab.webp"
+    },
+    {
+      "name": "Mistkäfer",
+      "fact": "Nachts orientiert sich der Mistkäfer an den Sternen. Er nutzt das Lichtband der Milchstraße, um seine Kugel schnurgerade vorwärtszuschieben und sie vor diebischen Artgenossen in Sicherheit zu bringen.",
+      "image": "/images/printables/savannah/bug.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Afrikanischer Elefant",
+    "Erdmännchen",
+    "Giraffe",
+    "Löwe",
+    "Zebra",
+    "Flusspferd"
+  ],
+  "demo": [
+    {
+      "name": "LÖWE",
+      "fact": "Anders als die meisten anderen Großkatzen leben Löwen in geselligen Rudeln zusammen. Sie erkennen einander am Brüllen, das so unverwechselbar ist wie eine menschliche Stimme.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "ZEBRA",
+      "fact": "Genau wie ein menschlicher Fingerabdruck ist jedes Streifenmuster einzigartig: Keine zwei Zebras auf der Welt sehen genau gleich aus!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "GIRAFFE",
+      "fact": "Obwohl ihr Hals riesig ist, besitzen Giraffen genau dieselbe Anzahl an Halswirbeln wie Menschen: sieben! Die Wirbel sind bei ihnen nur ungleich größer und kräftiger gebaut.",
+      "image": "/images/printables/savannah/giraffe.webp"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<%# Card that leads to the classroom bingo. `mega`: printables.mega (src/data/pages/printables.js) %>
+<a href="<%= mega.path %>" class="k-kit-feature reveal">
+  <img src="<%= mega.cardImage %>" alt="" width="1200" height="630" loading="lazy" />
+  <div>
+    <p class="k-eyebrow"><%= mega.feature.eyebrow %></p>
+    <h2><%= mega.feature.title %></h2>
+    <p><%= mega.feature.text %></p>
+    <span class="k-btn"><%= mega.feature.button %> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+  </div>
+</a>

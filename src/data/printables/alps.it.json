@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js alps it --web",
+  "cards": {
+    "file": "animali-delle-alpi-carte-in-3-parti.pdf",
+    "bytes": 1698223,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animali-delle-alpi-tombola.pdf",
+    "bytes": 1173653,
+    "pages": 4,
+    "tiles": 23
+  },
+  "pictures": [
+    {
+      "name": "Marmotta",
+      "fact": "Le marmotte comunicano con una serie di fischi forti e acuti, soprattutto quando avvertono un pericolo: uno solo e lungo se arriva un’aquila dal cielo, tanti fischi corti se arriva una volpe da terra.",
+      "image": "/images/printables/alps/marmot.webp"
+    },
+    {
+      "name": "Stambecco",
+      "fact": "Gli zoccoli dello stambecco hanno un bordo esterno affilato e un cuscinetto interno morbido che funzionano come una pinza: così l’animale riesce ad aggrapparsi anche a piccolissime sporgenze di roccia.",
+      "image": "/images/printables/alps/ibex.webp"
+    },
+    {
+      "name": "Aquila reale",
+      "fact": "L’aquila ha una vista eccezionale. Mentre vola alta nel cielo, riesce a scorgere una preda che si muove in fondo alla valle, molto prima che la preda si accorga di lei.",
+      "image": "/images/printables/alps/eagle.webp"
+    },
+    {
+      "name": "Cervo",
+      "fact": "I cervi sono gli unici mammiferi che ogni anno fanno ricrescere un organo intero: i loro palchi.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "Volpe",
+      "fact": "L’udito di una volpe è così acuto che può sentire un topolino muoversi sotto la neve alta. Per catturarlo, fa un salto altissimo e si tuffa a testa in giù dritto nella neve!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "Lepre",
+      "fact": "La lepre corre più veloce di quasi tutti i suoi predatori. Ma il suo vero trucco sono le curve: a ogni svolta improvvisa, chi la insegue perde terreno.",
+      "image": "/images/printables/alps/hare.webp"
+    },
+    {
+      "name": "Scoiattolo",
+      "fact": "Per prepararsi all’inverno, lo scoiattolo nasconde noci e semi in tanti piccoli nascondigli. Però ne dimentica molti, e così, senza volerlo, aiuta nuovi alberi a crescere.",
+      "image": "/images/printables/alps/squirrel.webp"
+    },
+    {
+      "name": "Gufo reale",
+      "fact": "Quei due ciuffi sulla testa non sono orecchie! Sono solo piume, chiamate «ciuffi auricolari», che il gufo usa per mostrare il suo umore o per mimetizzarsi.",
+      "image": "/images/printables/alps/owl.webp"
+    },
+    {
+      "name": "Lupo",
+      "fact": "Un lupo può percorrere fino a 50 chilometri in una sola giornata, tra boschi, valli e nevai. Non corre quasi mai: va avanti a un trotto leggero, che riesce a tenere per ore senza stancarsi.",
+      "image": "/images/printables/alps/wolf.webp"
+    },
+    {
+      "name": "Orso bruno",
+      "fact": "Il lungo sonno invernale dell’orso si chiama torpore, ed è diverso dal letargo della marmotta. Il cuore batte appena una decina di volte al minuto, ma il corpo resta caldo quasi come d’estate. Così, se serve, l’orso può svegliarsi in fretta.",
+      "image": "/images/printables/alps/bear.webp"
+    },
+    {
+      "name": "Picchio",
+      "fact": "Il picchio ha una lingua lunghissima che, quando non gli serve, si avvolge all’interno della testa, intorno al cranio.",
+      "image": "/images/printables/alps/woodkeeper.webp"
+    },
+    {
+      "name": "Farfalla pavone",
+      "fact": "La farfalla pavone (Aglais io) prende il nome dalle grandi e vistose macchie a forma di occhio sulle sue ali, che assomigliano a quelle sulla coda di un pavone.",
+      "image": "/images/printables/alps/vanessa-io.webp"
+    },
+    {
+      "name": "Stella alpina",
+      "fact": "Quella che sembra una stella bianca non è un unico fiore, ma un piccolo trucco della natura! I suoi «petali» bianchi sono in realtà foglie speciali, mentre i veri fiori si trovano al centro: decine di minuscoli fiorellini gialli stretti insieme come in un piccolo bouquet.",
+      "image": "/images/printables/alps/edelweiss.webp"
+    },
+    {
+      "name": "Abete rosso",
+      "fact": "Il legno dell’abete rosso è leggero ma robusto, e trasmette il suono meglio di quasi ogni altro legno. Per questo da secoli si usa per costruire violini, chitarre e pianoforti.",
+      "image": "/images/printables/alps/spruce.webp"
+    },
+    {
+      "name": "Baita",
+      "fact": "Nelle antiche baite le mucche riposavano al piano terra e le persone dormivano al piano di sopra. Il calore degli animali saliva attraverso le fessure del pavimento di legno e scaldava le stanze come una grande stufa.",
+      "image": "/images/printables/alps/chalet.webp"
+    },
+    {
+      "name": "Omino di pietra",
+      "fact": "Un omino di pietra è un cumulo o una pila di pietre fatta dall’uomo, spesso usata come punto di riferimento o segnavia in terreni montuosi o brulli.",
+      "image": "/images/printables/alps/stone-tower.webp"
+    },
+    {
+      "name": "Poliporo della betulla",
+      "fact": "Questo fungo vive quasi soltanto sulle betulle. Sembra una mensola liscia e chiara che cresce direttamente dalla corteccia.",
+      "image": "/images/printables/alps/mushrooms.webp"
+    },
+    {
+      "name": "Vipera",
+      "fact": "Le vipere hanno una caratteristica testa triangolare e pupille verticali, simili a quelle di un gatto.",
+      "image": "/images/printables/alps/vyper.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Cervo",
+    "Scoiattolo",
+    "Stambecco",
+    "Marmotta",
+    "Volpe",
+    "Gufo reale"
+  ],
+  "demo": [
+    {
+      "name": "CERVO",
+      "fact": "I cervi sono gli unici mammiferi che ogni anno fanno ricrescere un organo intero: i loro palchi.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "VOLPE",
+      "fact": "L’udito di una volpe è così acuto che può sentire un topolino muoversi sotto la neve alta. Per catturarlo, fa un salto altissimo e si tuffa a testa in giù dritto nella neve!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "MARMOTTA",
+      "fact": "Le marmotte comunicano con una serie di fischi forti e acuti, soprattutto quando avvertono un pericolo: uno solo e lungo se arriva un’aquila dal cielo, tanti fischi corti se arriva una volpe da terra.",
+      "image": "/images/printables/alps/marmot.webp"
+    }
+  ]
+}

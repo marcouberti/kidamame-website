@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js alps fr --web",
+  "cards": {
+    "file": "animaux-des-alpes-cartes-de-nomenclature.pdf",
+    "bytes": 1705164,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animaux-des-alpes-loto.pdf",
+    "bytes": 1175534,
+    "pages": 4,
+    "tiles": 23
+  },
+  "pictures": [
+    {
+      "name": "Marmotte",
+      "fact": "Les marmottes se parlent en sifflant très fort, surtout quand elles sentent un danger : un long sifflement si un aigle arrive du ciel, plein de petits coups brefs si un renard approche au sol.",
+      "image": "/images/printables/alps/marmot.webp"
+    },
+    {
+      "name": "Bouquetin",
+      "fact": "Les sabots du bouquetin ont un bord extérieur dur et un coussinet intérieur souple. Ensemble, ils fonctionnent comme une pince : le bouquetin peut ainsi s’agripper aux plus petits rebords de rocher.",
+      "image": "/images/printables/alps/ibex.webp"
+    },
+    {
+      "name": "Aigle royal",
+      "fact": "L’aigle a une vue extraordinaire. En volant très haut dans le ciel, il peut repérer une proie qui bouge au fond de la vallée, bien avant qu’elle ne le remarque.",
+      "image": "/images/printables/alps/eagle.webp"
+    },
+    {
+      "name": "Cerf",
+      "fact": "Les cerfs sont les seuls mammifères capables de faire repousser un organe entier chaque année : leurs bois.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "Renard",
+      "fact": "L’ouïe du renard est si fine qu’il entend un campagnol remuer sous une épaisse couche de neige. Pour l’attraper, il bondit très haut et plonge la tête la première droit dans la neige !",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "Lièvre",
+      "fact": "Le lièvre court plus vite que presque tous ses prédateurs. Mais son vrai truc, ce sont les virages : chaque fois qu’il change brusquement de direction, celui qui le poursuit perd du terrain !",
+      "image": "/images/printables/alps/hare.webp"
+    },
+    {
+      "name": "Écureuil",
+      "fact": "Pour préparer l’hiver, l’écureuil range des noisettes et des graines dans plein de petites cachettes. Mais il en oublie beaucoup : sans le vouloir, il aide ainsi de nouveaux arbres à pousser !",
+      "image": "/images/printables/alps/squirrel.webp"
+    },
+    {
+      "name": "Hibou grand-duc",
+      "fact": "Ces deux pointes sur sa tête ne sont pas des oreilles ! Ce sont juste des plumes, appelées aigrettes. Le hibou s’en sert pour montrer son humeur ou pour se cacher dans le décor.",
+      "image": "/images/printables/alps/owl.webp"
+    },
+    {
+      "name": "Loup",
+      "fact": "Un loup peut parcourir jusqu’à 50 kilomètres en une seule journée, à travers forêts, vallées et champs de neige. Il court rarement : il avance au petit trot, qu’il peut garder pendant des heures sans se fatiguer.",
+      "image": "/images/printables/alps/wolf.webp"
+    },
+    {
+      "name": "Ours brun",
+      "fact": "Le long sommeil d’hiver de l’ours s’appelle la torpeur. Ce n’est pas la même chose que l’hibernation de la marmotte. Pendant ce sommeil, le cœur de l’ours ne bat qu’une dizaine de fois par minute, mais son corps reste presque aussi chaud qu’en été. Comme ça, en cas de besoin, il peut se réveiller très vite.",
+      "image": "/images/printables/alps/bear.webp"
+    },
+    {
+      "name": "Pic",
+      "fact": "La langue du pic est étonnamment longue : au repos, elle s’enroule à l’intérieur de sa tête, tout autour du crâne !",
+      "image": "/images/printables/alps/woodkeeper.webp"
+    },
+    {
+      "name": "Paon-du-jour",
+      "fact": "Le paon-du-jour (Aglais io) doit son nom aux grandes taches en forme d’yeux sur ses ailes, qui ressemblent à celles de la queue d’un paon.",
+      "image": "/images/printables/alps/vanessa-io.webp"
+    },
+    {
+      "name": "Edelweiss",
+      "fact": "Ce qui ressemble à une grande étoile blanche est en fait une jolie ruse de la nature ! Ses « pétales » sont des feuilles spéciales. Les vraies fleurs se cachent au milieu : des dizaines de minuscules boules jaunes, serrées comme dans un petit bouquet.",
+      "image": "/images/printables/alps/edelweiss.webp"
+    },
+    {
+      "name": "Épicéa",
+      "fact": "Le bois d’épicéa est léger mais solide, et il transmet le son mieux que presque tous les autres. C’est pour ça qu’on l’utilise depuis des siècles pour fabriquer des violons, des guitares et des pianos.",
+      "image": "/images/printables/alps/spruce.webp"
+    },
+    {
+      "name": "Chalet d’alpage",
+      "fact": "Dans les vieux chalets, les vaches se reposaient au rez-de-chaussée et la famille dormait à l’étage. La chaleur des animaux montait par les fentes du plancher en bois et chauffait les chambres, comme un grand poêle !",
+      "image": "/images/printables/alps/chalet.webp"
+    },
+    {
+      "name": "Cairn",
+      "fact": "Un cairn est un tas de pierres empilées par des humains. On en trouve souvent en montagne : ils servent de repère pour montrer le chemin aux randonneurs.",
+      "image": "/images/printables/alps/stone-tower.webp"
+    },
+    {
+      "name": "Polypore du bouleau",
+      "fact": "Ce champignon pousse presque seulement sur les bouleaux. On dirait une petite étagère lisse et claire, qui sort tout droit de l’écorce.",
+      "image": "/images/printables/alps/mushrooms.webp"
+    },
+    {
+      "name": "Vipère",
+      "fact": "Les vipères se reconnaissent à leur tête triangulaire bien marquée et à leurs pupilles verticales, semblables à celles d’un chat.",
+      "image": "/images/printables/alps/vyper.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Cerf",
+    "Écureuil",
+    "Bouquetin",
+    "Marmotte",
+    "Renard",
+    "Hibou grand-duc"
+  ],
+  "demo": [
+    {
+      "name": "CERF",
+      "fact": "Les cerfs sont les seuls mammifères capables de faire repousser un organe entier chaque année : leurs bois.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "RENARD",
+      "fact": "L’ouïe du renard est si fine qu’il entend un campagnol remuer sous une épaisse couche de neige. Pour l’attraper, il bondit très haut et plonge la tête la première droit dans la neige !",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "ÉCUREUIL",
+      "fact": "Pour préparer l’hiver, l’écureuil range des noisettes et des graines dans plein de petites cachettes. Mais il en oublie beaucoup : sans le vouloir, il aide ainsi de nouveaux arbres à pousser !",
+      "image": "/images/printables/alps/squirrel.webp"
+    }
+  ]
+}

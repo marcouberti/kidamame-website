@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js amazon de --web",
+  "cards": {
+    "file": "tiere-des-amazonas-3-teilige-karten.pdf",
+    "bytes": 1786657,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "tiere-des-amazonas-bingo.pdf",
+    "bytes": 1080085,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Jaguar",
+      "fact": "Im Gegensatz zu fast allen anderen Katzen liebt der Jaguar das Wasser! Er ist ein hervorragender Schwimmer und jagt oft direkt in den Flüssen des Urwalds, wo er Fische, Schildkröten und sogar kleine Kaimane fängt.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "Faultier",
+      "fact": "Sie verbringen fast ihr ganzes Leben sicher oben in den Baumkronen und klettern nur ein einziges Mal in der Woche zum Boden hinunter – um ihr Geschäft zu erledigen!",
+      "image": "/images/printables/amazon/sloth.webp"
+    },
+    {
+      "name": "Tukan",
+      "fact": "Der Schnabel des Tukans wirkt wie eine Klimaanlage! Indem der Vogel Blut in seinen Schnabel leitet, kann er überschüssige Körperwärme an heißen Tropentagen einfach abgeben.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "Wasserschwein",
+      "fact": "Sie sind bekannt für ihr friedliches Gemüt. Oft landen Vögel ganz gelassen auf ihrem Rücken, um sich auszuruhen oder lästige Insekten wegzupicken!",
+      "image": "/images/printables/amazon/capybara.webp"
+    },
+    {
+      "name": "Großer Ameisenbär",
+      "fact": "Der Ameisenbär hat einen cleveren Trick auf Lager: Steckt er seine Schnauze in ein Nest, kneift er die Nasenlöcher fest zu. So können weder Ameisen noch Erde in seine Nase geraten.",
+      "image": "/images/printables/amazon/anteater.webp"
+    },
+    {
+      "name": "Hyazinth-Ara",
+      "fact": "Der Hyazinth-Ara hat einen kräftigen, gebogenen Schnabel, mit dem er Palmnüsse knackt, die so steinhart sind, dass wir Menschen einen Hammer bräuchten!",
+      "image": "/images/printables/amazon/hyacinth-macaw.webp"
+    },
+    {
+      "name": "Pfeilgiftfrosch",
+      "fact": "Im Dschungel versuchen die meisten Tiere, unsichtbar zu bleiben. Pfeilgiftfrösche machen das Gegenteil: Sie leuchten in knalligen Farben, um Feinde zu warnen, dass sie giftig sind!",
+      "image": "/images/printables/amazon/dart-frog.webp"
+    },
+    {
+      "name": "Riesenotter",
+      "fact": "Riesenotter sind echte Plaudertaschen! Sie unterhalten sich pausenlos mit ihrer Familie durch lustiges Quietschen, Schnauben und Brummen.",
+      "image": "/images/printables/amazon/giant-otter.webp"
+    },
+    {
+      "name": "Brüllaffe",
+      "fact": "Sie haben einen superstarken Greifschwanz, der wie eine fünfte Hand funktioniert. Damit halten sie sich an Ästen fest und hängen völlig sicher kopfüber in den Bäumen.",
+      "image": "/images/printables/amazon/howler-monkey.webp"
+    },
+    {
+      "name": "Kaiman",
+      "fact": "Kaimane sind Verwandte der Krokodile und durchstreifen die Flüsse des Amazonasgebiets. Eine Art heißt Brillenkaiman, weil eine Knochenleiste zwischen den Augen tatsächlich wie ein Brillensteg aussieht!",
+      "image": "/images/printables/amazon/caiman.webp"
+    },
+    {
+      "name": "Morphofalter",
+      "fact": "Morphofalter schmecken mit den Füßen! An ihren Beinen sitzen feine Geschmackssensoren: Sobald sie auf einer Frucht landen, wissen sie sofort, ob sie genießbar ist.",
+      "image": "/images/printables/amazon/morpho-butterfly.webp"
+    },
+    {
+      "name": "Rosa Flussdelfin",
+      "fact": "Diese freundlichen Delfine sind tatsächlich rosa! Wenn sie aufgeregt herumtollen, leuchten sie in einem noch kräftigeren Pink – ganz so, wie wir Menschen erröten!",
+      "image": "/images/printables/amazon/pink-dolphin.webp"
+    },
+    {
+      "name": "Anakonda",
+      "fact": "Die Große Anakonda ist die schwerste Schlange der Welt. Ein ausgewachsenes Tier kann über fünf Meter lang werden und mehr als hundert Kilo auf die Waage bringen!",
+      "image": "/images/printables/amazon/anaconda.webp"
+    },
+    {
+      "name": "Piranha",
+      "fact": "Piranhas haben messerscharfe, dreieckige Zähne, die beim Zubeißen perfekt wie ein Reißverschluss ineinandergreifen.",
+      "image": "/images/printables/amazon/piranha.webp"
+    },
+    {
+      "name": "Ozelot",
+      "fact": "Auch wenn er wie ein süßes Kätzchen wirkt: Er ist ein geschickter wilder Jäger. Meist pirscht er am Boden, klettert aber auch behände auf Bäume und schwimmt gerne.",
+      "image": "/images/printables/amazon/ocelot.webp"
+    },
+    {
+      "name": "Blattschneiderameise",
+      "fact": "Blattschneiderameisen fressen die Blätter gar nicht selbst. Sie bringen sie in ihren unterirdischen Bau, um darauf einen zarten weißen Pilz zu züchten, der ihnen als Nahrung dient.",
+      "image": "/images/printables/amazon/leafcutter-ant.webp"
+    },
+    {
+      "name": "Pilze",
+      "fact": "Nachts leuchten manche Pilze im Amazonas-Regenwald in einem magischen grünen Schein, wie kleine Laternen im dunklen Dickicht.",
+      "image": "/images/printables/amazon/fungi.webp"
+    },
+    {
+      "name": "Amazonas-Regenwald",
+      "fact": "Der Amazonas-Regenwald ist der größte Tropenwald unserer Erde. Er heißt Regenwald, weil es hier unglaublich viel regnet – fast jeden Tag! Die feuchte Wärme lässt einen üppig grünen Dschungel voller Leben gedeihen.",
+      "image": "/images/printables/amazon/rainforest.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Wasserschwein",
+    "Pfeilgiftfrosch",
+    "Faultier",
+    "Tukan",
+    "Jaguar",
+    "Großer Ameisenbär"
+  ],
+  "demo": [
+    {
+      "name": "TUKAN",
+      "fact": "Der Schnabel des Tukans wirkt wie eine Klimaanlage! Indem der Vogel Blut in seinen Schnabel leitet, kann er überschüssige Körperwärme an heißen Tropentagen einfach abgeben.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "JAGUAR",
+      "fact": "Im Gegensatz zu fast allen anderen Katzen liebt der Jaguar das Wasser! Er ist ein hervorragender Schwimmer und jagt oft direkt in den Flüssen des Urwalds, wo er Fische, Schildkröten und sogar kleine Kaimane fängt.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "FAULTIER",
+      "fact": "Sie verbringen fast ihr ganzes Leben sicher oben in den Baumkronen und klettern nur ein einziges Mal in der Woche zum Boden hinunter – um ihr Geschäft zu erledigen!",
+      "image": "/images/printables/amazon/sloth.webp"
+    }
+  ]
+}

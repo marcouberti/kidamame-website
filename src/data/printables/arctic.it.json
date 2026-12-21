@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js arctic it --web",
+  "cards": {
+    "file": "animali-dell-artico-carte-in-3-parti.pdf",
+    "bytes": 1336223,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animali-dell-artico-tombola.pdf",
+    "bytes": 948547,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Orso polare",
+      "fact": "Le sue zampe sono enormi, come racchette da neve incorporate. Lo aiutano a camminare sul ghiaccio sottile senza romperlo e a nuotare velocemente in acqua.",
+      "image": "/images/printables/arctic/polar-bear.webp"
+    },
+    {
+      "name": "Volpe artica",
+      "fact": "La volpe artica ha una delle pellicce più calde di tutto il mondo animale. Quando arriva la bufera, si arrotola su se stessa e si copre il muso con la sua coda lunga e folta.",
+      "image": "/images/printables/arctic/arctic-fox.webp"
+    },
+    {
+      "name": "Renna",
+      "fact": "Gli occhi delle renne cambiano colore con le stagioni! D’estate sono dorati, d’inverno diventano blu: così riescono a catturare più luce e a vedere meglio durante la lunga notte artica.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "Tricheco",
+      "fact": "Le loro lunghe zanne sono in realtà denti! Le usano come piccozze da ghiaccio per trascinare i loro corpi pesanti fuori dall’acqua e sulla banchisa.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "Narvalo",
+      "fact": "Il narvalo è chiamato l’unicorno del mare, ma la sua lunga zanna non è un corno: è un dente. Cresce dritta attraverso il labbro, quasi sempre dal lato sinistro, e può diventare lunga fino a tre metri.",
+      "image": "/images/printables/arctic/narwhal.webp"
+    },
+    {
+      "name": "Orca",
+      "fact": "Le orche vivono e cacciano in grandi famiglie, guidate dalle nonne. Si parlano con fischi e richiami, e ogni famiglia ha un modo di comunicare tutto suo, come un dialetto.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "Pulcinella di mare",
+      "fact": "La pulcinella di mare ha un talento speciale per la pesca. Si tuffa, nuota con le ali e cattura un pesce dopo l’altro, tenendoli tutti nel becco di traverso.",
+      "image": "/images/printables/arctic/puffin.webp"
+    },
+    {
+      "name": "Civetta delle nevi",
+      "fact": "La civetta delle nevi ha le zampe coperte di piume fitte e morbide, fino alla punta delle dita. Sono come un paio di stivali imbottiti, che la tengono al caldo quando si posa sulla neve o sul ghiaccio.",
+      "image": "/images/printables/arctic/snowy-owl.webp"
+    },
+    {
+      "name": "Foca della Groenlandia",
+      "fact": "Sul ghiaccio, tra migliaia di foche che si chiamano a gran voce, ogni mamma sa ritrovare il suo cucciolo. Lo cerca seguendo il suo verso, e poi lo annusa naso contro naso per essere sicura che sia proprio lui.",
+      "image": "/images/printables/arctic/harp-seal.webp"
+    },
+    {
+      "name": "Bue muschiato",
+      "fact": "I buoi muschiati sono animali antichissimi: pascolavano nella tundra già durante l’era glaciale, accanto ai mammut.",
+      "image": "/images/printables/arctic/musk-ox.webp"
+    },
+    {
+      "name": "Lepre artica",
+      "fact": "Quando ha paura, la lepre artica fa una cosa sorprendente: si alza sulle zampe posteriori e scappa saltando come un piccolo canguro. E può correre fino a 64 km/h!",
+      "image": "/images/printables/arctic/arctic-hare.webp"
+    },
+    {
+      "name": "Sterna artica",
+      "fact": "La sterna artica è la più grande viaggiatrice del mondo animale. Ogni anno vola dall’Artico all’Antartide e ritorno, per circa 70.000 chilometri: quasi due volte il giro della Terra.",
+      "image": "/images/printables/arctic/arctic-tern.webp"
+    },
+    {
+      "name": "Balena della Groenlandia",
+      "fact": "Mentre la balenottera azzurra è l’animale più grande del mondo, la balena della Groenlandia è il mammifero più longevo. Alcune possono vivere oltre 200 anni.",
+      "image": "/images/printables/arctic/bowhead-whale.webp"
+    },
+    {
+      "name": "Lemming",
+      "fact": "Il lemming dal collare è uno dei pochissimi roditori che d’inverno diventano bianchi come la neve. E non è tutto: sulle zampe anteriori gli crescono artigli enormi, grandi quasi il doppio, perfetti per scavare nella neve dura. In primavera cadono, e il pelo torna marrone.",
+      "image": "/images/printables/arctic/lemming.webp"
+    },
+    {
+      "name": "Iceberg",
+      "fact": "Quello che vediamo di un iceberg è solo la cima: circa il 90% è nascosto sott’acqua. Per questo, quando una cosa è molto più grande di quanto sembra, si dice che è solo la punta dell’iceberg.",
+      "image": "/images/printables/arctic/iceberg.webp"
+    },
+    {
+      "name": "Aurora boreale",
+      "fact": "Nelle leggende finlandesi, si dice che una volpe magica corra sulla neve, spazzando scintille nel cielo con la sua coda.",
+      "image": "/images/printables/arctic/northern-lights.webp"
+    },
+    {
+      "name": "Camemoro",
+      "fact": "Nei paesi del nord il camemoro è chiamato l’oro dell’Artico. Le sue bacche somigliano ai lamponi, ma quando sono mature diventano di un bel colore arancio dorato, come l’ambra.",
+      "image": "/images/printables/arctic/cloudberry.webp"
+    },
+    {
+      "name": "Husky siberiano",
+      "fact": "Gli husky hanno due strati di pelliccia: uno sotto, morbido e fitto, che li tiene al caldo, e uno sopra, che li protegge dalla neve. Sono così ben coperti che possono dormire all’aperto anche quando nevica.",
+      "image": "/images/printables/arctic/husky.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Tricheco",
+    "Orca",
+    "Volpe artica",
+    "Orso polare",
+    "Pulcinella di mare",
+    "Renna"
+  ],
+  "demo": [
+    {
+      "name": "ORCA",
+      "fact": "Le orche vivono e cacciano in grandi famiglie, guidate dalle nonne. Si parlano con fischi e richiami, e ogni famiglia ha un modo di comunicare tutto suo, come un dialetto.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "RENNA",
+      "fact": "Gli occhi delle renne cambiano colore con le stagioni! D’estate sono dorati, d’inverno diventano blu: così riescono a catturare più luce e a vedere meglio durante la lunga notte artica.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "TRICHECO",
+      "fact": "Le loro lunghe zanne sono in realtà denti! Le usano come piccozze da ghiaccio per trascinare i loro corpi pesanti fuori dall’acqua e sulla banchisa.",
+      "image": "/images/printables/arctic/walrus.webp"
+    }
+  ]
+}

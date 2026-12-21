@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js savannah it --web",
+  "cards": {
+    "file": "animali-della-savana-carte-in-3-parti.pdf",
+    "bytes": 1550027,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animali-della-savana-tombola.pdf",
+    "bytes": 988065,
+    "pages": 4,
+    "tiles": 22
+  },
+  "pictures": [
+    {
+      "name": "Leone",
+      "fact": "A differenza di altri grandi felini che amano stare soli, i leoni vivono in grandi famiglie chiamate branchi. Si riconoscono tra di loro dal ruggito, che è unico come la nostra voce.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "Elefante africano",
+      "fact": "Le orecchie giganti dell’elefante non servono solo per sentire: funzionano anche come un condizionatore naturale. Quando le sventola, il suo sangue si rinfresca e il caldo gli dà meno fastidio.",
+      "image": "/images/printables/savannah/elephant.webp"
+    },
+    {
+      "name": "Giraffa",
+      "fact": "Anche se il loro collo è incredibilmente lungo, le giraffe hanno lo stesso numero di vertebre del collo che abbiamo noi: sette! Solo che sono molto, molto più grandi!",
+      "image": "/images/printables/savannah/giraffe.webp"
+    },
+    {
+      "name": "Zebra",
+      "fact": "Le strisce di ogni zebra sono diverse da quelle di tutte le altre. Proprio come la tua impronta digitale, non esistono al mondo due zebre esattamente uguali!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "Rinoceronte",
+      "fact": "I rinoceronti amano il fango. Ci si rotolano per rinfrescarsi, ma anche perché il fango secco fa da scudo contro i fastidiosi insetti che li pungono.",
+      "image": "/images/printables/savannah/rhino.webp"
+    },
+    {
+      "name": "Ippopotamo",
+      "fact": "Gli ippopotami si fabbricano da soli la crema solare! La loro pelle secerne uno speciale liquido oleoso rosso che li protegge dal forte sole africano e mantiene la pelle idratata.",
+      "image": "/images/printables/savannah/hippo.webp"
+    },
+    {
+      "name": "Ghepardo",
+      "fact": "Quando corre a tutta velocità, il ghepardo usa la lunga coda come un timone. La sposta da una parte all’altra per curvare di colpo dietro alla preda, senza perdere l’equilibrio.",
+      "image": "/images/printables/savannah/cheetah.webp"
+    },
+    {
+      "name": "Coccodrillo del Nilo",
+      "fact": "La mamma coccodrillo è molto premurosa. Quando le uova si schiudono, prende i piccoli in bocca con delicatezza e li porta fino all’acqua, dove sono al sicuro.",
+      "image": "/images/printables/savannah/crocodile.webp"
+    },
+    {
+      "name": "Struzzo",
+      "fact": "Lo struzzo è l’uccello più grande del mondo. Non sa volare, ma corre velocissimo: sulle sue lunghe zampe arriva a 70 km/h, con falcate di oltre tre metri.",
+      "image": "/images/printables/savannah/ostrich.webp"
+    },
+    {
+      "name": "Suricato",
+      "fact": "I suricati lavorano in squadra. Mentre la famiglia cerca da mangiare, uno di loro sale su una roccia o su un ramo e fa la sentinella, con gli occhi fissi sul cielo per avvistare le aquile.",
+      "image": "/images/printables/savannah/meerkat.webp"
+    },
+    {
+      "name": "Pangolino",
+      "fact": "Il pangolino è l’unico mammifero al mondo coperto di scaglie dure. Sono fatte di cheratina, la stessa sostanza delle tue unghie.",
+      "image": "/images/printables/savannah/pangolin.webp"
+    },
+    {
+      "name": "Gazzella",
+      "fact": "Per sfuggire a un ghepardo, una gazzella non corre solo veloce, corre a zig-zag. Così per il predatore è molto difficile acciuffarla.",
+      "image": "/images/printables/savannah/gazelle.webp"
+    },
+    {
+      "name": "Bufalo africano",
+      "fact": "Le mandrie di bufali prendono decisioni votando! Quando devono decidere da che parte andare, le femmine adulte si alzano e guardano in una direzione. La mandria va dove guarda la maggioranza.",
+      "image": "/images/printables/savannah/buffalo.webp"
+    },
+    {
+      "name": "Leopardo",
+      "fact": "Le loro macchie sono chiamate rosette perché assomigliano a delle piccole rose. Ogni leopardo ha un disegno unico, proprio come un’impronta digitale umana.",
+      "image": "/images/printables/savannah/leopard.webp"
+    },
+    {
+      "name": "Babbuino",
+      "fact": "Dentro le guance i babbuini hanno due sacche chiamate tasche guanciali. Funzionano come due borse della spesa: le riempiono di cibo e lo mangiano più tardi, quando sono al sicuro.",
+      "image": "/images/printables/savannah/baboon.webp"
+    },
+    {
+      "name": "Gnu",
+      "fact": "Gnu e zebre viaggiano spesso insieme, e non si rubano il cibo. Le zebre mangiano l’erba alta e dura, gli gnu preferiscono quella più bassa e tenera che resta sotto: così c’è da mangiare per tutti.",
+      "image": "/images/printables/savannah/gnu.webp"
+    },
+    {
+      "name": "Baobab",
+      "fact": "Secondo una leggenda, il baobab è stato piantato a testa in giù. I suoi rami sono spogli per gran parte dell’anno e sembrano proprio radici che cercano di toccare il cielo.",
+      "image": "/images/printables/savannah/baobab.webp"
+    },
+    {
+      "name": "Scarabeo stercorario",
+      "fact": "Di notte lo scarabeo stercorario si orienta con le stelle. Usa la striscia luminosa della Via Lattea per spingere la sua pallina sempre dritta, lontano dagli altri scarabei che vorrebbero rubargliela.",
+      "image": "/images/printables/savannah/bug.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Elefante africano",
+    "Suricato",
+    "Giraffa",
+    "Leone",
+    "Zebra",
+    "Ippopotamo"
+  ],
+  "demo": [
+    {
+      "name": "LEONE",
+      "fact": "A differenza di altri grandi felini che amano stare soli, i leoni vivono in grandi famiglie chiamate branchi. Si riconoscono tra di loro dal ruggito, che è unico come la nostra voce.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "ZEBRA",
+      "fact": "Le strisce di ogni zebra sono diverse da quelle di tutte le altre. Proprio come la tua impronta digitale, non esistono al mondo due zebre esattamente uguali!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "GIRAFFA",
+      "fact": "Anche se il loro collo è incredibilmente lungo, le giraffe hanno lo stesso numero di vertebre del collo che abbiamo noi: sette! Solo che sono molto, molto più grandi!",
+      "image": "/images/printables/savannah/giraffe.webp"
+    }
+  ]
+}

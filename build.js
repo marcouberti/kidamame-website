@@ -4,6 +4,7 @@ const path = require('path');
 const homeCopy = require('./src/data/pages/home');
 const discoveryCopy = require('./src/data/pages/discovery');
 const pressKitCopy = require('./src/data/pages/press-kit');
+const printablesCopy = require('./src/data/pages/printables');
 const guidesHubCopy = require('./src/data/guides-hub');
 const { SUPPORTED_LANGS, GUIDES, getGuidesMeta, resolveGuideViewModel } = require('./src/data/guides');
 const { SITE_URL, LANG_CONFIG, TRANSLATION_GROUPS, getPageI18n } = require('./src/data/i18n');
@@ -50,7 +51,7 @@ function escapeXml(str) {
 }
 
 async function generateSitemap(publicPages) {
-    const lastmod = '2026-12-08';
+    const defaultLastmod = '2026-12-08';
     const pageMap = new Map(publicPages.map((p) => [p.relPath, p]));
     const emitted = new Set();
     const orderedUrls = [];
@@ -63,6 +64,7 @@ async function generateSitemap(publicPages) {
                     relPath,
                     priority: group.priority,
                     changefreq: group.changefreq,
+                    lastmod: pageMap.get(relPath).lastmod,
                     alternates: pageMap.get(relPath).alternates
                 });
                 emitted.add(relPath);
@@ -80,6 +82,7 @@ async function generateSitemap(publicPages) {
             relPath: item.relPath,
             priority: '0.6',
             changefreq: 'monthly',
+            lastmod: item.lastmod,
             alternates: item.alternates
         });
     }
@@ -98,7 +101,7 @@ async function generateSitemap(publicPages) {
                 `    <xhtml:link rel="alternate" hreflang="${escapeXml(alt.hreflang)}" href="${escapeXml(alt.href)}" />`
             );
         }
-        lines.push(`    <lastmod>${lastmod}</lastmod>`);
+        lines.push(`    <lastmod>${entry.lastmod || defaultLastmod}</lastmod>`);
         lines.push(`    <changefreq>${entry.changefreq}</changefreq>`);
         lines.push(`    <priority>${entry.priority}</priority>`);
         lines.push('  </url>');
@@ -178,6 +181,9 @@ async function build() {
         const hubTemplate = path.join(templatesDir, 'guides-hub.ejs');
         const guideTemplate = path.join(templatesDir, 'guide.ejs');
         const pressKitTemplate = path.join(templatesDir, 'press-kit.ejs');
+        const printablesIndexTemplate = path.join(templatesDir, 'printables-index.ejs');
+        const printableTemplate = path.join(templatesDir, 'printable.ejs');
+        const printableMegaTemplate = path.join(templatesDir, 'printable-mega.ejs');
 
         async function renderLocalizedTemplate(templateFile, relPath, extraData, targetPublicPages) {
             const pageI18n = getPageI18n(relPath);
@@ -203,7 +209,7 @@ async function build() {
             });
             await fs.writeFile(outFile, html);
             console.log(`Generated ${outFile}`);
-            targetPublicPages.push({ relPath, alternates: pageI18n.alternates });
+            targetPublicPages.push({ relPath, alternates: pageI18n.alternates, lastmod: extraData.lastmod });
             return pageI18n;
         }
 
@@ -225,6 +231,30 @@ async function build() {
             await renderLocalizedTemplate(pressKitTemplate, lc.pressKitPath, {
                 guides: guidesForLang,
                 page: pressKitCopy[lang]
+            }, publicPages);
+
+            // Printable kits (free PDFs): overview, one page per biome and the classroom bingo
+            const printables = printablesCopy[lang];
+            await renderLocalizedTemplate(printablesIndexTemplate, printables.index.path, {
+                guides: guidesForLang,
+                page: printables.index,
+                kits: printables.kits,
+                mega: printables.mega,
+                lastmod: printables.index.published
+            }, publicPages);
+            for (const printable of printables.kits) {
+                await renderLocalizedTemplate(printableTemplate, printable.path, {
+                    guides: guidesForLang,
+                    page: printable,
+                    printables,
+                    lastmod: printable.published
+                }, publicPages);
+            }
+            await renderLocalizedTemplate(printableMegaTemplate, printables.mega.path, {
+                guides: guidesForLang,
+                page: printables.mega,
+                printables,
+                lastmod: printables.mega.published
             }, publicPages);
 
             const hubI18n = await renderLocalizedTemplate(hubTemplate, lc.guidesPath, {

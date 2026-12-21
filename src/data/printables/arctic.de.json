@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js arctic de --web",
+  "cards": {
+    "file": "tiere-der-arktis-3-teilige-karten.pdf",
+    "bytes": 1355958,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "tiere-der-arktis-bingo.pdf",
+    "bytes": 949008,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Eisbär",
+      "fact": "Seine Pfoten sind riesig, wie eingebaute Schneeschuhe. Sie helfen dem Bären, über dünnes Eis zu laufen, ohne einzubrechen, und blitzschnell im Wasser zu schwimmen.",
+      "image": "/images/printables/arctic/polar-bear.webp"
+    },
+    {
+      "name": "Polarfuchs",
+      "fact": "Der Polarfuchs hat eines der wärmsten Felle im gesamten Tierreich. Zieht ein Schneesturm auf, rollt er sich zu einer Kugel zusammen und legt seinen langen, buschigen Schwanz schützend über sein Gesicht.",
+      "image": "/images/printables/arctic/arctic-fox.webp"
+    },
+    {
+      "name": "Rentier",
+      "fact": "Die Augen der Rentiere verändern mit den Jahreszeiten ihre Farbe! Im Sommer sind sie golden, im Winter färben sie sich blau: So fangen sie mehr Licht ein und sehen in der langen Polarnacht deutlich besser.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "Walross",
+      "fact": "Die langen Hauer der Walrosse sind in Wahrheit riesige Zähne! Die Tiere benutzen sie wie Eispickel, um ihren schweren Körper aus dem Wasser aufs Eis zu ziehen.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "Narwal",
+      "fact": "Der Narwal gilt als das Einhorn der Meere, doch sein langer Stoßzahn ist kein Horn, sondern ein Zahn. Er wächst direkt durch die Oberlippe – fast immer links – und kann bis zu drei Meter lang werden.",
+      "image": "/images/printables/arctic/narwhal.webp"
+    },
+    {
+      "name": "Schwertwal",
+      "fact": "Schwertwale leben und jagen in großen Familienverbänden, die von den Großmüttern angeführt werden. Sie verständigen sich mit Pfeiftönen und Rufen, wobei jede Familie ihren ganz eigenen Dialekt pflegt.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "Papageientaucher",
+      "fact": "Der Papageientaucher ist ein meisterhafter Fischer. Er taucht ab, fliegt mit den Flügeln durchs Wasser und fängt Fisch auf Fisch, die er quer im Schnabel aufreiht.",
+      "image": "/images/printables/arctic/puffin.webp"
+    },
+    {
+      "name": "Schnee-Eule",
+      "fact": "Die Beine der Schnee-Eule sind bis zu den Zehenspitzen mit dichten, weichen Federn bewachsen. Sie wirken wie kuschelige, gefütterte Winterstiefel und halten die Eule warm, wenn sie auf Eis oder Schnee landet.",
+      "image": "/images/printables/arctic/snowy-owl.webp"
+    },
+    {
+      "name": "Sattelrobbe",
+      "fact": "Auf dem Eis, wo tausende Robben durcheinanderrufen, findet jede Mutter ihr eigenes Junges wieder. Sie folgt seiner Stimme und schnuppert Nase an Nase, um sicherzugehen, dass es ihr Baby ist.",
+      "image": "/images/printables/arctic/harp-seal.webp"
+    },
+    {
+      "name": "Moschusochse",
+      "fact": "Moschusochsen sind uralte Tiere: Sie grasten schon während der Eiszeit in der Tundra, Seite an Seite mit den Mammuts.",
+      "image": "/images/printables/arctic/musk-ox.webp"
+    },
+    {
+      "name": "Polarhase",
+      "fact": "Erschrickt der Polarhase, tut er etwas Verblüffendes: Er richtet sich auf den Hinterbeinen auf und hoppelt wie ein kleines Känguru davon. Dabei kann er bis zu 64 km/h schnell werden!",
+      "image": "/images/printables/arctic/arctic-hare.webp"
+    },
+    {
+      "name": "Küstenseeschwalbe",
+      "fact": "Die Küstenseeschwalbe ist die größte Weltenbummlerin des Tierreichs. Jedes Jahr fliegt sie von der Arktis in die Antarktis und zurück – rund 70.000 Kilometer, fast zweimal um die ganze Erde!",
+      "image": "/images/printables/arctic/arctic-tern.webp"
+    },
+    {
+      "name": "Grönlandwal",
+      "fact": "Während der Blauwal das größte Tier der Erde ist, gilt der Grönlandwal als das langlebigste Säugetier. Manche Individuen werden über 200 Jahre alt.",
+      "image": "/images/printables/arctic/bowhead-whale.webp"
+    },
+    {
+      "name": "Lemming",
+      "fact": "Der Halsbandlemming ist eines der wenigen Nagetiere, die im Winter schneeweiß werden. Und nicht nur das: An seinen Vorderpfoten wachsen vergrößerte Schaufelkrallen, mit denen er perfekt durch hartgefrorenen Schnee graben kann. Im Frühjahr fallen sie ab und sein Fell wird wieder braun.",
+      "image": "/images/printables/arctic/lemming.webp"
+    },
+    {
+      "name": "Eisberg",
+      "fact": "Was wir von einem Eisberg sehen, ist bloß seine Spitze: Rund 90 Prozent liegen unsichtbar unter Wasser. Deshalb sagt man auch, wenn ein Problem viel größer ist als gedacht: „Das ist nur die Spitze des Eisbergs.“",
+      "image": "/images/printables/arctic/iceberg.webp"
+    },
+    {
+      "name": "Polarlicht",
+      "fact": "In finnischen Sagen heißt es, dass ein Zauberfuchs über den Schnee rennt und mit seinem Schwanz Funken in den Himmel wirbelt.",
+      "image": "/images/printables/arctic/northern-lights.webp"
+    },
+    {
+      "name": "Moltebeere",
+      "fact": "Im hohen Norden wird die Moltebeere auch als das Gold der Arktis gefeiert. Ihre Früchte ähneln Himbeeren, leuchten bei der Reife aber in einem wunderschönen bernsteinfarbenen Goldorange.",
+      "image": "/images/printables/arctic/cloudberry.webp"
+    },
+    {
+      "name": "Sibirischer Husky",
+      "fact": "Huskys haben zwei Schichten Fell: eine weiche, dichte Unterwolle, die sie warmhält, und ein Deckhaar, das sie vor dem Schnee schützt. Sie sind so gut eingepackt, dass sie selbst bei Schneefall draußen schlafen können.",
+      "image": "/images/printables/arctic/husky.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Walross",
+    "Schwertwal",
+    "Polarfuchs",
+    "Eisbär",
+    "Papageientaucher",
+    "Rentier"
+  ],
+  "demo": [
+    {
+      "name": "EISBÄR",
+      "fact": "Seine Pfoten sind riesig, wie eingebaute Schneeschuhe. Sie helfen dem Bären, über dünnes Eis zu laufen, ohne einzubrechen, und blitzschnell im Wasser zu schwimmen.",
+      "image": "/images/printables/arctic/polar-bear.webp"
+    },
+    {
+      "name": "WALROSS",
+      "fact": "Die langen Hauer der Walrosse sind in Wahrheit riesige Zähne! Die Tiere benutzen sie wie Eispickel, um ihren schweren Körper aus dem Wasser aufs Eis zu ziehen.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "RENTIER",
+      "fact": "Die Augen der Rentiere verändern mit den Jahreszeiten ihre Farbe! Im Sommer sind sie golden, im Winter färben sie sich blau: So fangen sie mehr Licht ein und sehen in der langen Polarnacht deutlich besser.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    }
+  ]
+}

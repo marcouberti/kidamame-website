@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js amazon es --web",
+  "cards": {
+    "file": "animales-del-amazonas-tarjetas-de-tres-partes.pdf",
+    "bytes": 1789114,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animales-del-amazonas-bingo.pdf",
+    "bytes": 1079574,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Jaguar",
+      "fact": "A diferencia de casi todos los felinos, al jaguar le encanta el agua. Es un excelente nadador y suele cazar en los ríos de la selva, donde atrapa peces, tortugas e incluso pequeños caimanes.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "Perezoso",
+      "fact": "Pasan casi toda su existencia a salvo en las ramas y bajan al suelo del bosque solo una vez a la semana ¡para hacer sus necesidades!",
+      "image": "/images/printables/amazon/sloth.webp"
+    },
+    {
+      "name": "Tucán",
+      "fact": "El pico del tucán funciona como un aire acondicionado. Al enviar sangre hacia su interior, el ave puede liberar calor corporal para refrescarse en los días calurosos de la selva.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "Capibara",
+      "fact": "Son famosos por ser animales muy tranquilos y amables. ¡Las aves suelen posarse sobre su lomo para descansar o comer bichitos!",
+      "image": "/images/printables/amazon/capybara.webp"
+    },
+    {
+      "name": "Oso hormiguero gigante",
+      "fact": "El oso hormiguero gigante tiene un truco para comer en paz: cuando introduce el hocico en un nido, cierra bien las fosas nasales para que no le entren ni tierra ni hormigas.",
+      "image": "/images/printables/amazon/anteater.webp"
+    },
+    {
+      "name": "Guacamayo jacinto",
+      "fact": "El guacamayo jacinto tiene un pico curvado y fortísimo, capaz de partir nueces de palma tan duras que nosotros necesitaríamos un martillo para abrirlas.",
+      "image": "/images/printables/amazon/hyacinth-macaw.webp"
+    },
+    {
+      "name": "Rana dardo",
+      "fact": "En la selva, casi todos los animales intentan ocultarse. Las ranas dardo hacen lo opuesto: lucen colores intensos porque son venenosas, y así advierten a los depredadores que no se acerquen.",
+      "image": "/images/printables/amazon/dart-frog.webp"
+    },
+    {
+      "name": "Nutria gigante",
+      "fact": "¡Las nutrias gigantes son charlatanas de primera! Se comunican todo el tiempo con su familia mediante simpáticos chillidos, bufidos y gruñidos.",
+      "image": "/images/printables/amazon/giant-otter.webp"
+    },
+    {
+      "name": "Mono aullador",
+      "fact": "Poseen una cola prensil sumamente fuerte que funciona como una quinta mano. La usan para agarrarse a las ramas y colgarse boca abajo con total seguridad.",
+      "image": "/images/printables/amazon/howler-monkey.webp"
+    },
+    {
+      "name": "Caimán",
+      "fact": "Los caimanes son parientes de los cocodrilos y habitan en los ríos del Amazonas. Uno de ellos se llama caimán de anteojos porque tiene un reborde óseo entre los ojos que parece un par de anteojos.",
+      "image": "/images/printables/amazon/caiman.webp"
+    },
+    {
+      "name": "Mariposa morfo",
+      "fact": "Las mariposas morfo saborean la comida con las patas. Tienen pequeños sensores del gusto en las extremidades, así que al posarse sobre una fruta saben al instante si es buena para comer.",
+      "image": "/images/printables/amazon/morpho-butterfly.webp"
+    },
+    {
+      "name": "Delfín rosado",
+      "fact": "¡Estos simpáticos delfines son rosados de verdad! Cuando se emocionan o juegan mucho, su tono se vuelve aún más brillante, igual que nosotros al sonrojarnos.",
+      "image": "/images/printables/amazon/pink-dolphin.webp"
+    },
+    {
+      "name": "Anaconda",
+      "fact": "La anaconda verde es la serpiente más pesada del mundo. Un ejemplar grande puede superar los cinco metros de longitud y pesar más de cien kilos.",
+      "image": "/images/printables/amazon/anaconda.webp"
+    },
+    {
+      "name": "Piraña",
+      "fact": "Las pirañas tienen dientes triangulares afilados como cuchillas, que encajan a la perfección como las piezas de un rompecabezas al cerrar la boca.",
+      "image": "/images/printables/amazon/piranha.webp"
+    },
+    {
+      "name": "Ocelote",
+      "fact": "Aunque parece un tierno gatito, es un cazador salvaje extraordinario. Caza sobre todo en el suelo, pero también trepa de maravilla y no le teme al agua.",
+      "image": "/images/printables/amazon/ocelot.webp"
+    },
+    {
+      "name": "Hormiga cortadora de hojas",
+      "fact": "Las hormigas cortadoras no comen las hojas que acarrean. Las llevan bajo tierra para cultivar un hongo blanco y suave, que es su verdadero alimento.",
+      "image": "/images/printables/amazon/leafcutter-ant.webp"
+    },
+    {
+      "name": "Hongos",
+      "fact": "De noche en la selva amazónica, algunos hongos brillan con una tenue luz verde, como si fueran lamparitas encantadas.",
+      "image": "/images/printables/amazon/fungi.webp"
+    },
+    {
+      "name": "Selva amazónica",
+      "fact": "La Amazonía es la selva tropical más grande del mundo. Se la llama bosque lluvioso porque llueve muchísimo, casi a diario: el calor y el agua hacen crecer una vegetación frondosa, verde y llena de vida.",
+      "image": "/images/printables/amazon/rainforest.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Capibara",
+    "Rana dardo",
+    "Perezoso",
+    "Tucán",
+    "Jaguar",
+    "Oso hormiguero gigante"
+  ],
+  "demo": [
+    {
+      "name": "TUCÁN",
+      "fact": "El pico del tucán funciona como un aire acondicionado. Al enviar sangre hacia su interior, el ave puede liberar calor corporal para refrescarse en los días calurosos de la selva.",
+      "image": "/images/printables/amazon/toucan.webp"
+    },
+    {
+      "name": "JAGUAR",
+      "fact": "A diferencia de casi todos los felinos, al jaguar le encanta el agua. Es un excelente nadador y suele cazar en los ríos de la selva, donde atrapa peces, tortugas e incluso pequeños caimanes.",
+      "image": "/images/printables/amazon/jaguar.webp"
+    },
+    {
+      "name": "CAPIBARA",
+      "fact": "Son famosos por ser animales muy tranquilos y amables. ¡Las aves suelen posarse sobre su lomo para descansar o comer bichitos!",
+      "image": "/images/printables/amazon/capybara.webp"
+    }
+  ]
+}

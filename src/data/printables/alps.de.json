@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js alps de --web",
+  "cards": {
+    "file": "tiere-der-alpen-3-teilige-karten.pdf",
+    "bytes": 1707960,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "tiere-der-alpen-bingo.pdf",
+    "bytes": 1174158,
+    "pages": 4,
+    "tiles": 23
+  },
+  "pictures": [
+    {
+      "name": "Murmeltier",
+      "fact": "Murmeltiere verständigen sich mit lauten, schrillen Pfiffen, besonders bei drohender Gefahr: Ein langer Pfiff warnt vor einem Adler am Himmel, viele kurze Pfiffe vor einem Fuchs am Boden.",
+      "image": "/images/printables/alps/marmot.webp"
+    },
+    {
+      "name": "Steinbock",
+      "fact": "Die Hufe des Steinbocks besitzen einen harten Außenrand und einen weichen Innenballen, die wie eine Zange wirken und selbst auf kleinsten Felsvorsprüngen sicheren Halt bieten.",
+      "image": "/images/printables/alps/ibex.webp"
+    },
+    {
+      "name": "Steinadler",
+      "fact": "Der Steinadler hat eine außergewöhnliche Sehkraft. Wenn er hoch am Himmel kreist, erspäht er Beute am Talgrund, lange bevor diese ihn überhaupt bemerkt.",
+      "image": "/images/printables/alps/eagle.webp"
+    },
+    {
+      "name": "Hirsch",
+      "fact": "Hirsche sind die einzigen Säugetiere, denen jedes Jahr ein komplettes Organ nachwächst: ihr Geweih.",
+      "image": "/images/printables/alps/deer.webp"
+    },
+    {
+      "name": "Fuchs",
+      "fact": "Das Gehör des Fuchses ist so scharf, dass er eine Maus tief unter der Schneedecke rascheln hört. Um sie zu fangen, springt er hoch in die Luft und taucht kopfüber in den Schnee!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "Hase",
+      "fact": "Ein Hase ist schneller als fast alle seine Feinde. Doch sein größter Trick sind Haken: Mit jedem plötzlichen Richtungswechsel gerät der Verfolger weiter ins Hintertreffen.",
+      "image": "/images/printables/alps/hare.webp"
+    },
+    {
+      "name": "Eichhörnchen",
+      "fact": "Als Wintervorrat versteckt das Eichhörnchen Nüsse und Samen an unzähligen Orten. Da es viele davon wieder vergisst, hilft es ganz unbewusst dabei, dass neue Bäume heranwachsen.",
+      "image": "/images/printables/alps/squirrel.webp"
+    },
+    {
+      "name": "Uhu",
+      "fact": "Die beiden Spitzen an seinem Kopf sind keine Ohren! Es sind reine Federbüschel, sogenannte Federohren, mit denen der Uhu seine Stimmung zeigt oder sich tarnt.",
+      "image": "/images/printables/alps/owl.webp"
+    },
+    {
+      "name": "Wolf",
+      "fact": "Ein Wolf kann an einem einzigen Tag bis zu 50 Kilometer durch Wälder, Täler und Schneefelder wandern. Er rennt dabei kaum, sondern läuft in einem gleichmäßigen Trab, den er stundenlang ohne Ermüdung durchhalten kann.",
+      "image": "/images/printables/alps/wolf.webp"
+    },
+    {
+      "name": "Braunbär",
+      "fact": "Die Winterruhe des Bären unterscheidet sich vom tiefen Winterschlaf des Murmeltiers. Sein Herz schlägt zwar nur etwa zehnmal pro Minute, aber sein Körper bleibt fast so warm wie im Sommer. Falls nötig, kann der Bär deshalb rasch aufwachen.",
+      "image": "/images/printables/alps/bear.webp"
+    },
+    {
+      "name": "Specht",
+      "fact": "Die Zunge eines Spechts ist enorm lang: Wenn sie nicht gebraucht wird, rollt sie sich im Kopf rund um den Schädel ein.",
+      "image": "/images/printables/alps/woodkeeper.webp"
+    },
+    {
+      "name": "Tagpfauenauge",
+      "fact": "Das Tagpfauenauge (Aglais io) verdankt seinen Namen den großen, prächtigen Augenflecken auf den Flügeln, die an das Gefieder eines Pfaus erinnern.",
+      "image": "/images/printables/alps/vanessa-io.webp"
+    },
+    {
+      "name": "Edelweiß",
+      "fact": "Was wie ein einzelner weißer Stern aussieht, ist in Wahrheit ein raffinierter Trick der Natur! Die weißen „Blütenblätter“ sind eigentlich besondere Hochblätter, während die echten Blüten in der Mitte sitzen: Dutzende winzige gelbe Blütenköpfchen, dicht gedrängt wie ein kleiner Blumenstrauß.",
+      "image": "/images/printables/alps/edelweiss.webp"
+    },
+    {
+      "name": "Fichte",
+      "fact": "Fichtenholz ist leicht, aber sehr stabil, und leitet den Schall besser als fast jedes andere Holz. Deswegen dient es seit Jahrhunderten als wertvolles Klangholz für Geigen, Gitarren und Klaviere.",
+      "image": "/images/printables/alps/spruce.webp"
+    },
+    {
+      "name": "Almhütte",
+      "fact": "In alten Almhütten standen die Kühe im Erdgeschoss, während die Familie darüber schlief. Die Wärme der Tiere stieg durch die Ritzen des Holzbodens auf und heizte die Stube wie ein großer Ofen.",
+      "image": "/images/printables/alps/chalet.webp"
+    },
+    {
+      "name": "Steinmännchen",
+      "fact": "Ein Steinmännchen ist ein von Menschenhand aufgeschichteter Steinhaufen, der Bergsteigern und Wanderern als Wegweiser und Orientierungspunkt im Gebirge dient.",
+      "image": "/images/printables/alps/stone-tower.webp"
+    },
+    {
+      "name": "Birkenporling",
+      "fact": "Dieser Pilz wächst fast ausschließlich an Birken. Er sieht aus wie eine glatte, helle Konsole, die direkt aus der Rinde sprießt.",
+      "image": "/images/printables/alps/mushrooms.webp"
+    },
+    {
+      "name": "Viper",
+      "fact": "Vipern besitzen einen markanten dreieckigen Kopf und senkrecht geschlitzte Pupillen, ähnlich wie bei einer Katze.",
+      "image": "/images/printables/alps/vyper.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Hirsch",
+    "Eichhörnchen",
+    "Steinbock",
+    "Murmeltier",
+    "Fuchs",
+    "Uhu"
+  ],
+  "demo": [
+    {
+      "name": "UHU",
+      "fact": "Die beiden Spitzen an seinem Kopf sind keine Ohren! Es sind reine Federbüschel, sogenannte Federohren, mit denen der Uhu seine Stimmung zeigt oder sich tarnt.",
+      "image": "/images/printables/alps/owl.webp"
+    },
+    {
+      "name": "FUCHS",
+      "fact": "Das Gehör des Fuchses ist so scharf, dass er eine Maus tief unter der Schneedecke rascheln hört. Um sie zu fangen, springt er hoch in die Luft und taucht kopfüber in den Schnee!",
+      "image": "/images/printables/alps/fox.webp"
+    },
+    {
+      "name": "HIRSCH",
+      "fact": "Hirsche sind die einzigen Säugetiere, denen jedes Jahr ein komplettes Organ nachwächst: ihr Geweih.",
+      "image": "/images/printables/alps/deer.webp"
+    }
+  ]
+}

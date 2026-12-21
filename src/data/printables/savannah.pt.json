@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js savannah pt --web",
+  "cards": {
+    "file": "animais-da-savana-cartoes-de-3-partes.pdf",
+    "bytes": 1552413,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animais-da-savana-bingo.pdf",
+    "bytes": 989130,
+    "pages": 4,
+    "tiles": 22
+  },
+  "pictures": [
+    {
+      "name": "Leão",
+      "fact": "Diferente de outros felinos que preferem a solidão, os leões vivem em famílias unidas chamadas bandos. Eles se reconhecem pelo rugido, que é tão único quanto uma voz.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "Elefante-africano",
+      "fact": "Suas orelhas gigantes não servem apenas para ouvir: funcionam como um ar-condicionado natural! Abaná-las refresca os vasos sanguíneos e ajuda o elefante a aguentar o calor da savana.",
+      "image": "/images/printables/savannah/elephant.webp"
+    },
+    {
+      "name": "Girafa",
+      "fact": "Apesar de terem um pescoço enorme, as girafas têm o mesmo número de ossos no pescoço que os seres humanos: sete! A única diferença é que esses ossos são gigantescos.",
+      "image": "/images/printables/savannah/giraffe.webp"
+    },
+    {
+      "name": "Zebra",
+      "fact": "O desenho das listras de cada zebra é exclusivo. Assim como sua impressão digital, não existem duas zebras no mundo exatamente iguais!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "Rinoceronte",
+      "fact": "Os rinocerontes adoram lama. Eles rolam nela para se refrescar e também porque a lama seca funciona como uma armadura contra picadas de insetos.",
+      "image": "/images/printables/savannah/rhino.webp"
+    },
+    {
+      "name": "Hipopótamo",
+      "fact": "Os hipopótamos fabricam seu próprio protetor solar! A pele deles solta um líquido oleoso avermelhado que os protege do sol escaldante da África e mantém o corpo hidratado.",
+      "image": "/images/printables/savannah/hippo.webp"
+    },
+    {
+      "name": "Guepardo",
+      "fact": "Ao correr em velocidade máxima, o guepardo usa a cauda longa como um leme. Ele a movimenta de um lado para o outro para fazer curvas bruscas atrás da presa sem se desequilibrar.",
+      "image": "/images/printables/savannah/cheetah.webp"
+    },
+    {
+      "name": "Crocodilo-do-nilo",
+      "fact": "A mãe crocodilo é muito carinhosa e protetora. Quando os ovos se abrem, ela coloca os filhotes na boca com delicadeza e os leva até a água, onde ficam em segurança.",
+      "image": "/images/printables/savannah/crocodile.webp"
+    },
+    {
+      "name": "Avestruz",
+      "fact": "O avestruz é a maior ave do mundo. Não sabe voar, mas é um corredor incrível: em suas pernas compridas chega a 70 km/h, dando passadas de mais de três metros.",
+      "image": "/images/printables/savannah/ostrich.webp"
+    },
+    {
+      "name": "Suricato",
+      "fact": "Os suricatos trabalham em equipe. Enquanto a família procura comida, um deles sobe numa pedra ou galho para ficar de vigia, de olhos atentos ao céu para avistar águias.",
+      "image": "/images/printables/savannah/meerkat.webp"
+    },
+    {
+      "name": "Pangolim",
+      "fact": "O pangolim é o único mamífero do mundo coberto por escamas duras. Elas são feitas de queratina, a mesma substância das nossas unhas.",
+      "image": "/images/printables/savannah/pangolin.webp"
+    },
+    {
+      "name": "Gazela",
+      "fact": "Para fugir de um guepardo, a gazela não corre apenas em linha reta: ela corre em zigue-zague. Essas mudanças bruscas tornam a caçada muito difícil para o predador.",
+      "image": "/images/printables/savannah/gazelle.webp"
+    },
+    {
+      "name": "Búfalo-africano",
+      "fact": "As manadas de búfalos tomam decisões votando! Para escolher o caminho a seguir, as fêmeas adultas se levantam e olham para um lado: o grupo segue para onde a maioria estiver olhando.",
+      "image": "/images/printables/savannah/buffalo.webp"
+    },
+    {
+      "name": "Leopardo",
+      "fact": "Suas manchas são chamadas de rosetas porque lembram pequenas rosas. Cada leopardo tem um padrão único de pintas, como a impressão digital de uma pessoa.",
+      "image": "/images/printables/savannah/leopard.webp"
+    },
+    {
+      "name": "Babuíno",
+      "fact": "Os babuínos têm duas bolsas nas bochechas. Elas funcionam como sacolas de compras: eles as enchem de comida e comem mais tarde, quando chegam a um lugar seguro.",
+      "image": "/images/printables/savannah/baboon.webp"
+    },
+    {
+      "name": "Gnu",
+      "fact": "Os gnus e as zebras costumam viajar juntos sem disputar comida. As zebras comem a grama alta e fibrosa, enquanto os gnus preferem a grama mais rasteira e macia que fica por baixo: assim sobra alimento para todo mundo.",
+      "image": "/images/printables/savannah/gnu.webp"
+    },
+    {
+      "name": "Baobá",
+      "fact": "Diz uma lenda que o baobá foi plantado de cabeça para baixo. Seus galhos passam a maior parte do ano sem folhas e parecem raízes apontando para o céu.",
+      "image": "/images/printables/savannah/baobab.webp"
+    },
+    {
+      "name": "Besouro-rola-bosta",
+      "fact": "À noite, o besouro-rola-bosta se orienta pelas estrelas. Ele usa a faixa brilhante da Via Láctea para empurrar sua bolinha em linha reta, longe de outros besouros que tentem roubá-la.",
+      "image": "/images/printables/savannah/bug.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Elefante-africano",
+    "Suricato",
+    "Girafa",
+    "Leão",
+    "Zebra",
+    "Hipopótamo"
+  ],
+  "demo": [
+    {
+      "name": "LEÃO",
+      "fact": "Diferente de outros felinos que preferem a solidão, os leões vivem em famílias unidas chamadas bandos. Eles se reconhecem pelo rugido, que é tão único quanto uma voz.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "ZEBRA",
+      "fact": "O desenho das listras de cada zebra é exclusivo. Assim como sua impressão digital, não existem duas zebras no mundo exatamente iguais!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "GIRAFA",
+      "fact": "Apesar de terem um pescoço enorme, as girafas têm o mesmo número de ossos no pescoço que os seres humanos: sete! A única diferença é que esses ossos são gigantescos.",
+      "image": "/images/printables/savannah/giraffe.webp"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<% const siteBase = 'https://www.kidamame.com'; %>
+<%- include('../partials/new-head', {
+  title: page.head.title,
+  description: page.head.description,
+  keywords: page.head.keywords,
+  url: canonicalUrl,
+  ogImage: page.ogImage
+}) %>
+
+  <body>
+    <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
+
+      <main>
+        <!-- PAGE HEAD -->
+        <section class="k-page-head">
+          <div class="k-wrap">
+            <%- include('../partials/crumbs', { items: [
+              { label: ui.nav.home, href: langConfig.homePath },
+              { label: page.crumb }
+            ] }) %>
+            <h1 class="k-h1 k-h1--page reveal d1"><%- page.h1Html %></h1>
+            <p class="k-lead reveal d2"><%- page.leadHtml %></p>
+          </div>
+        </section>
+
+        <div class="k-pad">
+          <div class="k-wrap">
+            <figure class="k-figure k-figure--hero reveal">
+              <img src="<%= page.heroImage %>" alt="<%= page.heroAlt %>" fetchpriority="high" width="1920" height="960" />
+            </figure>
+          </div>
+        </div>
+
+        <!-- KITS -->
+        <section class="k-sec k-sec--tight">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.listTitle %></h2>
+            </div>
+            <%- include('../partials/kit-cards', { kits: kits, activities: page.activities }) %>
+          </div>
+        </section>
+
+        <!-- CLASSROOM BINGO -->
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap">
+            <%- include('../partials/mega-bingo-card', { mega: mega }) %>
+          </div>
+        </section>
+
+        <!-- WHAT IS IN A KIT -->
+        <section class="k-sec k-sec--tight k-sec--quiet">
+          <div class="k-wrap">
+            <div class="k-group-head reveal">
+              <h2><%= page.aboutTitle %></h2>
+            </div>
+            <ul class="k-kit-about k-kit-about--two" role="list">
+              <% page.about.forEach(function(item) { %>
+                <li class="reveal">
+                  <h3><%= item[0] %></h3>
+                  <p><%= item[1] %></p>
+                </li>
+              <% }); %>
+            </ul>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="k-sec">
+          <div class="k-wrap">
+            <div class="k-faq">
+              <div class="k-faq-head reveal">
+                <h2 class="k-h2"><%= page.faqTitle %></h2>
+              </div>
+              <div class="k-faq-list reveal d1">
+                <% page.faqs.forEach(function(item) { %>
+                  <details name="printables-faq">
+                    <summary><%= item.q %></summary>
+                    <p class="k-faq-a"><%- item.aHtml %></p>
+                  </details>
+                <% }); %>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- STRUCTURED DATA: COLLECTION & FAQ -->
+        <%
+          const stripHtml = (s) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+          const schemaGraph = {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'CollectionPage',
+                name: stripHtml(page.h1Html),
+                description: page.head.description,
+                url: canonicalUrl,
+                inLanguage: lang,
+                isAccessibleForFree: true,
+                image: page.ogImage,
+                publisher: { '@type': 'Organization', name: 'Kidamame', url: siteBase + langConfig.homePath },
+                mainEntity: {
+                  '@type': 'ItemList',
+                  itemListElement: kits.concat(mega).map(function(item, i) {
+                    return { '@type': 'ListItem', position: i + 1, name: item.name, url: siteBase + item.path };
+                  })
+                }
+              },
+              {
+                '@type': 'FAQPage',
+                mainEntity: page.faqs.map(function(f) {
+                  return { '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: stripHtml(f.aHtml) } };
+                })
+              }
+            ]
+          };
+        %>
+        <script type="application/ld+json">
+          <%- JSON.stringify(schemaGraph, null, 2) %>
+        </script>
+
+        <!-- APP -->
+        <section class="k-sec k-sec--flush-top">
+          <div class="k-wrap">
+            <%- include('../partials/cta-card', {
+              eyebrow: null,
+              title: page.cta.title,
+              desc: page.cta.desc,
+              note: null,
+              appleAlt: ui.downloadCard.appleAlt,
+              googleAlt: ui.downloadCard.googleAlt,
+              image: '/images/alps_empty_HD.webp',
+              imageAlt: ''
+            }) %>
+          </div>
+        </section>
+      </main>
+
+      <%- include('../partials/new-footer') %>
+  </body>
+
+</html>

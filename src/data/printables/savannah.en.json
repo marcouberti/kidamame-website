@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js savannah en --web",
+  "cards": {
+    "file": "african-savanna-animals-3-part-cards.pdf",
+    "bytes": 1545941,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "african-savanna-animals-bingo.pdf",
+    "bytes": 988639,
+    "pages": 4,
+    "tiles": 22
+  },
+  "pictures": [
+    {
+      "name": "Lion",
+      "fact": "Unlike other big cats who like to be alone, lions live in big families called prides. They recognize each other by their roar, which is as unique as a voice.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "African elephant",
+      "fact": "Their giant ears aren’t just for hearing. They act like built-in air conditioners. Flapping them cools the blood and helps the elephant stay comfortable in the heat.",
+      "image": "/images/printables/savannah/elephant.webp"
+    },
+    {
+      "name": "Giraffe",
+      "fact": "Even though their neck is incredibly long, giraffes have the same number of neck bones as humans (seven). The bones are just much, much bigger!",
+      "image": "/images/printables/savannah/giraffe.webp"
+    },
+    {
+      "name": "Zebra",
+      "fact": "Every zebra has a different stripe pattern. Just like your fingerprint, no two zebras in the world look exactly the same!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "Rhinoceros",
+      "fact": "Rhinos love mud. They roll in it to cool down, but also because the dried mud acts like a shield against annoying biting bugs.",
+      "image": "/images/printables/savannah/rhino.webp"
+    },
+    {
+      "name": "Hippopotamus",
+      "fact": "Hippos make their own sunscreen! Their skin oozes a special red oily liquid that protects them from the harsh African sun and keeps their skin moist.",
+      "image": "/images/printables/savannah/hippo.webp"
+    },
+    {
+      "name": "Cheetah",
+      "fact": "When it’s running at full speed, the cheetah uses its long tail like a rudder. It swings it from side to side to make sudden turns after its prey without losing its balance.",
+      "image": "/images/printables/savannah/cheetah.webp"
+    },
+    {
+      "name": "Nile crocodile",
+      "fact": "A mother crocodile is a very caring parent. When her eggs hatch, she gently picks up the babies in her mouth and carries them down to the water, where they’ll be safe.",
+      "image": "/images/printables/savannah/crocodile.webp"
+    },
+    {
+      "name": "Ostrich",
+      "fact": "The ostrich is the biggest bird in the world. It can’t fly, but it’s an amazing runner: on its long legs it can reach 43 miles an hour (70 km/h), with strides of more than 10 feet (3 meters).",
+      "image": "/images/printables/savannah/ostrich.webp"
+    },
+    {
+      "name": "Meerkat",
+      "fact": "Meerkats work as a team. While the family searches for food, one of them climbs onto a rock or a branch to stand guard, eyes fixed on the sky to spot eagles.",
+      "image": "/images/printables/savannah/meerkat.webp"
+    },
+    {
+      "name": "Pangolin",
+      "fact": "The pangolin is the only mammal in the world covered in hard scales. They are made of keratin, the same stuff as your fingernails.",
+      "image": "/images/printables/savannah/pangolin.webp"
+    },
+    {
+      "name": "Gazelle",
+      "fact": "To escape a cheetah, a gazelle doesn’t just run fast, it zigzags. That makes it really tough for the predator to catch it.",
+      "image": "/images/printables/savannah/gazelle.webp"
+    },
+    {
+      "name": "African buffalo",
+      "fact": "Buffalo herds make decisions by voting! When deciding which way to walk, the adult females stand up and look in a direction. The herd goes where the majority is looking.",
+      "image": "/images/printables/savannah/buffalo.webp"
+    },
+    {
+      "name": "Leopard",
+      "fact": "Their spots are called rosettes because they look like little roses. Every leopard has its own unique pattern, just like a human fingerprint.",
+      "image": "/images/printables/savannah/leopard.webp"
+    },
+    {
+      "name": "Baboon",
+      "fact": "Baboons have two stretchy pockets inside their cheeks, called cheek pouches. They work like a pair of shopping bags: baboons fill them with food and eat it later, once they’re somewhere safe.",
+      "image": "/images/printables/savannah/baboon.webp"
+    },
+    {
+      "name": "Wildebeest",
+      "fact": "Wildebeest and zebras often travel together, and they don’t steal each other’s food. The zebras eat the tall, tough grass, while the wildebeest prefer the shorter, softer grass left underneath: that way there’s enough for everyone.",
+      "image": "/images/printables/savannah/gnu.webp"
+    },
+    {
+      "name": "Baobab",
+      "fact": "There is a legend that says the baobab was planted upside down. Its branches are bare for most of the year and look exactly like roots reaching for the sky.",
+      "image": "/images/printables/savannah/baobab.webp"
+    },
+    {
+      "name": "Dung beetle",
+      "fact": "At night, the dung beetle finds its way by the stars. It uses the glowing band of the Milky Way to push its ball in a straight line, away from other beetles that might try to steal it.",
+      "image": "/images/printables/savannah/bug.webp"
+    }
+  ],
+  "heroAnimals": [
+    "African elephant",
+    "Meerkat",
+    "Giraffe",
+    "Lion",
+    "Zebra",
+    "Hippopotamus"
+  ],
+  "demo": [
+    {
+      "name": "LION",
+      "fact": "Unlike other big cats who like to be alone, lions live in big families called prides. They recognize each other by their roar, which is as unique as a voice.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "ZEBRA",
+      "fact": "Every zebra has a different stripe pattern. Just like your fingerprint, no two zebras in the world look exactly the same!",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "MEERKAT",
+      "fact": "Meerkats work as a team. While the family searches for food, one of them climbs onto a rock or a branch to stand guard, eyes fixed on the sky to spot eagles.",
+      "image": "/images/printables/savannah/meerkat.webp"
+    }
+  ]
+}

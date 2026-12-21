@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js arctic en --web",
+  "cards": {
+    "file": "arctic-animals-3-part-cards.pdf",
+    "bytes": 1333487,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "arctic-animals-bingo.pdf",
+    "bytes": 948566,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Polar bear",
+      "fact": "Its paws are huge, like built-in snowshoes. They help it walk on thin ice without breaking it and swim fast in the water.",
+      "image": "/images/printables/arctic/polar-bear.webp"
+    },
+    {
+      "name": "Arctic fox",
+      "fact": "The arctic fox has one of the warmest coats in the whole animal kingdom. When a blizzard blows in, it curls up into a ball and wraps its long, bushy tail over its face.",
+      "image": "/images/printables/arctic/arctic-fox.webp"
+    },
+    {
+      "name": "Reindeer",
+      "fact": "Reindeer eyes change color with the seasons! In summer they’re golden, and in winter they turn blue: that way they can catch more light and see better during the long Arctic night.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "Walrus",
+      "fact": "Their long tusks are actually teeth! They use them like ice-axes to pull their heavy bodies out of the water and onto the ice.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "Narwhal",
+      "fact": "The narwhal is known as the unicorn of the sea, but its long tusk isn’t a horn: it’s a tooth. It grows straight out through its lip, almost always on the left side, and can reach up to 10 feet (3 meters) long.",
+      "image": "/images/printables/arctic/narwhal.webp"
+    },
+    {
+      "name": "Orca",
+      "fact": "Orcas live and hunt in big families led by the grandmothers. They talk to each other with whistles and calls, and every family has its own way of speaking, like a dialect.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "Puffin",
+      "fact": "The puffin is a brilliant fisher. It dives in, swims with its wings and catches one fish after another, holding them all crosswise in its beak.",
+      "image": "/images/printables/arctic/puffin.webp"
+    },
+    {
+      "name": "Snowy owl",
+      "fact": "The snowy owl’s legs are covered in thick, soft feathers, right down to the tips of its toes. They’re like a pair of cozy, padded boots that keep it warm when it lands on snow or ice.",
+      "image": "/images/printables/arctic/snowy-owl.webp"
+    },
+    {
+      "name": "Harp seal",
+      "fact": "Out on the ice, among thousands of seals all calling out at once, every mother can find her own pup. She tracks it down by its call, then touches noses and sniffs to make sure it’s really hers.",
+      "image": "/images/printables/arctic/harp-seal.webp"
+    },
+    {
+      "name": "Musk ox",
+      "fact": "Musk oxen are ancient animals: they were already grazing on the tundra during the Ice Age, right alongside the mammoths.",
+      "image": "/images/printables/arctic/musk-ox.webp"
+    },
+    {
+      "name": "Arctic hare",
+      "fact": "When it gets scared, the arctic hare does something surprising: it rises up on its back legs and bounds away like a little kangaroo. And it can run at up to 40 miles an hour (64 km/h).",
+      "image": "/images/printables/arctic/arctic-hare.webp"
+    },
+    {
+      "name": "Arctic tern",
+      "fact": "The arctic tern is the greatest traveler in the animal kingdom. Every year it flies from the Arctic to Antarctica and back, about 43,500 miles (70,000 kilometers): almost twice around the world.",
+      "image": "/images/printables/arctic/arctic-tern.webp"
+    },
+    {
+      "name": "Bowhead whale",
+      "fact": "While the blue whale is the biggest animal in the world, the bowhead is the longest-living mammal. Some can live for over 200 years.",
+      "image": "/images/printables/arctic/bowhead-whale.webp"
+    },
+    {
+      "name": "Lemming",
+      "fact": "The collared lemming is one of the very few rodents that turn snow-white in winter. And that’s not all: on its front paws it grows extra-large claws, almost twice their normal size, perfect for digging through hard-packed snow. In spring they fall off, and its fur turns brown again.",
+      "image": "/images/printables/arctic/lemming.webp"
+    },
+    {
+      "name": "Iceberg",
+      "fact": "What we see of an iceberg is just the top: about 90% of it is hidden underwater. That’s why, when something is much bigger than it looks, we say it’s only the tip of the iceberg.",
+      "image": "/images/printables/arctic/iceberg.webp"
+    },
+    {
+      "name": "Northern lights",
+      "fact": "An old Finnish legend says that a magical fox is running across the snow, sweeping sparks into the sky with its tail.",
+      "image": "/images/printables/arctic/northern-lights.webp"
+    },
+    {
+      "name": "Cloudberry",
+      "fact": "In the far north, the cloudberry is known as Arctic gold. Its berries look like raspberries, but when they’re ripe they turn a lovely golden orange, like amber.",
+      "image": "/images/printables/arctic/cloudberry.webp"
+    },
+    {
+      "name": "Siberian husky",
+      "fact": "Huskies have two layers of fur: a soft, thick one underneath that keeps them warm, and an outer one that protects them from the snow. They’re so well wrapped up that they can sleep outside even when it’s snowing.",
+      "image": "/images/printables/arctic/husky.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Walrus",
+    "Orca",
+    "Arctic fox",
+    "Polar bear",
+    "Puffin",
+    "Reindeer"
+  ],
+  "demo": [
+    {
+      "name": "ORCA",
+      "fact": "Orcas live and hunt in big families led by the grandmothers. They talk to each other with whistles and calls, and every family has its own way of speaking, like a dialect.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "WALRUS",
+      "fact": "Their long tusks are actually teeth! They use them like ice-axes to pull their heavy bodies out of the water and onto the ice.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "PUFFIN",
+      "fact": "The puffin is a brilliant fisher. It dives in, swims with its wings and catches one fish after another, holding them all crosswise in its beak.",
+      "image": "/images/printables/arctic/puffin.webp"
+    }
+  ]
+}

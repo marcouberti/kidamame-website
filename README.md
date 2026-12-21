@@ -138,3 +138,21 @@ Before a release, update `lastmod` in `generateSitemap()` (`build.js`), which is
 - **Images**: keep them in `images/`, prefer `.webp`, give every content image an `alt` text in all languages, and avoid screenshots that show the game's interface (buttons, logo) where a clean illustration is wanted.
 - **Licensing**: only use assets we own or that are under a permissive license (the fonts are SIL OFL).
 - **Secrets**: never commit API keys, tokens, private IDs or `.env` files (they are listed in `.gitignore`).
+
+## Printable kits (PDF)
+
+Six kits (one per biome) in six languages: 18 3-part cards and a picture bingo with every element of the biome (20 to 24 pictures, six boards of six). The first two pages of the cards explain what they are for and how to play. That text lives once per language in `src/data/printables/card-guide/<lang>.js`, used by both the PDFs and the kit pages (`src/partials/card-guide.ejs`); after changing it, regenerate the PDFs too. There is also a classroom bingo with the 108 pictures of every biome: 30 different 4×4 boards, a caller sheet and calling cards, each biome in its own colour. The overview is `/printables/` (`/it/da-stampare/` and so on), with one page per kit and one for the classroom bingo, which every kit page also links to with `src/partials/mega-bingo-card.ejs`.
+
+`node tools/printables/build.js arctic it` builds one kit in one language (`mega` is the classroom bingo, `index` the pictures of the overview, to run after `mega`) from the texts and illustrations of the app project (`../kidamame-discovery-unity`, read only); leave out both arguments to build them all. Drafts go to `tools/printables/out/`, which is git-ignored.
+
+Add `--web` to also write what the site uses (`images/printables/`, `src/data/printables/*.json`), then run `npm run build`.
+
+The PDFs are not committed: the site links to the `printables` release on GitHub, which has no bandwidth limit and counts the downloads. After changing them, and before publishing the site:
+
+- `node tools/printables/release.js` uploads the PDFs that changed (needs the GitHub CLI: `brew install gh`, then `gh auth login`). The links stay the same, but the count of a replaced file starts again from zero, so the command prints it first.
+- `node tools/printables/release.js --stats` shows the downloads of each PDF. It needs no login.
+
+- Pictures and facts of a kit: `tools/printables/kits/`
+- Copy printed on the PDFs: `tools/printables/copy/`
+- Names of the biomes and page slugs: `src/data/printables/kits.js`
+- Copy of the pages: `src/data/pages/printables-locales/`

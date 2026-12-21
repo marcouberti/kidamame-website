@@ -1,0 +1,102 @@
+<%
+  // What the 3-part cards are and how to play. `guide`: src/data/printables/card-guide/<lang>.js;
+  // `demo`: the three cards of the kit used in the examples ({ name, fact, image }).
+  const escapeXML = function (text) { return text.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+  // Small cards that show what goes where, as on the PDF guide (tools/printables/build.js).
+  const mini = function (kind, item, extra) {
+    const img = '<img src="' + item.image + '" alt="" width="480" height="480" loading="lazy" />';
+    const word = '<b>' + escapeXML(item.name) + '</b>';
+    const inside = { full: img + word, picture: img, name: word, fact: word + '<span>' + escapeXML(item.fact) + '</span>' }[kind];
+    return '<div class="k-mini k-mini--' + kind + (extra ? ' ' + extra : '') + '">' + inside + '</div>';
+  };
+  // `last` marks the piece still missing: the child's next move.
+  const row = function (kind, last, all) {
+    return demo.map(function (item, i) { return mini(kind, item, all || (i === 2 ? last : '')); }).join('');
+  };
+  const tables = [
+    '<p class="k-mini-bubble">' + escapeXML(demo[0].name) + '</p>' + row('full'),
+    row('full') + row('picture', 'is-empty'),
+    row('full') + row('picture') + row('name', 'is-empty'),
+    row('picture') + row('name') + row('full', '', 'is-right')
+  ];
+%>
+<!-- WHAT THE CARDS ARE -->
+<section class="k-sec k-sec--tight" id="cards">
+  <div class="k-wrap">
+    <div class="k-group-head reveal">
+      <h2><%= guide.whatTitle %></h2>
+      <p class="k-kit-intro k-kit-intro--wide"><%= guide.what %></p>
+    </div>
+    <ul class="k-parts reveal" role="list">
+      <% guide.parts.forEach(function(part, i) { %>
+        <li>
+          <div class="k-parts-stage" aria-hidden="true"><%- mini(['full', 'picture', 'name', 'fact'][i], demo[0]) %></div>
+          <h3><%= part[0] %></h3>
+          <p><%= part[1] %></p>
+        </li>
+      <% }); %>
+    </ul>
+    <div class="k-kit-howto k-kit-why">
+      <% [[guide.whyTitle, guide.why], [guide.whoTitle, guide.who]].forEach(function(block) { %>
+        <div class="reveal">
+          <h2><%= block[0] %></h2>
+          <dl>
+            <% block[1].forEach(function(item) { %>
+              <div>
+                <dt><%= item[0] %></dt>
+                <dd><%= item[1] %></dd>
+              </div>
+            <% }); %>
+          </dl>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO PLAY -->
+<section class="k-sec k-sec--tight k-sec--quiet" id="games">
+  <div class="k-wrap">
+    <div class="k-group-head reveal">
+      <h2><%= guide.gamesTitle %></h2>
+      <p class="k-kit-intro k-kit-intro--wide"><%= guide.gamesIntro %></p>
+    </div>
+    <ol class="k-games" role="list">
+      <% guide.games.forEach(function(game, i) { %>
+        <li class="reveal">
+          <div class="k-game-table" aria-hidden="true"><%- tables[i] %></div>
+          <div>
+            <h3><span><%= i + 1 %></span> <%= game.title %></h3>
+            <p class="k-game-need"><%= guide.needLabel %> <%= game.need %></p>
+            <ol>
+              <% game.steps.forEach(function(step) { %>
+                <li><%= step %></li>
+              <% }); %>
+            </ol>
+          </div>
+        </li>
+      <% }); %>
+    </ol>
+    <div class="k-kit-howto k-kit-why">
+      <div class="reveal">
+        <h2><%= guide.moreTitle %></h2>
+        <dl>
+          <% guide.more.forEach(function(item) { %>
+            <div>
+              <dt><%= item[0] %></dt>
+              <dd><%= item[1] %></dd>
+            </div>
+          <% }); %>
+        </dl>
+      </div>
+      <div class="k-prose reveal d1">
+        <h2><%= guide.printTitle %></h2>
+        <ul>
+          <% guide.print.forEach(function(item) { %>
+            <li><%= item %></li>
+          <% }); %>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

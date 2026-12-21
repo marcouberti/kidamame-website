@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js savannah fr --web",
+  "cards": {
+    "file": "animaux-de-la-savane-cartes-de-nomenclature.pdf",
+    "bytes": 1552511,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animaux-de-la-savane-loto.pdf",
+    "bytes": 989057,
+    "pages": 4,
+    "tiles": 22
+  },
+  "pictures": [
+    {
+      "name": "Lion",
+      "fact": "Contrairement aux autres grands félins, qui préfèrent être seuls, les lions vivent en grandes familles appelées troupes. Ils se reconnaissent à leur rugissement, unique comme une voix.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "Éléphant d’Afrique",
+      "fact": "Leurs immenses oreilles ne servent pas qu’à entendre : ce sont aussi des climatiseurs naturels ! Quand l’éléphant les agite, son sang se rafraîchit, et il supporte mieux la chaleur.",
+      "image": "/images/printables/savannah/elephant.webp"
+    },
+    {
+      "name": "Girafe",
+      "fact": "La girafe a un cou immense, et pourtant il contient autant d’os que le nôtre : sept ! Chez elle, ils sont juste beaucoup, beaucoup plus grands.",
+      "image": "/images/printables/savannah/giraffe.webp"
+    },
+    {
+      "name": "Zèbre",
+      "fact": "Chaque zèbre a son propre dessin de rayures. Comme pour tes empreintes digitales, il n’y en a pas deux pareils au monde !",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "Rhinocéros",
+      "fact": "Les rhinocéros raffolent des bains de boue ! Ils s’y roulent pour se rafraîchir, mais aussi parce que la boue séchée forme une carapace protectrice contre les piqûres d’insectes agaçants.",
+      "image": "/images/printables/savannah/rhino.webp"
+    },
+    {
+      "name": "Hippopotame",
+      "fact": "Les hippopotames fabriquent leur propre crème solaire ! Leur peau produit un liquide rouge et huileux qui les protège du soleil brûlant d’Afrique et l’empêche de se dessécher.",
+      "image": "/images/printables/savannah/hippo.webp"
+    },
+    {
+      "name": "Guépard",
+      "fact": "Quand il court à toute vitesse, le guépard se sert de sa longue queue comme d’un gouvernail. Il la balance de gauche à droite pour tourner d’un coup derrière sa proie, sans perdre l’équilibre.",
+      "image": "/images/printables/savannah/cheetah.webp"
+    },
+    {
+      "name": "Crocodile du Nil",
+      "fact": "La maman crocodile s’occupe très bien de ses petits. Quand les œufs éclosent, elle prend délicatement ses bébés dans sa gueule et les porte jusqu’à l’eau, où ils seront en sécurité.",
+      "image": "/images/printables/savannah/crocodile.webp"
+    },
+    {
+      "name": "Autruche",
+      "fact": "L’autruche est le plus grand oiseau du monde. Elle ne sait pas voler, mais elle court super vite : sur ses longues pattes, elle peut filer à 70 km/h, avec des enjambées de plus de trois mètres !",
+      "image": "/images/printables/savannah/ostrich.webp"
+    },
+    {
+      "name": "Suricate",
+      "fact": "Les suricates travaillent en équipe. Pendant que la famille cherche à manger, l’un d’eux grimpe sur un rocher ou une branche pour monter la garde, les yeux tournés vers le ciel pour repérer les aigles.",
+      "image": "/images/printables/savannah/meerkat.webp"
+    },
+    {
+      "name": "Pangolin",
+      "fact": "Le pangolin est le seul mammifère au monde couvert d’écailles dures. Elles sont faites de kératine, la même matière que tes ongles !",
+      "image": "/images/printables/savannah/pangolin.webp"
+    },
+    {
+      "name": "Gazelle",
+      "fact": "Pour échapper au guépard, la gazelle ne se contente pas de courir vite : elle fait des zigzags ! Comme ça, le chasseur a beaucoup de mal à l’attraper.",
+      "image": "/images/printables/savannah/gazelle.webp"
+    },
+    {
+      "name": "Buffle d’Afrique",
+      "fact": "Les troupeaux de buffles prennent leurs décisions en votant ! Pour choisir où aller, les femelles adultes se lèvent et regardent d’un côté. Le troupeau suit le côté choisi par la majorité !",
+      "image": "/images/printables/savannah/buffalo.webp"
+    },
+    {
+      "name": "Léopard",
+      "fact": "Ses taches sont appelées rosettes car elles ressemblent à de petites roses. Chaque léopard possède un motif bien à lui, unique comme une empreinte digitale.",
+      "image": "/images/printables/savannah/leopard.webp"
+    },
+    {
+      "name": "Babouin",
+      "fact": "Les babouins possèdent deux poches à l’intérieur de leurs joues, appelées abajoues. Elles fonctionnent comme des sacs à provisions : ils les remplissent de nourriture pour la déguster plus tard, bien à l’abri.",
+      "image": "/images/printables/savannah/baboon.webp"
+    },
+    {
+      "name": "Gnou",
+      "fact": "Les gnous et les zèbres voyagent souvent ensemble, sans se voler la nourriture. Les zèbres mangent l’herbe haute et dure, et les gnous préfèrent les pousses plus courtes et tendres qui restent en dessous : comme ça, il y en a pour tout le monde !",
+      "image": "/images/printables/savannah/gnu.webp"
+    },
+    {
+      "name": "Baobab",
+      "fact": "Une légende raconte que le baobab a été planté la tête en bas ! Ses branches n’ont pas de feuilles pendant presque toute l’année, et on dirait vraiment des racines tendues vers le ciel.",
+      "image": "/images/printables/savannah/baobab.webp"
+    },
+    {
+      "name": "Bousier",
+      "fact": "La nuit, le bousier trouve son chemin grâce aux étoiles. Il suit la bande lumineuse de la Voie lactée pour pousser sa boule tout droit, loin des autres bousiers qui voudraient la lui voler.",
+      "image": "/images/printables/savannah/bug.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Éléphant d’Afrique",
+    "Suricate",
+    "Girafe",
+    "Lion",
+    "Zèbre",
+    "Hippopotame"
+  ],
+  "demo": [
+    {
+      "name": "LION",
+      "fact": "Contrairement aux autres grands félins, qui préfèrent être seuls, les lions vivent en grandes familles appelées troupes. Ils se reconnaissent à leur rugissement, unique comme une voix.",
+      "image": "/images/printables/savannah/lion.webp"
+    },
+    {
+      "name": "ZÈBRE",
+      "fact": "Chaque zèbre a son propre dessin de rayures. Comme pour tes empreintes digitales, il n’y en a pas deux pareils au monde !",
+      "image": "/images/printables/savannah/zebra.webp"
+    },
+    {
+      "name": "GIRAFE",
+      "fact": "La girafe a un cou immense, et pourtant il contient autant d’os que le nôtre : sept ! Chez elle, ils sont juste beaucoup, beaucoup plus grands.",
+      "image": "/images/printables/savannah/giraffe.webp"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js arctic fr --web",
+  "cards": {
+    "file": "animaux-de-l-arctique-cartes-de-nomenclature.pdf",
+    "bytes": 1338820,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animaux-de-l-arctique-loto.pdf",
+    "bytes": 949976,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Ours polaire",
+      "fact": "Ses pattes sont immenses : on dirait des raquettes à neige ! Elles l’aident à marcher sur la glace fine sans la briser et à nager très vite dans l’eau.",
+      "image": "/images/printables/arctic/polar-bear.webp"
+    },
+    {
+      "name": "Renard polaire",
+      "fact": "Le renard polaire possède l’une des fourrures les plus chaudes de tout le règne animal. Quand la tempête se lève, il se roule en boule et recouvre son museau de sa longue queue touffue.",
+      "image": "/images/printables/arctic/arctic-fox.webp"
+    },
+    {
+      "name": "Renne",
+      "fact": "Les yeux des rennes changent de couleur au fil des saisons ! En été, ils sont dorés ; en hiver, ils deviennent bleus : cela leur permet de capter plus de lumière et de mieux voir pendant la longue nuit polaire.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "Morse",
+      "fact": "Leurs longues défenses sont en réalité des dents ! Ils s’en servent comme de piolets pour hisser leur corps imposant hors de l’eau et grimper sur la banquise.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "Narval",
+      "fact": "Le narval est surnommé la licorne des mers, mais sa longue défense n’est pas une corne : c’est une dent. Elle pousse tout droit à travers sa lèvre, presque toujours du côté gauche, et peut atteindre jusqu’à 3 mètres de long.",
+      "image": "/images/printables/arctic/narwhal.webp"
+    },
+    {
+      "name": "Orque",
+      "fact": "Les orques vivent et chassent au sein de grandes familles guidées par les grands-mères. Elles se parlent par des sifflements et des appels sonores, et chaque famille a sa propre façon de s’exprimer, comme un dialecte.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "Macareux moine",
+      "fact": "Le macareux est un pêcheur hors pair. Il plonge, nage en battant des ailes et capture un poisson après l’autre, les tenant tous en travers de son bec.",
+      "image": "/images/printables/arctic/puffin.webp"
+    },
+    {
+      "name": "Harfang des neiges",
+      "fact": "Les pattes du harfang des neiges sont garnies de plumes douces et épaisses jusqu’au bout des doigts. On dirait une paire de bottes bien chaudes et rembourrées, idéales pour se poser sur la neige ou la glace.",
+      "image": "/images/printables/arctic/snowy-owl.webp"
+    },
+    {
+      "name": "Phoque du Groenland",
+      "fact": "Sur la glace, parmi des milliers de phoques qui s’appellent en même temps, chaque mère sait retrouver son petit. Elle le repère à sa voix, puis le renifle museau contre museau pour s’assurer que c’est bien lui.",
+      "image": "/images/printables/arctic/harp-seal.webp"
+    },
+    {
+      "name": "Bœuf musqué",
+      "fact": "Les bœufs musqués sont des animaux très anciens : ils broutaient déjà dans la toundra pendant l’ère glaciaire, aux côtés des mammouths.",
+      "image": "/images/printables/arctic/musk-ox.webp"
+    },
+    {
+      "name": "Lièvre arctique",
+      "fact": "Quand il a peur, le lièvre arctique fait une chose surprenante : il se dresse sur ses pattes arrière et s’enfuit en bondissant comme un petit kangourou. Et il peut courir jusqu’à 64 km/h !",
+      "image": "/images/printables/arctic/arctic-hare.webp"
+    },
+    {
+      "name": "Sterne arctique",
+      "fact": "La sterne arctique est la plus grande voyageuse du monde animal. Chaque année, elle vole de l’Arctique jusqu’en Antarctique et revient, soit environ 70 000 kilomètres : presque deux fois le tour de la Terre !",
+      "image": "/images/printables/arctic/arctic-tern.webp"
+    },
+    {
+      "name": "Baleine boréale",
+      "fact": "Si la baleine bleue est le plus grand animal du monde, la baleine boréale est le mammifère qui vit le plus longtemps. Certaines peuvent vivre plus de 200 ans.",
+      "image": "/images/printables/arctic/bowhead-whale.webp"
+    },
+    {
+      "name": "Lemming",
+      "fact": "Le lemming à collier est l’un des rares rongeurs à devenir blanc comme neige en hiver. Et ce n’est pas tout : sur ses pattes avant poussent des griffes énormes, presque deux fois plus grandes, parfaites pour creuser la neige durcie. Au printemps, elles tombent et son poil redevient brun.",
+      "image": "/images/printables/arctic/lemming.webp"
+    },
+    {
+      "name": "Iceberg",
+      "fact": "Ce que nous voyons d’un iceberg n’est que son sommet : environ 90 % de sa masse est cachée sous l’eau. C’est pourquoi, quand une chose est bien plus grande qu’elle n’en a l’air, on dit que ce n’est que « la partie émergée de l’iceberg ».",
+      "image": "/images/printables/arctic/iceberg.webp"
+    },
+    {
+      "name": "Aurore boréale",
+      "fact": "Selon une légende finlandaise, un renard magique court sur la neige en projetant des étincelles vers le ciel d’un coup de queue.",
+      "image": "/images/printables/arctic/northern-lights.webp"
+    },
+    {
+      "name": "Plaquebière",
+      "fact": "Dans le Grand Nord, la plaquebière est appelée l’or de l’Arctique. Ses baies ressemblent à des framboises, mais quand elles sont mûres, elles prennent une jolie couleur orange doré, comme de l’ambre.",
+      "image": "/images/printables/arctic/cloudberry.webp"
+    },
+    {
+      "name": "Husky de Sibérie",
+      "fact": "Les huskies possèdent deux couches de fourrure : un sous-poil doux et épais qui les tient bien au chaud, et un pelage extérieur qui les protège de la neige. Ils sont si bien couverts qu’ils peuvent dormir dehors même lorsqu’il neige.",
+      "image": "/images/printables/arctic/husky.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Morse",
+    "Orque",
+    "Renard polaire",
+    "Ours polaire",
+    "Macareux moine",
+    "Renne"
+  ],
+  "demo": [
+    {
+      "name": "MORSE",
+      "fact": "Leurs longues défenses sont en réalité des dents ! Ils s’en servent comme de piolets pour hisser leur corps imposant hors de l’eau et grimper sur la banquise.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "ORQUE",
+      "fact": "Les orques vivent et chassent au sein de grandes familles guidées par les grands-mères. Elles se parlent par des sifflements et des appels sonores, et chaque famille a sa propre façon de s’exprimer, comme un dialecte.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "RENNE",
+      "fact": "Les yeux des rennes changent de couleur au fil des saisons ! En été, ils sont dorés ; en hiver, ils deviennent bleus : cela leur permet de capter plus de lumière et de mieux voir pendant la longue nuit polaire.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    }
+  ]
+}

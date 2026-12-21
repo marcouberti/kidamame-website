@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js sonoran pt --web",
+  "cards": {
+    "file": "animais-do-deserto-de-sonora-cartoes-de-3-partes.pdf",
+    "bytes": 1585977,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animais-do-deserto-de-sonora-bingo.pdf",
+    "bytes": 1135915,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Coiote",
+      "fact": "Os coiotes adoram cantar! À noite, eles conversam com a família fazendo belos concertos de uivos que ecoam pelo deserto inteiro.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "Papa-léguas",
+      "fact": "O papa-léguas quase não voa, e quando voa é de má vontade. Em compensação, corre a até 30 km/h, usando sua longa cauda como leme para fazer curvas fechadas num instante!",
+      "image": "/images/printables/sonoran/roadrunner.webp"
+    },
+    {
+      "name": "Cascavel",
+      "fact": "A cada troca de pele, ganha um novo anel no guizo. Como isso acontece várias vezes por ano e os anéis mais velhos podem quebrar, contá-los não indica a idade exata da cobra.",
+      "image": "/images/printables/sonoran/rattlesnake.webp"
+    },
+    {
+      "name": "Tartaruga-do-deserto",
+      "fact": "As tartarugas-do-deserto vivem muitos anos, muito mais que quase todos os outros bichos da região. Podem passar dos cinquenta e algumas chegam aos oitenta anos: são as verdadeiras vovós do deserto!",
+      "image": "/images/printables/sonoran/desert-tortoise.webp"
+    },
+    {
+      "name": "Monstro-de-gila",
+      "fact": "Ele tem uma cauda grossa e redonda onde armazena gordura. Esse truque o ajuda a sobreviver por meses quando falta comida.",
+      "image": "/images/printables/sonoran/gila-monster.webp"
+    },
+    {
+      "name": "Lince-pardo",
+      "fact": "O lince-pardo tem um rabinho bem curto, de apenas uns quinze centímetros, que parece ter sido cortado. Por isso, em inglês, ele é chamado de “bobcat”, que significa gato de rabo curto.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    },
+    {
+      "name": "Puma",
+      "fact": "O puma nunca ruge. Ele ronrona, mia e bufa como um gato de casa, e usa um assobio agudo para chamar seus filhotes.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "Cateto",
+      "fact": "O cateto nunca dorme sozinho. Quando o frio da noite do deserto chega, o grupo inteiro se aconchega bem juntinho para se esquentar.",
+      "image": "/images/printables/sonoran/javelina.webp"
+    },
+    {
+      "name": "Quati",
+      "fact": "Os quatis são parentes dos guaxinins. Ao caminhar, mantêm a longa cauda listrada empinada para o alto como uma bandeira, para que ninguém se perca do grupo.",
+      "image": "/images/printables/sonoran/coati.webp"
+    },
+    {
+      "name": "Carneiro-selvagem-do-deserto",
+      "fact": "Quando dois machos se enfrentam, eles correm um em direção ao outro e batem os chifres a mais de 30 km/h. O estrondo é tão alto que pode ser ouvido a mais de um quilômetro de distância!",
+      "image": "/images/printables/sonoran/bighorn-sheep.webp"
+    },
+    {
+      "name": "Jacurutu",
+      "fact": "O jacurutu tem dois tufos de penas na cabeça que parecem orelhas de gato, mas seus ouvidos de verdade são duas fendas escondidas nos lados da cabeça.",
+      "image": "/images/printables/sonoran/great-horned-owl.webp"
+    },
+    {
+      "name": "Veado-mula",
+      "fact": "Ele é chamado de veado-mula por causa das suas orelhas enormes, parecidas com as de uma mula. Ele consegue mexê-las uma de cada vez para escutar em duas direções ao mesmo tempo.",
+      "image": "/images/printables/sonoran/mule-deer.webp"
+    },
+    {
+      "name": "Águia-careca",
+      "fact": "Apesar do nome, a águia-careca não é careca de jeito nenhum: o nome vem do inglês “bald”, que antigamente queria dizer “branco”. E ela também não nasce com a cabeça branca: quando jovem, é toda marrom, e só por volta dos cinco anos ganha as penas brancas e brilhantes da cabeça e da cauda.",
+      "image": "/images/printables/sonoran/bald-eagle.webp"
+    },
+    {
+      "name": "Cacto saguaro",
+      "fact": "O saguaro é o maior cacto dos Estados Unidos e pode passar de 12 metros de altura. Pode viver mais de 150 anos, mas cresce bem devagar: seu primeiro braço só surge por volta dos 50 anos de idade!",
+      "image": "/images/printables/sonoran/saguaro.webp"
+    },
+    {
+      "name": "Tarântula-do-deserto",
+      "fact": "Quando cresce demais, ela sai de dentro da sua casca antiga, deixando para trás uma cópia perfeita e sequinha que parece uma aranha fantasma!",
+      "image": "/images/printables/sonoran/desert-tarantula.webp"
+    },
+    {
+      "name": "Gavião-asa-de-telha",
+      "fact": "Às vezes, um gavião sobe nas costas de outro no alto de um cacto para conseguir enxergar ainda mais longe no deserto!",
+      "image": "/images/printables/sonoran/harriss-hawk.webp"
+    },
+    {
+      "name": "Antilocapra",
+      "fact": "Os olhos da antilocapra são quase do tamanho dos de um elefante. Com uma visão tão apurada, ela consegue enxergar um coiote se mexendo a quilômetros de distância.",
+      "image": "/images/printables/sonoran/pronghorn.webp"
+    },
+    {
+      "name": "Planta-roladora",
+      "fact": "No final do verão, a planta-roladora seca, se solta da raiz e começa a rolar empurrada pelo vento do deserto.",
+      "image": "/images/printables/sonoran/tumbleweed.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Tartaruga-do-deserto",
+    "Cascavel",
+    "Papa-léguas",
+    "Coiote",
+    "Puma",
+    "Lince-pardo"
+  ],
+  "demo": [
+    {
+      "name": "PUMA",
+      "fact": "O puma nunca ruge. Ele ronrona, mia e bufa como um gato de casa, e usa um assobio agudo para chamar seus filhotes.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "COIOTE",
+      "fact": "Os coiotes adoram cantar! À noite, eles conversam com a família fazendo belos concertos de uivos que ecoam pelo deserto inteiro.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "CASCAVEL",
+      "fact": "A cada troca de pele, ganha um novo anel no guizo. Como isso acontece várias vezes por ano e os anéis mais velhos podem quebrar, contá-los não indica a idade exata da cobra.",
+      "image": "/images/printables/sonoran/rattlesnake.webp"
+    }
+  ]
+}

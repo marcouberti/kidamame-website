@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js australia it --web",
+  "cards": {
+    "file": "animali-dell-australia-carte-in-3-parti.pdf",
+    "bytes": 1404061,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animali-dell-australia-tombola.pdf",
+    "bytes": 822535,
+    "pages": 4,
+    "tiles": 20
+  },
+  "pictures": [
+    {
+      "name": "Canguro rosso",
+      "fact": "Il canguro rosso salta usando i tendini delle zampe come molle. Così può fare balzi fino a 9 metri e saltare per chilometri senza stancarsi.",
+      "image": "/images/printables/australia/kangaroo.webp"
+    },
+    {
+      "name": "Emù",
+      "fact": "Il papà emù è un genitore eccezionale. Dopo che la mamma ha deposto le uova, grandi e di un verde scurissimo, lui le cova da solo per due mesi, e poi si prende cura dei pulcini finché non sono grandi.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "Echidna",
+      "fact": "L’echidna è un mammifero molto speciale chiamato monotremo: depone le uova invece di partorire i piccoli.",
+      "image": "/images/printables/australia/echidna.webp"
+    },
+    {
+      "name": "Dingo",
+      "fact": "Il dingo è il cane selvatico dell’Australia. A differenza dei cani di casa, abbaia raramente: per farsi sentire dal branco ulula, soprattutto al tramonto e di notte, proprio come fanno i lupi.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "Galah",
+      "fact": "I galah scelgono un compagno per tutta la vita. Li vedrai spesso volare in coppia all’interno dello stormo.",
+      "image": "/images/printables/australia/galah.webp"
+    },
+    {
+      "name": "Diavolo spinoso",
+      "fact": "Il diavolo spinoso riesce a bere anche con i piedi! Quando li appoggia sulla sabbia umida, l’acqua risale da sola dentro minuscoli canali nascosti tra le sue squame, e arriva fino alla bocca.",
+      "image": "/images/printables/australia/thorny-devil.webp"
+    },
+    {
+      "name": "Drago barbuto",
+      "fact": "Quando si sente minacciato, gonfia la pelle spinosa sotto il mento per sembrare più grande e spaventoso, come se avesse la barba!",
+      "image": "/images/printables/australia/bearded-dragon.webp"
+    },
+    {
+      "name": "Aquila codacuneata",
+      "fact": "L’aquila codacuneata è il più grande uccello rapace dell’Australia. Ha un’apertura alare enorme che arriva fino a 2,8 metri!",
+      "image": "/images/printables/australia/wedge-tailed-eagle.webp"
+    },
+    {
+      "name": "Varano perentie",
+      "fact": "Il varano perentie è la lucertola più grande dell’Australia: può arrivare a due metri e mezzo di lunghezza.",
+      "image": "/images/printables/australia/perentie.webp"
+    },
+    {
+      "name": "Dromedario australiano",
+      "fact": "Le loro gobbe immagazzinano grasso, non acqua. Questa riserva di energia li aiuta a sopravvivere nel deserto per settimane senza cibo.",
+      "image": "/images/printables/australia/dromedary.webp"
+    },
+    {
+      "name": "Topo saltatore dello spinifex",
+      "fact": "Ha orecchie grandissime, che lo aiutano a sentire i predatori e a disperdere il calore. Nelle ore più calde si rifugia nella sua tana, scavata in profondità, dove vive insieme a tutta la famiglia.",
+      "image": "/images/printables/australia/hopping-mouse.webp"
+    },
+    {
+      "name": "Talpa marsupiale",
+      "fact": "Anche se sembra una talpa, in realtà è un marsupiale, come il canguro. E proprio come la mamma canguro ha un marsupio, ma il suo si apre all’indietro, così mentre scava non si riempie di sabbia.",
+      "image": "/images/printables/australia/marsupial-mole.webp"
+    },
+    {
+      "name": "Wallaby",
+      "fact": "I wallaby somigliano a piccoli canguri, ma sono ancora più agili. Il wallaby delle rocce, per esempio, salta da un masso all’altro su pareti così ripide che sembrano impossibili da scalare.",
+      "image": "/images/printables/australia/wallaby.webp"
+    },
+    {
+      "name": "Boomerang",
+      "fact": "Il boomerang è un attrezzo dai mille usi. I popoli aborigeni dell’Australia lo usavano per cacciare, ma anche per scavare e tagliare. E ancora oggi, battendo due boomerang uno contro l’altro, accompagnano i loro canti.",
+      "image": "/images/printables/australia/boomerang.webp"
+    },
+    {
+      "name": "Uluru",
+      "fact": "Uluru cambia colore durante il giorno, e al tramonto si accende di un rosso intenso, come se bruciasse. Il merito è del ferro arrugginito che si trova nella roccia, che riflette la luce calda della sera.",
+      "image": "/images/printables/australia/uluru.webp"
+    },
+    {
+      "name": "Eucalipto fantasma",
+      "fact": "Questo albero ha una corteccia liscia e bianca che risalta luminosa contro le rocce rosse e il cielo blu. Di notte sembra un fantasma!",
+      "image": "/images/printables/australia/ghost-gum.webp"
+    },
+    {
+      "name": "Formica del miele",
+      "fact": "Le formiche del miele hanno un modo speciale per conservare il cibo. Alcune di loro si trasformano in vere e proprie dispense viventi.",
+      "image": "/images/printables/australia/honey-ant.webp"
+    },
+    {
+      "name": "Scorpione fluorescente",
+      "fact": "Gli scorpioni nascondono un segreto: se li illumini al buio con una luce ultravioletta, brillano di un verde-azzurro acceso. Gli scienziati lo sfruttano per trovarli di notte, ma non hanno ancora capito a cosa serva allo scorpione.",
+      "image": "/images/printables/australia/glowing-scorpion.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Echidna",
+    "Diavolo spinoso",
+    "Dingo",
+    "Canguro rosso",
+    "Emù",
+    "Galah"
+  ],
+  "demo": [
+    {
+      "name": "EMÙ",
+      "fact": "Il papà emù è un genitore eccezionale. Dopo che la mamma ha deposto le uova, grandi e di un verde scurissimo, lui le cova da solo per due mesi, e poi si prende cura dei pulcini finché non sono grandi.",
+      "image": "/images/printables/australia/emu.webp"
+    },
+    {
+      "name": "DINGO",
+      "fact": "Il dingo è il cane selvatico dell’Australia. A differenza dei cani di casa, abbaia raramente: per farsi sentire dal branco ulula, soprattutto al tramonto e di notte, proprio come fanno i lupi.",
+      "image": "/images/printables/australia/dingo.webp"
+    },
+    {
+      "name": "GALAH",
+      "fact": "I galah scelgono un compagno per tutta la vita. Li vedrai spesso volare in coppia all’interno dello stormo.",
+      "image": "/images/printables/australia/galah.webp"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js arctic pt --web",
+  "cards": {
+    "file": "animais-do-artico-cartoes-de-3-partes.pdf",
+    "bytes": 1338355,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animais-do-artico-bingo.pdf",
+    "bytes": 949814,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Urso-polar",
+      "fact": "Suas patas são enormes, como raquetes de neve naturais. Elas ajudam o urso a andar sobre o gelo fino sem quebrá-lo e a nadar bem rápido na água.",
+      "image": "/images/printables/arctic/polar-bear.webp"
+    },
+    {
+      "name": "Raposa-do-ártico",
+      "fact": "A raposa-do-ártico tem uma das pelagens mais quentes de todo o reino animal. Quando bate uma nevasca, ela se encolhe feito uma bolinha e cobre o focinho com a cauda longa e peluda.",
+      "image": "/images/printables/arctic/arctic-fox.webp"
+    },
+    {
+      "name": "Rena",
+      "fact": "Os olhos das renas mudam de cor com as estações! No verão são dourados e no inverno ficam azuis: desse jeito conseguem captar mais luz e enxergar melhor durante a longa noite ártica.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "Morsa",
+      "fact": "Suas presas compridas são na verdade dentes! Elas as usam como picaretas de gelo para puxar os corpos pesados para fora da água e subir no gelo.",
+      "image": "/images/printables/arctic/walrus.webp"
+    },
+    {
+      "name": "Narval",
+      "fact": "O narval é conhecido como o unicórnio dos mares, mas sua presa comprida não é um chifre: é um dente. Ele cresce direto através do lábio, quase sempre do lado esquerdo, e pode medir até 3 metros de comprimento.",
+      "image": "/images/printables/arctic/narwhal.webp"
+    },
+    {
+      "name": "Orca",
+      "fact": "As orcas vivem e caçam em grandes famílias lideradas pelas avós. Elas conversam entre si com assobios e chamados, e cada família possui um jeito próprio de se comunicar, como um dialeto.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "Papagaio-do-mar",
+      "fact": "O papagaio-do-mar é um pescador incrível. Ele mergulha, bate as asas embaixo d’água para nadar e captura vários peixes seguidos, segurando todos atravessados no bico.",
+      "image": "/images/printables/arctic/puffin.webp"
+    },
+    {
+      "name": "Coruja-das-neves",
+      "fact": "As pernas da coruja-das-neves são cobertas de penas grossas e macias até a ponta dos dedos. Parecem botinhas acolchoadas que a protegem do frio ao pousar no gelo ou na neve.",
+      "image": "/images/printables/arctic/snowy-owl.webp"
+    },
+    {
+      "name": "Foca-da-groenlândia",
+      "fact": "No gelo, entre milhares de focas chamando ao mesmo tempo, cada mãe sabe reencontrar seu filhote. Ela segue a voz dele e o cheira focinho a focinho para ter certeza de que é mesmo ele.",
+      "image": "/images/printables/arctic/harp-seal.webp"
+    },
+    {
+      "name": "Boi-almiscarado",
+      "fact": "Os bois-almiscarados são animais antiquíssimos: eles já pastavam pela tundra durante a Era do Gelo, ao lado dos mamutes.",
+      "image": "/images/printables/arctic/musk-ox.webp"
+    },
+    {
+      "name": "Lebre-ártica",
+      "fact": "Quando leva um susto, a lebre-ártica faz algo surpreendente: ela se ergue nas patas traseiras e pula veloz feito um canguruzinho. E ela pode correr até 64 km/h!",
+      "image": "/images/printables/arctic/arctic-hare.webp"
+    },
+    {
+      "name": "Trinta-réis-ártico",
+      "fact": "O trinta-réis-ártico é o maior viajante do reino animal. Todos os anos ele voa do Ártico até a Antártida e faz a viagem de volta, num trajeto de cerca de 70.000 quilômetros: quase duas voltas ao redor da Terra!",
+      "image": "/images/printables/arctic/arctic-tern.webp"
+    },
+    {
+      "name": "Baleia-da-groenlândia",
+      "fact": "Enquanto a baleia-azul é o maior animal do mundo, a baleia-da-groenlândia é o mamífero mais longevo. Algumas conseguem viver mais de 200 anos.",
+      "image": "/images/printables/arctic/bowhead-whale.webp"
+    },
+    {
+      "name": "Lemingue",
+      "fact": "O lemingue-de-colar é um dos raríssimos roedores que ficam brancos como a neve no inverno. E tem mais: nas patas dianteiras crescem garras enormes, quase o dobro do tamanho normal, perfeitas para cavar na neve dura. Na primavera elas caem e seu pelo volta a ser marrom.",
+      "image": "/images/printables/arctic/lemming.webp"
+    },
+    {
+      "name": "Iceberg",
+      "fact": "O que enxergamos de um iceberg é só o topo: cerca de 90% dele fica escondido debaixo d’água. Por isso, quando algo é bem maior do que aparenta, dizemos que é apenas “a ponta do iceberg”.",
+      "image": "/images/printables/arctic/iceberg.webp"
+    },
+    {
+      "name": "Aurora boreal",
+      "fact": "Segundo as lendas finlandesas, uma raposa mágica corre pela neve varrendo faíscas para o céu com a cauda.",
+      "image": "/images/printables/arctic/northern-lights.webp"
+    },
+    {
+      "name": "Amora-ártica",
+      "fact": "No extremo norte, a amora-ártica é conhecida como o ouro do Ártico. Seus frutos lembram framboesas, mas quando amadurecem ganham uma linda cor de laranja-dourado, igual ao âmbar.",
+      "image": "/images/printables/arctic/cloudberry.webp"
+    },
+    {
+      "name": "Husky siberiano",
+      "fact": "Os huskies têm duas camadas de pelos: uma interna, macia e densa que os mantém aquecidos, e outra externa que os protege da neve. Eles são tão bem agasalhados que conseguem dormir ao ar livre até debaixo de nevasca.",
+      "image": "/images/printables/arctic/husky.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Morsa",
+    "Orca",
+    "Raposa-do-ártico",
+    "Urso-polar",
+    "Papagaio-do-mar",
+    "Rena"
+  ],
+  "demo": [
+    {
+      "name": "ORCA",
+      "fact": "As orcas vivem e caçam em grandes famílias lideradas pelas avós. Elas conversam entre si com assobios e chamados, e cada família possui um jeito próprio de se comunicar, como um dialeto.",
+      "image": "/images/printables/arctic/orca.webp"
+    },
+    {
+      "name": "RENA",
+      "fact": "Os olhos das renas mudam de cor com as estações! No verão são dourados e no inverno ficam azuis: desse jeito conseguem captar mais luz e enxergar melhor durante a longa noite ártica.",
+      "image": "/images/printables/arctic/reindeer.webp"
+    },
+    {
+      "name": "MORSA",
+      "fact": "Suas presas compridas são na verdade dentes! Elas as usam como picaretas de gelo para puxar os corpos pesados para fora da água e subir no gelo.",
+      "image": "/images/printables/arctic/walrus.webp"
+    }
+  ]
+}

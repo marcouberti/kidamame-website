@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js sonoran it --web",
+  "cards": {
+    "file": "animali-del-deserto-di-sonora-carte-in-3-parti.pdf",
+    "bytes": 1589608,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "animali-del-deserto-di-sonora-tombola.pdf",
+    "bytes": 1135110,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Coyote",
+      "fact": "I coyote adorano cantare. Di notte, parlano con le loro famiglie esibendosi in bellissimi concerti di ululati che riecheggiano in tutto il deserto.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "Cuculo corridore",
+      "fact": "Il cuculo corridore vola poco e malvolentieri. In compenso corre fino a 30 km/h, e tiene la coda dritta dietro di sé come un timone per curvare all’improvviso.",
+      "image": "/images/printables/sonoran/roadrunner.webp"
+    },
+    {
+      "name": "Serpente a sonagli",
+      "fact": "Ogni volta che cambia pelle, al sonaglio si aggiunge un nuovo anello. Succede più volte l’anno, e gli anelli più vecchi a volte si rompono: per questo contarli non dice quanti anni ha il serpente.",
+      "image": "/images/printables/sonoran/rattlesnake.webp"
+    },
+    {
+      "name": "Tartaruga del deserto",
+      "fact": "Le tartarughe del deserto vivono tantissimo, molto più di quasi tutti gli altri animali del deserto. Possono superare i cinquant’anni, e alcune arrivano perfino a ottanta: sono le vere nonne del deserto.",
+      "image": "/images/printables/sonoran/desert-tortoise.webp"
+    },
+    {
+      "name": "Mostro di Gila",
+      "fact": "Ha una coda molto spessa e rotonda dove immagazzina il grasso in eccesso. Questo trucco lo aiuta a sopravvivere per mesi quando il cibo scarseggia.",
+      "image": "/images/printables/sonoran/gila-monster.webp"
+    },
+    {
+      "name": "Lince rossa",
+      "fact": "La lince rossa ha una coda cortissima, lunga appena una quindicina di centimetri, che sembra tagliata di netto. Non a caso, in inglese si chiama «bobcat», cioè gatto dalla coda mozzata.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    },
+    {
+      "name": "Puma",
+      "fact": "Il puma non ruggisce mai. Fa le fusa, miagola e soffia come un gatto di casa, e per chiamare i cuccioli usa un fischio acuto.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "Pecari",
+      "fact": "Il pecari non dorme mai da solo. Quando arriva il freddo della notte, tutto il gruppo si stringe insieme per stare al caldo.",
+      "image": "/images/printables/sonoran/javelina.webp"
+    },
+    {
+      "name": "Coati",
+      "fact": "I coati sono cugini del procione. Quando camminano tengono la lunga coda ad anelli dritta in aria, come una bandiera, così nessuno perde di vista il resto del gruppo.",
+      "image": "/images/printables/sonoran/coati.webp"
+    },
+    {
+      "name": "Pecora bighorn del deserto",
+      "fact": "Quando due maschi si sfidano, si lanciano uno contro l’altro e si scontrano con le corna, a più di trenta chilometri all’ora. Il colpo è così forte che il rumore si sente anche a più di un chilometro di distanza.",
+      "image": "/images/printables/sonoran/bighorn-sheep.webp"
+    },
+    {
+      "name": "Gufo della Virginia",
+      "fact": "Il gufo della Virginia ha due grandi ciuffi di piume sulla testa che sembrano orecchie di gatto, ma le orecchie vere sono due fessure nascoste ai lati del capo.",
+      "image": "/images/printables/sonoran/great-horned-owl.webp"
+    },
+    {
+      "name": "Cervo mulo",
+      "fact": "Si chiama cervo mulo per le sue orecchie enormi, simili a quelle di un mulo. Le può girare una alla volta, per ascoltare in due direzioni diverse nello stesso momento.",
+      "image": "/images/printables/sonoran/mule-deer.webp"
+    },
+    {
+      "name": "Aquila di mare testabianca",
+      "fact": "L’aquila di mare testabianca non nasce con la testa bianca. Da giovane è tutta marrone, e solo verso i cinque anni le spuntano le piume candide sulla testa e sulla coda.",
+      "image": "/images/printables/sonoran/bald-eagle.webp"
+    },
+    {
+      "name": "Cactus saguaro",
+      "fact": "Il saguaro è il cactus più grande degli Stati Uniti e può superare i 12 metri. Vive più di 150 anni, ma cresce lentissimo: il suo primo braccio spunta solo dopo una cinquantina d’anni.",
+      "image": "/images/printables/sonoran/saguaro.webp"
+    },
+    {
+      "name": "Tarantola del deserto",
+      "fact": "Quando crescono troppo, scivolano fuori dalla loro vecchia pelle, lasciandosi alle spalle una copia perfetta e secca che sembra proprio un ragno fantasma!",
+      "image": "/images/printables/sonoran/desert-tarantula.webp"
+    },
+    {
+      "name": "Poiana di Harris",
+      "fact": "A volte una poiana si mette in piedi sulla schiena di un’altra, in cima a un cactus, per vedere più lontano!",
+      "image": "/images/printables/sonoran/harriss-hawk.webp"
+    },
+    {
+      "name": "Antilocapra",
+      "fact": "Gli occhi dell’antilocapra sono grandi quasi come quelli di un elefante. Con quegli occhi vede così lontano che si accorge di un coyote in movimento a chilometri di distanza.",
+      "image": "/images/printables/sonoran/pronghorn.webp"
+    },
+    {
+      "name": "Cespuglio rotolante",
+      "fact": "A fine estate il cespuglio rotolante si secca, si stacca dalle radici e comincia a rotolare spinto dal vento.",
+      "image": "/images/printables/sonoran/tumbleweed.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Tartaruga del deserto",
+    "Serpente a sonagli",
+    "Cuculo corridore",
+    "Coyote",
+    "Puma",
+    "Lince rossa"
+  ],
+  "demo": [
+    {
+      "name": "PUMA",
+      "fact": "Il puma non ruggisce mai. Fa le fusa, miagola e soffia come un gatto di casa, e per chiamare i cuccioli usa un fischio acuto.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "COYOTE",
+      "fact": "I coyote adorano cantare. Di notte, parlano con le loro famiglie esibendosi in bellissimi concerti di ululati che riecheggiano in tutto il deserto.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "LINCE ROSSA",
+      "fact": "La lince rossa ha una coda cortissima, lunga appena una quindicina di centimetri, che sembra tagliata di netto. Non a caso, in inglese si chiama «bobcat», cioè gatto dalla coda mozzata.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    }
+  ]
+}

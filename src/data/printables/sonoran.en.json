@@ -1,0 +1,131 @@
+{
+  "_generated": "node tools/printables/build.js sonoran en --web",
+  "cards": {
+    "file": "sonoran-desert-animals-3-part-cards.pdf",
+    "bytes": 1589107,
+    "pages": 11
+  },
+  "bingo": {
+    "file": "sonoran-desert-animals-bingo.pdf",
+    "bytes": 1134948,
+    "pages": 4,
+    "tiles": 24
+  },
+  "pictures": [
+    {
+      "name": "Coyote",
+      "fact": "Coyotes love to sing. At night, they talk to their families with beautiful howling concerts that echo across the desert.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "Roadrunner",
+      "fact": "The roadrunner flies only a little, and not very happily. But it can run up to 20 mph (30 km/h), holding its tail straight out behind it like a rudder so it can turn on a dime.",
+      "image": "/images/printables/sonoran/roadrunner.webp"
+    },
+    {
+      "name": "Rattlesnake",
+      "fact": "Every time a rattlesnake sheds its skin, a new ring is added to its rattle. That happens several times a year, and the oldest rings sometimes break off, so counting them won’t tell you how old the snake is.",
+      "image": "/images/printables/sonoran/rattlesnake.webp"
+    },
+    {
+      "name": "Desert tortoise",
+      "fact": "Desert tortoises live a very long time, much longer than almost any other desert animal. They can live past fifty, and some even reach eighty: they’re the true grandmas of the desert.",
+      "image": "/images/printables/sonoran/desert-tortoise.webp"
+    },
+    {
+      "name": "Gila monster",
+      "fact": "It has a very thick, round tail where it stores extra fat. This trick helps it survive for months when food is hard to find.",
+      "image": "/images/printables/sonoran/gila-monster.webp"
+    },
+    {
+      "name": "Bobcat",
+      "fact": "The bobcat has a short, stubby tail, only about 6 inches (15 centimeters) long, that looks like it’s been snipped off. That’s where its name comes from.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    },
+    {
+      "name": "Puma",
+      "fact": "A puma never roars. It purrs, meows, and hisses like a house cat, and it calls to its cubs with a high-pitched whistle.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "Javelina",
+      "fact": "A javelina never sleeps alone. When the cold desert night arrives, the whole group huddles together to stay warm.",
+      "image": "/images/printables/sonoran/javelina.webp"
+    },
+    {
+      "name": "Coati",
+      "fact": "Coatis are cousins of the raccoon. When they walk, they hold their long ringed tails straight up in the air like flags, so no one in the group loses sight of the others.",
+      "image": "/images/printables/sonoran/coati.webp"
+    },
+    {
+      "name": "Desert bighorn sheep",
+      "fact": "When two rams compete, they charge at each other and crash horns at more than 20 miles an hour (30 km/h). The clash is so loud it can be heard more than half a mile (1 kilometer) away.",
+      "image": "/images/printables/sonoran/bighorn-sheep.webp"
+    },
+    {
+      "name": "Great horned owl",
+      "fact": "The great horned owl has two big tufts of feathers on its head that look just like cat ears, but its real ears are two slits hidden on the sides of its head.",
+      "image": "/images/printables/sonoran/great-horned-owl.webp"
+    },
+    {
+      "name": "Mule deer",
+      "fact": "It’s called a mule deer because of its huge ears, just like a mule’s. It can turn them one at a time to listen in two different directions at once.",
+      "image": "/images/printables/sonoran/mule-deer.webp"
+    },
+    {
+      "name": "Bald eagle",
+      "fact": "Despite its name, the bald eagle isn’t bald at all: long ago, “bald” meant “white.” And it isn’t born with its white head, either. Young eagles are all brown, and only at around five years old do they grow their bright white head and tail feathers.",
+      "image": "/images/printables/sonoran/bald-eagle.webp"
+    },
+    {
+      "name": "Saguaro cactus",
+      "fact": "The saguaro is the largest cactus in the United States and can grow taller than 40 feet (12 meters). It can live more than 150 years, but it grows very slowly: its first arm doesn’t appear until it’s about 50 years old.",
+      "image": "/images/printables/sonoran/saguaro.webp"
+    },
+    {
+      "name": "Desert tarantula",
+      "fact": "When it grows too big, it pops right out of its entire outer skin, leaving behind a perfect, crunchy copy that looks just like a ghost spider!",
+      "image": "/images/printables/sonoran/desert-tarantula.webp"
+    },
+    {
+      "name": "Harris’s hawk",
+      "fact": "Sometimes one Harris’s hawk stands on another’s back, right on top of a cactus, to see farther!",
+      "image": "/images/printables/sonoran/harriss-hawk.webp"
+    },
+    {
+      "name": "Pronghorn",
+      "fact": "A pronghorn’s eyes are almost as big as an elephant’s. With eyes like that, it can see so far that it spots a coyote on the move miles away.",
+      "image": "/images/printables/sonoran/pronghorn.webp"
+    },
+    {
+      "name": "Tumbleweed",
+      "fact": "In late summer, the tumbleweed dries out, breaks off from its roots, and starts rolling along in the wind.",
+      "image": "/images/printables/sonoran/tumbleweed.webp"
+    }
+  ],
+  "heroAnimals": [
+    "Desert tortoise",
+    "Rattlesnake",
+    "Roadrunner",
+    "Coyote",
+    "Puma",
+    "Bobcat"
+  ],
+  "demo": [
+    {
+      "name": "PUMA",
+      "fact": "A puma never roars. It purrs, meows, and hisses like a house cat, and it calls to its cubs with a high-pitched whistle.",
+      "image": "/images/printables/sonoran/puma.webp"
+    },
+    {
+      "name": "COYOTE",
+      "fact": "Coyotes love to sing. At night, they talk to their families with beautiful howling concerts that echo across the desert.",
+      "image": "/images/printables/sonoran/coyote.webp"
+    },
+    {
+      "name": "BOBCAT",
+      "fact": "The bobcat has a short, stubby tail, only about 6 inches (15 centimeters) long, that looks like it’s been snipped off. That’s where its name comes from.",
+      "image": "/images/printables/sonoran/bobcat.webp"
+    }
+  ]
+}

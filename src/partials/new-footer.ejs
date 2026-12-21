@@ -1,6 +1,6 @@
 <%
   const langCode = locals.lang || 'en';
-  const lc = locals.langConfig || { discoveryPath: '/discovery/', guidesPath: '/guides/', pressKitPath: '/press-kit/' };
+  const lc = locals.langConfig || { discoveryPath: '/discovery/', guidesPath: '/guides/', pressKitPath: '/press-kit/', printablesPath: '/printables/' };
   const ui = locals.ui || require('../data/ui-strings')[langCode];
   const allLangs = locals.allLangs || Object.values(require('../data/i18n').LANG_CONFIG);
   const switchUrls = locals.switchUrls || { en: '/' };
@@ -12,7 +12,8 @@
         '/': item.homePath,
         '/discovery/': item.discoveryPath,
         '/guides/': item.guidesPath,
-        '/press-kit/': item.pressKitPath
+        '/press-kit/': item.pressKitPath,
+        '/printables/': item.printablesPath
       };
     }
   });
@@ -45,6 +46,7 @@
       <a href="<%= lc.discoveryPath %>"><i class="fa-solid fa-mobile-screen"></i>Kidamame Discovery</a>
       <h2 class="footer-h5-spaced"><%= ui.footer.resources %></h2>
       <a href="<%= lc.guidesPath %>"><i class="fa-solid fa-book-open"></i><%= ui.footer.parentingGuides %></a>
+      <a href="<%= lc.printablesPath %>"><i class="fa-solid fa-print"></i><%= ui.footer.printables %></a>
     </div>
     <div class="footer-col">
       <h2><%= ui.footer.contactsMedia %></h2>
