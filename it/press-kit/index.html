@@ -603,16 +603,24 @@
     justify-self: start;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
     text-decoration: none;
     flex-shrink: 0;
   }
 
+  /* The app icon: full-bleed artwork, so its left edge is the edge of the content column */
   .nav-logo img {
-    height: 36px;
-    width: auto;
+    width: 38px;
+    height: 38px;
     display: block;
-    margin-left: -6px;
+    border-radius: 22.5%;
+    box-shadow: 0 0 0 1px rgba(15, 27, 38, 0.08);
+    transition: box-shadow .3s;
+  }
+
+  /* Over the hero: a soft warm shadow instead of the hairline used on the cream bar */
+  #nav.over-hero:not(.scrolled):not(.menu-open) .nav-logo img {
+    box-shadow: 0 2px 8px rgba(70, 22, 30, 0.25);
   }
 
   .nav-logo-text {
@@ -3323,7 +3331,8 @@
     }
 
     .nav-logo img {
-      height: 32px;
+      width: 34px;
+      height: 34px;
     }
 
     .nav-logo-text {
@@ -3517,7 +3526,7 @@
     
 <nav id="nav" class="always-scrolled scrolled">
   <a href="/it/" class="nav-logo">
-    <img src="/images/k.png" alt="Kidamame logo" width="989" height="989" />
+    <img src="/images/nav_fox_icon_120.jpg" alt="Kidamame logo" width="120" height="120" />
     <span class="nav-logo-text">Kidamame<sup>&reg;</sup></span>
   </a>
   
