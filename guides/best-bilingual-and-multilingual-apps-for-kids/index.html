@@ -1068,6 +1068,34 @@
     transition-delay: .24s;
   }
 
+  /* Top of the guides: same effect, but it starts by itself when the page opens. It does not wait for
+     the script or the scroll, so the download box never stays blank at the edge of a small screen. */
+  .k-page-head--guide .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: k-rise .7s var(--k-ease) backwards;
+  }
+
+  .k-page-head--guide .d1 {
+    animation-delay: .08s;
+  }
+
+  .k-page-head--guide .d2 {
+    animation-delay: .16s;
+  }
+
+  .k-page-head--guide .d3 {
+    animation-delay: .24s;
+  }
+
+  @keyframes k-rise {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
@@ -1077,6 +1105,10 @@
       opacity: 1;
       transform: none;
       transition: none;
+    }
+
+    .k-page-head--guide .reveal {
+      animation: none;
     }
   }
 
@@ -3746,7 +3778,7 @@
             <h1 class="k-h1 k-h1--page reveal d1">7 Best <em>Bilingual &amp; Multilingual Apps</em> for Kids</h1>
             <p class="k-lead reveal d2">Whether your family speaks two languages at home, lives abroad, or wants to introduce a second language without flashcard stress, finding calm, ad-free multilingual apps takes careful filtering. Here are 7 wonderful picks.</p>
             
-<div class="k-app-strip">
+<div class="k-app-strip reveal d3">
   <div class="k-app-strip-app">
     <img class="k-app-strip-icon" src="/images/discovery_app_icon_256.jpg" alt="" width="256" height="256" />
     <div>

@@ -1,6 +1,6 @@
 <%# Compact download box: under the introduction of every guide, and after the PDFs on the printable pages.
     Optional: `text` (default: ui.ownApp.tagline), `wide` (fills the container) %>
-<div class="k-app-strip<%= locals.wide ? ' k-app-strip--wide' : '' %>">
+<div class="k-app-strip<%= locals.wide ? ' k-app-strip--wide' : '' %> reveal<%= locals.wide ? '' : ' d3' %>">
   <div class="k-app-strip-app">
     <img class="k-app-strip-icon" src="/images/discovery_app_icon_256.jpg" alt="" width="256" height="256" />
     <div>
