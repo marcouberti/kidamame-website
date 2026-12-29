@@ -657,6 +657,13 @@
     color: var(--k-muted);
   }
 
+  /* Small desktop windows: six links fit next to the longer labels (German, French) */
+  @media (min-width: 1025px) and (max-width: 1139px) {
+    .nav-links {
+      gap: 20px;
+    }
+  }
+
   .nav-right {
     grid-column: 3;
     justify-self: end;
@@ -3661,6 +3668,8 @@
       
         <li><a href="/fr/a-imprimer/">À imprimer</a></li>
       
+        <li><a href="/fr/guides/">Guides</a></li>
+      
         <li><a href="#footer">Contact</a></li>
       
     </ul>
@@ -3723,6 +3732,8 @@
           <li><a href="/fr/discovery/">Applications</a></li>
         
           <li><a href="/fr/a-imprimer/">À imprimer</a></li>
+        
+          <li><a href="/fr/guides/">Guides</a></li>
         
           <li><a href="#footer">Contact</a></li>
         
