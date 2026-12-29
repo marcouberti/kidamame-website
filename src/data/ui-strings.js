@@ -46,6 +46,12 @@ module.exports = {
       readGuide: 'Read guide',
       onThisPage: 'On this page'
     },
+    ownApp: {
+      tagline: 'Our app. Free to try, no ads.',
+      disclosure: '<strong>Full disclosure:</strong> Kidamame Discovery, first on this list, is our own app.',
+      printablesAlps: 'These animals are in our app too. The Alps are free to explore, no ads.',
+      printables: 'These animals are in our app too. The first biome, the Alps, is free. No ads.'
+    },
     downloadCard: {
       title: 'Start Exploring Today',
       desc: 'Download for free and explore the first biome together. Unlock all 6 biomes with a single one-time purchase. No ads, no subscriptions.',
@@ -105,6 +111,12 @@ module.exports = {
       viewAllGuides: 'Vedi tutte le guide',
       readGuide: 'Leggi la guida',
       onThisPage: 'In questa pagina'
+    },
+    ownApp: {
+      tagline: 'La nostra app. Gratis da provare, senza pubblicità.',
+      disclosure: '<strong>Per trasparenza:</strong> Kidamame Discovery, la prima app dell\'elenco, è la nostra app: l\'abbiamo creata noi.',
+      printablesAlps: 'Questi animali sono anche nella nostra app. Le Alpi si esplorano gratis, senza pubblicità.',
+      printables: 'Questi animali sono anche nella nostra app. Il primo bioma, le Alpi, è gratis. Zero pubblicità.'
     },
     downloadCard: {
       title: 'Inizia a esplorare',
@@ -166,6 +178,12 @@ module.exports = {
       readGuide: 'Lire le guide',
       onThisPage: 'Sur cette page'
     },
+    ownApp: {
+      tagline: 'Notre app. Essai gratuit, sans publicité.',
+      disclosure: '<strong>En toute transparence :</strong> Kidamame Discovery, la première de cette liste, est notre propre application.',
+      printablesAlps: 'Ces animaux sont aussi dans notre appli. Les Alpes sont gratuites, sans pub.',
+      printables: 'Ces animaux sont aussi dans notre appli. Le premier biome, les Alpes, est gratuit. Sans pub.'
+    },
     downloadCard: {
       title: 'Commencez à explorer aujourd\'hui',
       desc: 'Téléchargez gratuitement et explorez ensemble le premier biome. Débloquez les 6 biomes avec un achat unique définitif. Sans pub, sans abonnement.',
@@ -225,6 +243,12 @@ module.exports = {
       viewAllGuides: 'Alle Ratgeber ansehen',
       readGuide: 'Ratgeber lesen',
       onThisPage: 'Auf dieser Seite'
+    },
+    ownApp: {
+      tagline: 'Unsere App. Kostenlos testen, ohne Werbung.',
+      disclosure: '<strong>Zur Transparenz:</strong> Kidamame Discovery, die erste App auf dieser Liste, ist unsere eigene App.',
+      printablesAlps: 'Diese Tiere gibt es auch in unserer App. Die Alpen sind kostenlos, ohne Werbung.',
+      printables: 'Diese Tiere gibt es auch in unserer App. Das erste Biom, die Alpen, ist kostenlos. Ohne Werbung.'
     },
     downloadCard: {
       title: 'Heute gemeinsam entdecken',
@@ -286,6 +310,12 @@ module.exports = {
       readGuide: 'Leer guía',
       onThisPage: 'En esta página'
     },
+    ownApp: {
+      tagline: 'Nuestra app. Prueba gratis, sin anuncios.',
+      disclosure: '<strong>Por transparencia:</strong> Kidamame Discovery, la primera app de esta lista, es nuestra: la hemos creado nosotros.',
+      printablesAlps: 'Estos animales también están en nuestra app. Los Alpes son gratis, sin anuncios.',
+      printables: 'Estos animales también están en nuestra app. El primer bioma, los Alpes, es gratis. Sin anuncios.'
+    },
     downloadCard: {
       title: 'Empieza a explorar hoy',
       desc: 'Descarga gratis y explora el primer bioma en familia. Desbloquea los 6 biomas con una única compra para siempre. Sin anuncios, sin suscripciones.',
@@ -345,6 +375,12 @@ module.exports = {
       viewAllGuides: 'Ver todos os guias',
       readGuide: 'Ler guia',
       onThisPage: 'Nesta página'
+    },
+    ownApp: {
+      tagline: 'Nosso app. Teste grátis, sem anúncios.',
+      disclosure: '<strong>Por transparência:</strong> o Kidamame Discovery, primeiro app desta lista, é nosso: fomos nós que o criamos.',
+      printablesAlps: 'Estes animais também estão no nosso app. Os Alpes são grátis, sem anúncios.',
+      printables: 'Estes animais também estão no nosso app. O primeiro bioma, os Alpes, é grátis. Sem anúncios.'
     },
     downloadCard: {
       title: 'Comece a explorar hoje',

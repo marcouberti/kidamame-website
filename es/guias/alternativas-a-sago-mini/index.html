@@ -63,7 +63,7 @@
       
 
       <!-- iOS Smart App Banner (native Safari banner linking to the App Store) -->
-      <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=https://www.kidamame.com/es/guias/alternativas-a-sago-mini/" />
+      <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=https://www.kidamame.com/es/guias/alternativas-a-sago-mini/, affiliate-data=pt=128919588&amp;ct=web-es&amp;mt=8" />
 
       <!-- Structured Data -->
       <script type="application/ld+json">
@@ -1690,6 +1690,75 @@
 
   .k-page-head .k-note {
     margin-top: 14px;
+  }
+
+  /* Compact download box under a guide's introduction */
+  .k-app-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 24px;
+    max-width: 680px;
+    margin-top: 28px;
+    padding: 16px 18px;
+    background: var(--k-surface);
+    border: 1px solid var(--k-line);
+    border-radius: 20px;
+  }
+
+  .k-app-strip-app {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: 1 1 260px;
+  }
+
+  .k-app-strip-icon {
+    display: block;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    border-radius: 22.5%;
+    box-shadow: 0 0 0 1px rgba(15, 27, 38, 0.06);
+  }
+
+  .k-app-strip-name {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--k-ink);
+  }
+
+  .k-app-strip-text {
+    margin-top: 2px;
+    font-size: 15px;
+    line-height: 1.35;
+    color: var(--k-muted);
+  }
+
+  /* Same badge size as the download card further down the guide. When the box is narrow the two badges
+     shrink together to stay side by side, never below 40px, the smallest height Apple allows
+     (6.6 = widest pair of badges, the French one, divided by its height, rounded up). */
+  .k-app-strip {
+    container-type: inline-size;
+  }
+
+  .k-app-strip .k-stores {
+    gap: 12px;
+  }
+
+  .k-page-head .k-app-strip .k-stores {
+    margin-top: 0;
+  }
+
+  .k-app-strip--wide {
+    max-width: none;
+  }
+
+  .k-app-strip .k-stores img {
+    height: 46px;
+    height: clamp(40px, calc((100cqw - 12px) / 6.6), 46px);
   }
 
   .k-crumbs {
@@ -3356,6 +3425,28 @@
       margin-top: 22px;
     }
 
+    /* Guides on phones: less air on top, so the download box fits the first screen */
+    .k-page-head--guide {
+      padding-top: calc(var(--k-nav-h) + 28px);
+    }
+
+    .k-page-head--guide .k-h1--page {
+      font-size: 34px;
+      line-height: 1.04;
+    }
+
+    .k-page-head--guide .k-lead {
+      margin-top: 16px;
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .k-app-strip {
+      margin-top: 20px;
+      padding: 14px 12px;
+      gap: 12px;
+    }
+
     .k-figure {
       border-radius: 18px;
     }
@@ -3367,6 +3458,7 @@
     .k-stores img {
       height: 46px;
     }
+
 
     .k-trust-row {
       gap: 2px 22px;
@@ -3634,7 +3726,7 @@
 
 
       <main>
-        <section class="k-page-head">
+        <section class="k-page-head k-page-head--guide">
           <div class="k-wrap">
             
 <nav class="k-crumbs reveal" aria-label="Breadcrumb">
@@ -3653,6 +3745,27 @@
 
             <h1 class="k-h1 k-h1--page reveal d1">6 mejores <em>alternativas a Sago Mini World</em> (juego libre sin suscripción)</h1>
             <p class="k-lead reveal d2">Sago Mini World crea mundos simbólicos encantadores para los más pequeños, pero al acercarse a los 4-6 años (o si prefieres evitar cuotas mensuales) merece la pena descubrir mundos indie ricos sin suscripción.</p>
+            
+<div class="k-app-strip">
+  <div class="k-app-strip-app">
+    <img class="k-app-strip-icon" src="/images/discovery_app_icon_256.jpg" alt="" width="256" height="256" />
+    <div>
+      <p class="k-app-strip-name">Kidamame Discovery</p>
+      <p class="k-app-strip-text">Nuestra app. Prueba gratis, sin anuncios.</p>
+    </div>
+  </div>
+  
+<div class="k-stores">
+  <a href="https://apps.apple.com/app/apple-store/id6770446769?pt=128919588&amp;ct=web-es&amp;mt=8" target="_blank" rel="noopener noreferrer">
+    <img src="/images/stores_badges/apple/ES/Download_on_App_Store/Black_lockup/SVG/Download_on_the_App_Store_Badge_ES_RGB_blk_100217.svg" alt="Consíguelo en el App Store" width="156" height="52" />
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app&amp;utm_source=kidamame.com&amp;utm_campaign=web-es" target="_blank" rel="noopener noreferrer">
+    <img src="/images/stores_badges/google/Badge_GetItOnGP_eses_Digital_Fullcolor_GooglePlay.svg" alt="Descargar en Google Play" width="175" height="52" />
+  </a>
+</div>
+
+</div>
+
           </div>
         </section>
 
@@ -3675,6 +3788,9 @@
               
 
               <h2>Comparativa rápida: alternativas a Sago Mini</h2>
+              
+                <p class="k-disclosure"><strong>Por transparencia:</strong> Kidamame Discovery, la primera app de esta lista, es nuestra: la hemos creado nosotros.</p>
+              
               
               <div tabindex="0" role="region" aria-labelledby="guide-sagomini-table-caption" class="guide-table-wrap">
                 <table class="guide-table"
@@ -3807,10 +3923,10 @@
   </div>
   
 <div class="k-stores">
-  <a href="https://apps.apple.com/app/id6770446769" target="_blank" rel="noopener noreferrer">
+  <a href="https://apps.apple.com/app/apple-store/id6770446769?pt=128919588&amp;ct=web-es&amp;mt=8" target="_blank" rel="noopener noreferrer">
     <img src="/images/stores_badges/apple/ES/Download_on_App_Store/Black_lockup/SVG/Download_on_the_App_Store_Badge_ES_RGB_blk_100217.svg" alt="Consíguelo en el App Store" width="156" height="52" loading="lazy" />
   </a>
-  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app" target="_blank" rel="noopener noreferrer">
+  <a href="https://play.google.com/store/apps/details?id=com.kidamame.discovery.app&amp;utm_source=kidamame.com&amp;utm_campaign=web-es" target="_blank" rel="noopener noreferrer">
     <img src="/images/stores_badges/google/Badge_GetItOnGP_eses_Digital_Fullcolor_GooglePlay.svg" alt="Descargar en Google Play" width="175" height="52" loading="lazy" />
   </a>
 </div>

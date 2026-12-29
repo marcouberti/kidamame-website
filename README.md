@@ -135,6 +135,8 @@ Before a release, update `lastmod` in `generateSitemap()` (`build.js`), which is
 - **Copy**: no em dashes in the guides (use commas, colons, parentheses or hyphens). Translations should be reviewed by a native speaker.
 - **Desktop line breaks** in headings use `<br class="k-br">`: they show only on wide screens, so smaller screens wrap naturally.
 - **Store badges**: official SVG artwork in `images/stores_badges/`, mapped per language in `src/data/store-badges.js` and rendered by `src/partials/store-badges.ejs`. Do not edit, recolour or animate it; keep it at least 40px high with clear space of 1/4 of its height. A new language needs its own pair of badges.
+- **Store campaigns**: `src/data/store-badges.js` also builds the store links, with one campaign per language (`web-en`, `web-it`, ...). App Store links and the Safari banner carry `APPLE_PROVIDER_TOKEN` (results in App Store Connect > Analytics > Acquisition > Campaigns), Google Play links carry UTM values (results in Play Console).
+- **Guides**: `src/partials/app-strip.ejs` is the download box under every guide's introduction and after the PDFs on the printable pages; `ownApp` in `src/data/ui-strings.js` holds its text and the line saying the app is ours.
 - **Images**: keep them in `images/`, prefer `.webp`, give every content image an `alt` text in all languages, and avoid screenshots that show the game's interface (buttons, logo) where a clean illustration is wanted.
 - **Licensing**: only use assets we own or that are under a permissive license (the fonts are SIL OFL).
 - **Secrets**: never commit API keys, tokens, private IDs or `.env` files (they are listed in `.gitignore`).
@@ -151,6 +153,7 @@ The PDFs are not committed: the site links to the `printables` release on GitHub
 
 - `node tools/printables/release.js` uploads the PDFs that changed (needs the GitHub CLI: `brew install gh`, then `gh auth login`). The links stay the same, but the count of a replaced file starts again from zero, so the command prints it first.
 - `node tools/printables/release.js --stats` shows the downloads of each PDF. It needs no login.
+- `node tools/printables/pins.js` makes the Pinterest pins (English), with the texts to paste, in `tools/printables/out/pins/en/`. They are git-ignored.
 
 - Pictures and facts of a kit: `tools/printables/kits/`
 - Copy printed on the PDFs: `tools/printables/copy/`

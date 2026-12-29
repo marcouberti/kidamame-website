@@ -60,6 +60,7 @@
               <a href="<%= page.pdfHref %>" class="k-btn" aria-label="<%= page.download.button %>: <%= page.name %>"><i class="fa-solid fa-download" aria-hidden="true"></i> <%= page.download.button %></a>
             </article>
             <p class="k-note k-kit-license"><%= page.download.license %></p>
+            <%- include('../partials/app-strip', { wide: true, text: ui.ownApp.printables }) %>
           </div>
         </section>
 

@@ -53,7 +53,7 @@
       <% }); %>
 
       <!-- iOS Smart App Banner (native Safari banner linking to the App Store) -->
-      <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=<%= locals.url || 'https://www.kidamame.com/' %>" />
+      <meta name="apple-itunes-app" content="app-id=6770446769, app-argument=<%= locals.url || 'https://www.kidamame.com/' %><% if (locals.stores && stores.apple.campaign) { %>, affiliate-data=<%= stores.apple.campaign %><% } %>" />
 
       <!-- Structured Data -->
       <script type="application/ld+json">

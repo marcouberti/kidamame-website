@@ -12,7 +12,7 @@
     <%- include('../partials/new-nav', { alwaysScrolled: true, hideNavItems: false, isInnerPage: true }) %>
 
       <main>
-        <section class="k-page-head">
+        <section class="k-page-head k-page-head--guide">
           <div class="k-wrap">
             <%- include('../partials/crumbs', { items: [
               { label: ui.nav.home, href: langConfig.homePath },
@@ -21,6 +21,7 @@
             ] }) %>
             <h1 class="k-h1 k-h1--page reveal d1"><%- guide.h1Html %></h1>
             <p class="k-lead reveal d2"><%- guide.lead %></p>
+            <%- include('../partials/app-strip') %>
           </div>
         </section>
 
@@ -41,6 +42,9 @@
               <% }); %>
 
               <h2><%- guide.tableTitle %></h2>
+              <% if (guide.apps[0].isKidamame) { %>
+                <p class="k-disclosure"><%- ui.ownApp.disclosure %></p>
+              <% } %>
               <%
                 const th = guide.tableHeaders;
                 const cssLabel = (val) => String(val).replace(/&amp;/g, '&').replace(/'/g, '');
